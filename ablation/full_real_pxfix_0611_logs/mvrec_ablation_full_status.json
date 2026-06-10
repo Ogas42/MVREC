@@ -1,0 +1,15 @@
+[
+  {
+    "name": "baseline",
+    "category": "baseline",
+    "config": "configs/mvad/mvad_realiad_split.py",
+    "mode": "train",
+    "state": "running",
+    "returncode": "",
+    "elapsed_sec": "",
+    "started_at": "2026-06-11 06:45:27",
+    "finished_at": "",
+    "log": "F:\\baseline\\MVREC\\ablation\\full_real_pxfix_0611_logs\\baseline_train.log",
+    "command": "python run.py -c configs/mvad/mvad_realiad_split.py -m train trainer.data.batch_size_per_gpu_test=1 trainer.data.num_workers_per_gpu=0 fvcore_is=False trainer.logdir_sub='mvrec_full_real_pxfix_0611_baseline'"
+  }
+]

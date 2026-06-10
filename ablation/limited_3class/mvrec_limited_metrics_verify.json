@@ -1,0 +1,12 @@
+{
+  "input": "F:\\baseline\\MVREC\\ablation\\limited_3class\\mvrec_limited_metrics.csv",
+  "status": "pass",
+  "rows": 24,
+  "expected_rows": 24,
+  "classes": [
+    "audiojack",
+    "pcb",
+    "zipper"
+  ],
+  "failures": []
+}

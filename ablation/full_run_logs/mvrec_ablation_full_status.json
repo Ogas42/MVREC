@@ -1,0 +1,28 @@
+[
+  {
+    "name": "baseline",
+    "category": "baseline",
+    "config": "configs/mvad/mvad_realiad_split.py",
+    "mode": "train",
+    "state": "failed",
+    "returncode": 1,
+    "elapsed_sec": 4798.141044855118,
+    "started_at": "2026-06-09 23:36:05",
+    "finished_at": "2026-06-10 00:56:03",
+    "log": "F:\\baseline\\MVREC\\ablation\\full_run_logs\\baseline_train.log",
+    "command": "python run.py -c configs/mvad/mvad_realiad_split.py -m train trainer.epoch_full=20 trainer.test_start_epoch=10 trainer.test_per_epoch=10 trainer.logdir_sub='mvrec_20ep_baseline'"
+  },
+  {
+    "name": "full_mvrec",
+    "category": "full",
+    "config": "configs/mvad/mvad_realiad_mvrec.py",
+    "mode": "train",
+    "state": "failed",
+    "returncode": 1,
+    "elapsed_sec": 5478.528143644333,
+    "started_at": "2026-06-10 00:56:03",
+    "finished_at": "2026-06-10 02:27:21",
+    "log": "F:\\baseline\\MVREC\\ablation\\full_run_logs\\full_mvrec_train.log",
+    "command": "python run.py -c configs/mvad/mvad_realiad_mvrec.py -m train trainer.epoch_full=20 trainer.test_start_epoch=10 trainer.test_per_epoch=10 trainer.logdir_sub='mvrec_20ep_full_mvrec'"
+  }
+]

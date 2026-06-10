@@ -1,0 +1,125 @@
+{
+  "status": "pass",
+  "mvrec_root": "F:\\baseline\\MVREC",
+  "mvad_root": "F:\\baseline\\MVAD",
+  "checks": [
+    {
+      "mvrec": "F:\\baseline\\MVREC\\model\\mvrec_plugin.py",
+      "mvad": "F:\\baseline\\MVAD\\model\\mvrec_plugin.py",
+      "mvrec_exists": true,
+      "mvad_exists": true,
+      "mvrec_sha256": "b40d379510a366944dfd0ff54fda7e8b9e6af580e5a9cb6562f34a145a14471c",
+      "mvad_sha256": "b40d379510a366944dfd0ff54fda7e8b9e6af580e5a9cb6562f34a145a14471c",
+      "status": "pass"
+    },
+    {
+      "mvrec": "F:\\baseline\\MVREC\\model\\mvad_mvrec.py",
+      "mvad": "F:\\baseline\\MVAD\\model\\mvad_mvrec.py",
+      "mvrec_exists": true,
+      "mvad_exists": true,
+      "mvrec_sha256": "55b08385e01e79704f3f7246c569b95af25ea42e23ea9b181564f9b9b72b8e97",
+      "mvad_sha256": "55b08385e01e79704f3f7246c569b95af25ea42e23ea9b181564f9b9b72b8e97",
+      "status": "pass"
+    },
+    {
+      "mvrec": "F:\\baseline\\MVREC\\data_realiad_mv_split.py",
+      "mvad": "F:\\baseline\\MVAD\\data\\realiad_mv_split.py",
+      "mvrec_exists": true,
+      "mvad_exists": true,
+      "mvrec_sha256": "b903d92e912ab75188565a34cd012268ace58c9425cc3e3b8b2b26d25c4dd126",
+      "mvad_sha256": "b903d92e912ab75188565a34cd012268ace58c9425cc3e3b8b2b26d25c4dd126",
+      "status": "pass"
+    },
+    {
+      "mvrec": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec.py",
+      "mvad": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec.py",
+      "mvrec_exists": true,
+      "mvad_exists": true,
+      "mvrec_sha256": "947baa3436076d25a6f23f010f162de1914581c8d353d61bc82879a8ac0ce76e",
+      "mvad_sha256": "947baa3436076d25a6f23f010f162de1914581c8d353d61bc82879a8ac0ce76e",
+      "status": "pass"
+    },
+    {
+      "mvrec": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec_gate.py",
+      "mvad": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec_gate.py",
+      "mvrec_exists": true,
+      "mvad_exists": true,
+      "mvrec_sha256": "50e69155f9adaa68bc86e6413d18c9bcee40a8ce02818b4e462307e7872752ac",
+      "mvad_sha256": "50e69155f9adaa68bc86e6413d18c9bcee40a8ce02818b4e462307e7872752ac",
+      "status": "pass"
+    },
+    {
+      "mvrec": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec_load_only.py",
+      "mvad": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec_load_only.py",
+      "mvrec_exists": true,
+      "mvad_exists": true,
+      "mvrec_sha256": "8e230423e73341add740304e8854e5f7ef11d5a9e9e535693cf3b49b786811e4",
+      "mvad_sha256": "8e230423e73341add740304e8854e5f7ef11d5a9e9e535693cf3b49b786811e4",
+      "status": "pass"
+    },
+    {
+      "mvrec": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec_lrc.py",
+      "mvad": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec_lrc.py",
+      "mvrec_exists": true,
+      "mvad_exists": true,
+      "mvrec_sha256": "8f84e2378b93078467490674190b56de34b39628ff5aea5257c7cc97bd13523c",
+      "mvad_sha256": "8f84e2378b93078467490674190b56de34b39628ff5aea5257c7cc97bd13523c",
+      "status": "pass"
+    },
+    {
+      "mvrec": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec_no_reference_debug.py",
+      "mvad": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec_no_reference_debug.py",
+      "mvrec_exists": true,
+      "mvad_exists": true,
+      "mvrec_sha256": "e64a8bdf1af37c10e4c357fa7912160ee1051065ef59e5c5a1bcef6537509aa7",
+      "mvad_sha256": "e64a8bdf1af37c10e4c357fa7912160ee1051065ef59e5c5a1bcef6537509aa7",
+      "status": "pass"
+    },
+    {
+      "mvrec": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec_query_veil.py",
+      "mvad": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec_query_veil.py",
+      "mvrec_exists": true,
+      "mvad_exists": true,
+      "mvrec_sha256": "776658e5739731498cd2067ab425791f2410afc7ff348b84bb20b8e2a949bca3",
+      "mvad_sha256": "776658e5739731498cd2067ab425791f2410afc7ff348b84bb20b8e2a949bca3",
+      "status": "pass"
+    },
+    {
+      "mvrec": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec_quick_audiojack.py",
+      "mvad": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec_quick_audiojack.py",
+      "mvrec_exists": true,
+      "mvad_exists": true,
+      "mvrec_sha256": "9a4c9972c14e7fc62a1881ba02e824cda1803a5c77d923b02865eddf8275531d",
+      "mvad_sha256": "9a4c9972c14e7fc62a1881ba02e824cda1803a5c77d923b02865eddf8275531d",
+      "status": "pass"
+    },
+    {
+      "mvrec": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec_refdev_only.py",
+      "mvad": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec_refdev_only.py",
+      "mvrec_exists": true,
+      "mvad_exists": true,
+      "mvrec_sha256": "6b0e91c069df0ebc05fe804fe11c73406028c47f8336a93f5335df1a97fbb294",
+      "mvad_sha256": "6b0e91c069df0ebc05fe804fe11c73406028c47f8336a93f5335df1a97fbb294",
+      "status": "pass"
+    },
+    {
+      "mvrec": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec_skeleton.py",
+      "mvad": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec_skeleton.py",
+      "mvrec_exists": true,
+      "mvad_exists": true,
+      "mvrec_sha256": "af5d2a93a7f9ecff6faffcb3252b9e273e81cd0a803da718896320cd9555f036",
+      "mvad_sha256": "af5d2a93a7f9ecff6faffcb3252b9e273e81cd0a803da718896320cd9555f036",
+      "status": "pass"
+    },
+    {
+      "mvrec": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec_stable.py",
+      "mvad": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec_stable.py",
+      "mvrec_exists": true,
+      "mvad_exists": true,
+      "mvrec_sha256": "0241c191d011d50474b815aa33dfcdaa927b4931d5f2449ee0fd1cb097dcd1b1",
+      "mvad_sha256": "0241c191d011d50474b815aa33dfcdaa927b4931d5f2449ee0fd1cb097dcd1b1",
+      "status": "pass"
+    }
+  ],
+  "failures": []
+}

@@ -1,0 +1,1811 @@
+{
+  "meta": {
+    "prefix": "mint/",
+    "normal_class": "OK",
+    "pre_transform": false
+  },
+  "train": [
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0002/mint_0002_OK_C1_20230908131600.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0002/mint_0002_OK_C2_20230908131600.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0002/mint_0002_OK_C3_20230908131600.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0002/mint_0002_OK_C4_20230908131600.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0002/mint_0002_OK_C5_20230908131600.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0007/mint_0007_OK_C1_20230908132713.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0007/mint_0007_OK_C2_20230908132713.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0007/mint_0007_OK_C3_20230908132713.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0007/mint_0007_OK_C4_20230908132713.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0007/mint_0007_OK_C5_20230908132713.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0011/mint_0011_OK_C1_20230908133750.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0011/mint_0011_OK_C2_20230908133750.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0011/mint_0011_OK_C3_20230908133750.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0011/mint_0011_OK_C4_20230908133750.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0011/mint_0011_OK_C5_20230908133750.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0012/mint_0012_OK_C1_20230908133816.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0012/mint_0012_OK_C2_20230908133816.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0012/mint_0012_OK_C3_20230908133816.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0012/mint_0012_OK_C4_20230908133816.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0012/mint_0012_OK_C5_20230908133816.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0015/mint_0015_OK_C1_20230908133931.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0015/mint_0015_OK_C2_20230908133931.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0015/mint_0015_OK_C3_20230908133931.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0015/mint_0015_OK_C4_20230908133931.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0015/mint_0015_OK_C5_20230908133931.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0017/mint_0017_OK_C1_20230908135045.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0017/mint_0017_OK_C2_20230908135045.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0017/mint_0017_OK_C3_20230908135045.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0017/mint_0017_OK_C4_20230908135045.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0017/mint_0017_OK_C5_20230908135045.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0021/mint_0021_OK_C1_20230908135613.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0021/mint_0021_OK_C2_20230908135613.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0021/mint_0021_OK_C3_20230908135613.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0021/mint_0021_OK_C4_20230908135613.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0021/mint_0021_OK_C5_20230908135613.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0028/mint_0028_OK_C1_20230908140030.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0028/mint_0028_OK_C2_20230908140030.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0028/mint_0028_OK_C3_20230908140030.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0028/mint_0028_OK_C4_20230908140030.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0028/mint_0028_OK_C5_20230908140030.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0032/mint_0032_OK_C1_20230908140226.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0032/mint_0032_OK_C2_20230908140226.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0032/mint_0032_OK_C3_20230908140226.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0032/mint_0032_OK_C4_20230908140226.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0032/mint_0032_OK_C5_20230908140226.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0033/mint_0033_OK_C1_20230908140257.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0033/mint_0033_OK_C2_20230908140257.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0033/mint_0033_OK_C3_20230908140257.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0033/mint_0033_OK_C4_20230908140257.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0033/mint_0033_OK_C5_20230908140257.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0037/mint_0037_OK_C1_20230908140453.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0037/mint_0037_OK_C2_20230908140453.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0037/mint_0037_OK_C3_20230908140453.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0037/mint_0037_OK_C4_20230908140453.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0037/mint_0037_OK_C5_20230908140453.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0038/mint_0038_OK_C1_20230908140513.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0038/mint_0038_OK_C2_20230908140513.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0038/mint_0038_OK_C3_20230908140513.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0038/mint_0038_OK_C4_20230908140513.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0038/mint_0038_OK_C5_20230908140513.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0040/mint_0040_OK_C1_20230908140635.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0040/mint_0040_OK_C2_20230908140635.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0040/mint_0040_OK_C3_20230908140635.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0040/mint_0040_OK_C4_20230908140635.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0040/mint_0040_OK_C5_20230908140635.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0041/mint_0041_OK_C1_20230908140655.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0041/mint_0041_OK_C2_20230908140655.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0041/mint_0041_OK_C3_20230908140655.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0041/mint_0041_OK_C4_20230908140655.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0041/mint_0041_OK_C5_20230908140655.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0044/mint_0044_OK_C1_20230908140754.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0044/mint_0044_OK_C2_20230908140754.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0044/mint_0044_OK_C3_20230908140754.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0044/mint_0044_OK_C4_20230908140754.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0044/mint_0044_OK_C5_20230908140754.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0046/mint_0046_OK_C1_20230908140901.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0046/mint_0046_OK_C2_20230908140901.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0046/mint_0046_OK_C3_20230908140901.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0046/mint_0046_OK_C4_20230908140901.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0046/mint_0046_OK_C5_20230908140901.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0047/mint_0047_OK_C1_20230908140916.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0047/mint_0047_OK_C2_20230908140916.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0047/mint_0047_OK_C3_20230908140916.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0047/mint_0047_OK_C4_20230908140916.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0047/mint_0047_OK_C5_20230908140916.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0049/mint_0049_OK_C1_20230908141056.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0049/mint_0049_OK_C2_20230908141056.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0049/mint_0049_OK_C3_20230908141056.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0049/mint_0049_OK_C4_20230908141056.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0049/mint_0049_OK_C5_20230908141056.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0053/mint_0053_OK_C1_20230908141210.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0053/mint_0053_OK_C2_20230908141210.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0053/mint_0053_OK_C3_20230908141210.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0053/mint_0053_OK_C4_20230908141210.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0053/mint_0053_OK_C5_20230908141210.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0058/mint_0058_OK_C1_20230908141505.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0058/mint_0058_OK_C2_20230908141505.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0058/mint_0058_OK_C3_20230908141505.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0058/mint_0058_OK_C4_20230908141505.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0058/mint_0058_OK_C5_20230908141505.jpg",
+      "mask_path": null
+    }
+  ],
+  "test": [
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0003/mint_0003_OK_C1_20230908131935.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0003/mint_0003_OK_C2_20230908131935.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0003/mint_0003_OK_C3_20230908131935.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0003/mint_0003_OK_C4_20230908131935.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0003/mint_0003_OK_C5_20230908131935.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0004/mint_0004_OK_C1_20230908132012.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0004/mint_0004_OK_C2_20230908132012.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0004/mint_0004_OK_C3_20230908132012.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0004/mint_0004_OK_C4_20230908132012.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0004/mint_0004_OK_C5_20230908132012.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0006/mint_0006_OK_C1_20230908132441.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0006/mint_0006_OK_C2_20230908132441.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0006/mint_0006_OK_C3_20230908132441.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0006/mint_0006_OK_C4_20230908132441.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0006/mint_0006_OK_C5_20230908132441.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0008/mint_0008_OK_C1_20230908133439.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0008/mint_0008_OK_C2_20230908133439.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0008/mint_0008_OK_C3_20230908133439.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0008/mint_0008_OK_C4_20230908133439.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0008/mint_0008_OK_C5_20230908133439.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0009/mint_0009_OK_C1_20230908133619.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0009/mint_0009_OK_C2_20230908133619.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0009/mint_0009_OK_C3_20230908133619.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0009/mint_0009_OK_C4_20230908133619.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0009/mint_0009_OK_C5_20230908133619.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0010/mint_0010_OK_C1_20230908133645.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0010/mint_0010_OK_C2_20230908133645.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0010/mint_0010_OK_C3_20230908133645.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0010/mint_0010_OK_C4_20230908133645.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0010/mint_0010_OK_C5_20230908133645.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0013/mint_0013_OK_C1_20230908133840.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0013/mint_0013_OK_C2_20230908133840.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0013/mint_0013_OK_C3_20230908133840.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0013/mint_0013_OK_C4_20230908133840.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0013/mint_0013_OK_C5_20230908133840.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0014/mint_0014_OK_C1_20230908133905.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0014/mint_0014_OK_C2_20230908133905.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0014/mint_0014_OK_C3_20230908133905.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0014/mint_0014_OK_C4_20230908133905.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0014/mint_0014_OK_C5_20230908133905.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0018/mint_0018_OK_C1_20230908135241.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0018/mint_0018_OK_C2_20230908135241.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0018/mint_0018_OK_C3_20230908135241.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0018/mint_0018_OK_C4_20230908135241.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0018/mint_0018_OK_C5_20230908135241.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0022/mint_0022_OK_C1_20230908135636.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0022/mint_0022_OK_C2_20230908135636.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0022/mint_0022_OK_C3_20230908135636.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0022/mint_0022_OK_C4_20230908135636.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0022/mint_0022_OK_C5_20230908135636.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0023/mint_0023_OK_C1_20230908135706.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0023/mint_0023_OK_C2_20230908135706.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0023/mint_0023_OK_C3_20230908135706.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0023/mint_0023_OK_C4_20230908135706.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0023/mint_0023_OK_C5_20230908135706.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0024/mint_0024_OK_C1_20230908135805.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0024/mint_0024_OK_C2_20230908135805.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0024/mint_0024_OK_C3_20230908135805.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0024/mint_0024_OK_C4_20230908135805.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0024/mint_0024_OK_C5_20230908135805.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0025/mint_0025_OK_C1_20230908135828.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0025/mint_0025_OK_C2_20230908135828.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0025/mint_0025_OK_C3_20230908135828.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0025/mint_0025_OK_C4_20230908135828.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0025/mint_0025_OK_C5_20230908135828.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0026/mint_0026_OK_C1_20230908135850.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0026/mint_0026_OK_C2_20230908135850.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0026/mint_0026_OK_C3_20230908135850.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0026/mint_0026_OK_C4_20230908135850.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0026/mint_0026_OK_C5_20230908135850.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0027/mint_0027_OK_C1_20230908135918.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0027/mint_0027_OK_C2_20230908135918.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0027/mint_0027_OK_C3_20230908135918.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0027/mint_0027_OK_C4_20230908135918.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0027/mint_0027_OK_C5_20230908135918.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0030/mint_0030_OK_C1_20230908140122.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0030/mint_0030_OK_C2_20230908140122.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0030/mint_0030_OK_C3_20230908140122.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0030/mint_0030_OK_C4_20230908140122.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0030/mint_0030_OK_C5_20230908140122.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0034/mint_0034_OK_C1_20230908140316.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0034/mint_0034_OK_C2_20230908140316.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0034/mint_0034_OK_C3_20230908140316.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0034/mint_0034_OK_C4_20230908140316.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0034/mint_0034_OK_C5_20230908140316.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0043/mint_0043_OK_C1_20230908140738.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0043/mint_0043_OK_C2_20230908140738.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0043/mint_0043_OK_C3_20230908140738.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0043/mint_0043_OK_C4_20230908140738.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0043/mint_0043_OK_C5_20230908140738.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0045/mint_0045_OK_C1_20230908140819.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0045/mint_0045_OK_C2_20230908140819.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0045/mint_0045_OK_C3_20230908140819.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0045/mint_0045_OK_C4_20230908140819.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0045/mint_0045_OK_C5_20230908140819.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0050/mint_0050_OK_C1_20230908141114.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0050/mint_0050_OK_C2_20230908141114.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0050/mint_0050_OK_C3_20230908141114.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0050/mint_0050_OK_C4_20230908141114.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0050/mint_0050_OK_C5_20230908141114.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "QS",
+      "image_path": "NG/QS/S0001/mint_0001_NG_QS_C1_20230908175027.jpg",
+      "mask_path": "NG/QS/S0001/mint_0001_NG_QS_C1_20230908175027.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "QS",
+      "image_path": "NG/QS/S0001/mint_0001_NG_QS_C2_20230908175027.jpg",
+      "mask_path": "NG/QS/S0001/mint_0001_NG_QS_C2_20230908175027.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "QS",
+      "image_path": "NG/QS/S0001/mint_0001_NG_QS_C3_20230908175027.jpg",
+      "mask_path": "NG/QS/S0001/mint_0001_NG_QS_C3_20230908175027.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "QS",
+      "image_path": "NG/QS/S0001/mint_0001_NG_QS_C4_20230908175027.jpg",
+      "mask_path": "NG/QS/S0001/mint_0001_NG_QS_C4_20230908175027.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "QS",
+      "image_path": "NG/QS/S0001/mint_0001_NG_QS_C5_20230908175027.jpg",
+      "mask_path": "NG/QS/S0001/mint_0001_NG_QS_C5_20230908175027.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "YW",
+      "image_path": "NG/YW/S0001/mint_0001_NG_YW_C1_20230910110301.jpg",
+      "mask_path": "NG/YW/S0001/mint_0001_NG_YW_C1_20230910110301.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "YW",
+      "image_path": "NG/YW/S0001/mint_0001_NG_YW_C2_20230910110301.jpg",
+      "mask_path": "NG/YW/S0001/mint_0001_NG_YW_C2_20230910110301.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "NG/YW/S0001/mint_0001_NG_YW_C3_20230910110301.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "YW",
+      "image_path": "NG/YW/S0001/mint_0001_NG_YW_C4_20230910110301.jpg",
+      "mask_path": "NG/YW/S0001/mint_0001_NG_YW_C4_20230910110301.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "YW",
+      "image_path": "NG/YW/S0001/mint_0001_NG_YW_C5_20230910110301.jpg",
+      "mask_path": "NG/YW/S0001/mint_0001_NG_YW_C5_20230910110301.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "ZW",
+      "image_path": "NG/ZW/S0001/mint_0001_NG_ZW_C1_20230908165303.jpg",
+      "mask_path": "NG/ZW/S0001/mint_0001_NG_ZW_C1_20230908165303.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "ZW",
+      "image_path": "NG/ZW/S0001/mint_0001_NG_ZW_C2_20230908165303.jpg",
+      "mask_path": "NG/ZW/S0001/mint_0001_NG_ZW_C2_20230908165303.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "ZW",
+      "image_path": "NG/ZW/S0001/mint_0001_NG_ZW_C3_20230908165303.jpg",
+      "mask_path": "NG/ZW/S0001/mint_0001_NG_ZW_C3_20230908165303.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "NG/ZW/S0001/mint_0001_NG_ZW_C4_20230908165303.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "ZW",
+      "image_path": "NG/ZW/S0001/mint_0001_NG_ZW_C5_20230908165303.jpg",
+      "mask_path": "NG/ZW/S0001/mint_0001_NG_ZW_C5_20230908165303.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "QS",
+      "image_path": "NG/QS/S0002/mint_0002_NG_QS_C1_20230908175048.jpg",
+      "mask_path": "NG/QS/S0002/mint_0002_NG_QS_C1_20230908175048.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "QS",
+      "image_path": "NG/QS/S0002/mint_0002_NG_QS_C2_20230908175048.jpg",
+      "mask_path": "NG/QS/S0002/mint_0002_NG_QS_C2_20230908175048.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "QS",
+      "image_path": "NG/QS/S0002/mint_0002_NG_QS_C3_20230908175048.jpg",
+      "mask_path": "NG/QS/S0002/mint_0002_NG_QS_C3_20230908175048.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "QS",
+      "image_path": "NG/QS/S0002/mint_0002_NG_QS_C4_20230908175048.jpg",
+      "mask_path": "NG/QS/S0002/mint_0002_NG_QS_C4_20230908175048.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "QS",
+      "image_path": "NG/QS/S0002/mint_0002_NG_QS_C5_20230908175048.jpg",
+      "mask_path": "NG/QS/S0002/mint_0002_NG_QS_C5_20230908175048.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "YW",
+      "image_path": "NG/YW/S0002/mint_0002_NG_YW_C1_20230910110404.jpg",
+      "mask_path": "NG/YW/S0002/mint_0002_NG_YW_C1_20230910110404.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "YW",
+      "image_path": "NG/YW/S0002/mint_0002_NG_YW_C2_20230910110404.jpg",
+      "mask_path": "NG/YW/S0002/mint_0002_NG_YW_C2_20230910110404.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "YW",
+      "image_path": "NG/YW/S0002/mint_0002_NG_YW_C3_20230910110404.jpg",
+      "mask_path": "NG/YW/S0002/mint_0002_NG_YW_C3_20230910110404.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "YW",
+      "image_path": "NG/YW/S0002/mint_0002_NG_YW_C4_20230910110404.jpg",
+      "mask_path": "NG/YW/S0002/mint_0002_NG_YW_C4_20230910110404.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "YW",
+      "image_path": "NG/YW/S0002/mint_0002_NG_YW_C5_20230910110404.jpg",
+      "mask_path": "NG/YW/S0002/mint_0002_NG_YW_C5_20230910110404.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "ZW",
+      "image_path": "NG/ZW/S0002/mint_0002_NG_ZW_C1_20230908165314.jpg",
+      "mask_path": "NG/ZW/S0002/mint_0002_NG_ZW_C1_20230908165314.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "ZW",
+      "image_path": "NG/ZW/S0002/mint_0002_NG_ZW_C2_20230908165314.jpg",
+      "mask_path": "NG/ZW/S0002/mint_0002_NG_ZW_C2_20230908165314.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "ZW",
+      "image_path": "NG/ZW/S0002/mint_0002_NG_ZW_C3_20230908165314.jpg",
+      "mask_path": "NG/ZW/S0002/mint_0002_NG_ZW_C3_20230908165314.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "ZW",
+      "image_path": "NG/ZW/S0002/mint_0002_NG_ZW_C4_20230908165314.jpg",
+      "mask_path": "NG/ZW/S0002/mint_0002_NG_ZW_C4_20230908165314.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "ZW",
+      "image_path": "NG/ZW/S0002/mint_0002_NG_ZW_C5_20230908165314.jpg",
+      "mask_path": "NG/ZW/S0002/mint_0002_NG_ZW_C5_20230908165314.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "QS",
+      "image_path": "NG/QS/S0003/mint_0003_NG_QS_C1_20230908175058.jpg",
+      "mask_path": "NG/QS/S0003/mint_0003_NG_QS_C1_20230908175058.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "NG/QS/S0003/mint_0003_NG_QS_C2_20230908175058.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "NG/QS/S0003/mint_0003_NG_QS_C3_20230908175058.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "QS",
+      "image_path": "NG/QS/S0003/mint_0003_NG_QS_C4_20230908175058.jpg",
+      "mask_path": "NG/QS/S0003/mint_0003_NG_QS_C4_20230908175058.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "QS",
+      "image_path": "NG/QS/S0003/mint_0003_NG_QS_C5_20230908175058.jpg",
+      "mask_path": "NG/QS/S0003/mint_0003_NG_QS_C5_20230908175058.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "NG/YW/S0003/mint_0003_NG_YW_C1_20230910110436.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "YW",
+      "image_path": "NG/YW/S0003/mint_0003_NG_YW_C2_20230910110436.jpg",
+      "mask_path": "NG/YW/S0003/mint_0003_NG_YW_C2_20230910110436.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "NG/YW/S0003/mint_0003_NG_YW_C3_20230910110436.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "YW",
+      "image_path": "NG/YW/S0003/mint_0003_NG_YW_C4_20230910110436.jpg",
+      "mask_path": "NG/YW/S0003/mint_0003_NG_YW_C4_20230910110436.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "YW",
+      "image_path": "NG/YW/S0003/mint_0003_NG_YW_C5_20230910110436.jpg",
+      "mask_path": "NG/YW/S0003/mint_0003_NG_YW_C5_20230910110436.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "ZW",
+      "image_path": "NG/ZW/S0003/mint_0003_NG_ZW_C1_20230908165321.jpg",
+      "mask_path": "NG/ZW/S0003/mint_0003_NG_ZW_C1_20230908165321.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "ZW",
+      "image_path": "NG/ZW/S0003/mint_0003_NG_ZW_C2_20230908165321.jpg",
+      "mask_path": "NG/ZW/S0003/mint_0003_NG_ZW_C2_20230908165321.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "ZW",
+      "image_path": "NG/ZW/S0003/mint_0003_NG_ZW_C3_20230908165321.jpg",
+      "mask_path": "NG/ZW/S0003/mint_0003_NG_ZW_C3_20230908165321.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "ZW",
+      "image_path": "NG/ZW/S0003/mint_0003_NG_ZW_C4_20230908165321.jpg",
+      "mask_path": "NG/ZW/S0003/mint_0003_NG_ZW_C4_20230908165321.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "ZW",
+      "image_path": "NG/ZW/S0003/mint_0003_NG_ZW_C5_20230908165321.jpg",
+      "mask_path": "NG/ZW/S0003/mint_0003_NG_ZW_C5_20230908165321.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "NG/QS/S0004/mint_0004_NG_QS_C1_20230908175111.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "NG/QS/S0004/mint_0004_NG_QS_C2_20230908175111.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "NG/QS/S0004/mint_0004_NG_QS_C3_20230908175111.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "NG/QS/S0004/mint_0004_NG_QS_C4_20230908175111.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "QS",
+      "image_path": "NG/QS/S0004/mint_0004_NG_QS_C5_20230908175111.jpg",
+      "mask_path": "NG/QS/S0004/mint_0004_NG_QS_C5_20230908175111.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "YW",
+      "image_path": "NG/YW/S0004/mint_0004_NG_YW_C1_20230910110456.jpg",
+      "mask_path": "NG/YW/S0004/mint_0004_NG_YW_C1_20230910110456.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "YW",
+      "image_path": "NG/YW/S0004/mint_0004_NG_YW_C2_20230910110456.jpg",
+      "mask_path": "NG/YW/S0004/mint_0004_NG_YW_C2_20230910110456.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "YW",
+      "image_path": "NG/YW/S0004/mint_0004_NG_YW_C3_20230910110456.jpg",
+      "mask_path": "NG/YW/S0004/mint_0004_NG_YW_C3_20230910110456.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "NG/YW/S0004/mint_0004_NG_YW_C4_20230910110456.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "YW",
+      "image_path": "NG/YW/S0004/mint_0004_NG_YW_C5_20230910110456.jpg",
+      "mask_path": "NG/YW/S0004/mint_0004_NG_YW_C5_20230910110456.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "ZW",
+      "image_path": "NG/ZW/S0004/mint_0004_NG_ZW_C1_20230908165333.jpg",
+      "mask_path": "NG/ZW/S0004/mint_0004_NG_ZW_C1_20230908165333.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "ZW",
+      "image_path": "NG/ZW/S0004/mint_0004_NG_ZW_C2_20230908165333.jpg",
+      "mask_path": "NG/ZW/S0004/mint_0004_NG_ZW_C2_20230908165333.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "ZW",
+      "image_path": "NG/ZW/S0004/mint_0004_NG_ZW_C3_20230908165333.jpg",
+      "mask_path": "NG/ZW/S0004/mint_0004_NG_ZW_C3_20230908165333.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "ZW",
+      "image_path": "NG/ZW/S0004/mint_0004_NG_ZW_C4_20230908165333.jpg",
+      "mask_path": "NG/ZW/S0004/mint_0004_NG_ZW_C4_20230908165333.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "ZW",
+      "image_path": "NG/ZW/S0004/mint_0004_NG_ZW_C5_20230908165333.jpg",
+      "mask_path": "NG/ZW/S0004/mint_0004_NG_ZW_C5_20230908165333.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "QS",
+      "image_path": "NG/QS/S0005/mint_0005_NG_QS_C1_20230908175122.jpg",
+      "mask_path": "NG/QS/S0005/mint_0005_NG_QS_C1_20230908175122.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "QS",
+      "image_path": "NG/QS/S0005/mint_0005_NG_QS_C2_20230908175122.jpg",
+      "mask_path": "NG/QS/S0005/mint_0005_NG_QS_C2_20230908175122.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "NG/QS/S0005/mint_0005_NG_QS_C3_20230908175122.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "QS",
+      "image_path": "NG/QS/S0005/mint_0005_NG_QS_C4_20230908175122.jpg",
+      "mask_path": "NG/QS/S0005/mint_0005_NG_QS_C4_20230908175122.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "QS",
+      "image_path": "NG/QS/S0005/mint_0005_NG_QS_C5_20230908175122.jpg",
+      "mask_path": "NG/QS/S0005/mint_0005_NG_QS_C5_20230908175122.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "YW",
+      "image_path": "NG/YW/S0005/mint_0005_NG_YW_C1_20230910110656.jpg",
+      "mask_path": "NG/YW/S0005/mint_0005_NG_YW_C1_20230910110656.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "YW",
+      "image_path": "NG/YW/S0005/mint_0005_NG_YW_C2_20230910110656.jpg",
+      "mask_path": "NG/YW/S0005/mint_0005_NG_YW_C2_20230910110656.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "NG/YW/S0005/mint_0005_NG_YW_C3_20230910110656.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "NG/YW/S0005/mint_0005_NG_YW_C4_20230910110656.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "YW",
+      "image_path": "NG/YW/S0005/mint_0005_NG_YW_C5_20230910110656.jpg",
+      "mask_path": "NG/YW/S0005/mint_0005_NG_YW_C5_20230910110656.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "ZW",
+      "image_path": "NG/ZW/S0005/mint_0005_NG_ZW_C1_20230908165341.jpg",
+      "mask_path": "NG/ZW/S0005/mint_0005_NG_ZW_C1_20230908165341.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "ZW",
+      "image_path": "NG/ZW/S0005/mint_0005_NG_ZW_C2_20230908165341.jpg",
+      "mask_path": "NG/ZW/S0005/mint_0005_NG_ZW_C2_20230908165341.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "ZW",
+      "image_path": "NG/ZW/S0005/mint_0005_NG_ZW_C3_20230908165341.jpg",
+      "mask_path": "NG/ZW/S0005/mint_0005_NG_ZW_C3_20230908165341.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "ZW",
+      "image_path": "NG/ZW/S0005/mint_0005_NG_ZW_C4_20230908165341.jpg",
+      "mask_path": "NG/ZW/S0005/mint_0005_NG_ZW_C4_20230908165341.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "ZW",
+      "image_path": "NG/ZW/S0005/mint_0005_NG_ZW_C5_20230908165341.jpg",
+      "mask_path": "NG/ZW/S0005/mint_0005_NG_ZW_C5_20230908165341.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "NG/QS/S0006/mint_0006_NG_QS_C1_20230908175146.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "NG/QS/S0006/mint_0006_NG_QS_C2_20230908175146.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "QS",
+      "image_path": "NG/QS/S0006/mint_0006_NG_QS_C3_20230908175146.jpg",
+      "mask_path": "NG/QS/S0006/mint_0006_NG_QS_C3_20230908175146.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "QS",
+      "image_path": "NG/QS/S0006/mint_0006_NG_QS_C4_20230908175146.jpg",
+      "mask_path": "NG/QS/S0006/mint_0006_NG_QS_C4_20230908175146.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "NG/QS/S0006/mint_0006_NG_QS_C5_20230908175146.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "YW",
+      "image_path": "NG/YW/S0006/mint_0006_NG_YW_C1_20230910110743.jpg",
+      "mask_path": "NG/YW/S0006/mint_0006_NG_YW_C1_20230910110743.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "YW",
+      "image_path": "NG/YW/S0006/mint_0006_NG_YW_C2_20230910110743.jpg",
+      "mask_path": "NG/YW/S0006/mint_0006_NG_YW_C2_20230910110743.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "NG/YW/S0006/mint_0006_NG_YW_C3_20230910110743.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "YW",
+      "image_path": "NG/YW/S0006/mint_0006_NG_YW_C4_20230910110743.jpg",
+      "mask_path": "NG/YW/S0006/mint_0006_NG_YW_C4_20230910110743.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "NG/YW/S0006/mint_0006_NG_YW_C5_20230910110743.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "ZW",
+      "image_path": "NG/ZW/S0006/mint_0006_NG_ZW_C1_20230908165350.jpg",
+      "mask_path": "NG/ZW/S0006/mint_0006_NG_ZW_C1_20230908165350.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "ZW",
+      "image_path": "NG/ZW/S0006/mint_0006_NG_ZW_C2_20230908165350.jpg",
+      "mask_path": "NG/ZW/S0006/mint_0006_NG_ZW_C2_20230908165350.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "ZW",
+      "image_path": "NG/ZW/S0006/mint_0006_NG_ZW_C3_20230908165350.jpg",
+      "mask_path": "NG/ZW/S0006/mint_0006_NG_ZW_C3_20230908165350.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "ZW",
+      "image_path": "NG/ZW/S0006/mint_0006_NG_ZW_C4_20230908165350.jpg",
+      "mask_path": "NG/ZW/S0006/mint_0006_NG_ZW_C4_20230908165350.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "ZW",
+      "image_path": "NG/ZW/S0006/mint_0006_NG_ZW_C5_20230908165350.jpg",
+      "mask_path": "NG/ZW/S0006/mint_0006_NG_ZW_C5_20230908165350.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "NG/QS/S0007/mint_0007_NG_QS_C1_20230908175157.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "QS",
+      "image_path": "NG/QS/S0007/mint_0007_NG_QS_C2_20230908175157.jpg",
+      "mask_path": "NG/QS/S0007/mint_0007_NG_QS_C2_20230908175157.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "QS",
+      "image_path": "NG/QS/S0007/mint_0007_NG_QS_C3_20230908175157.jpg",
+      "mask_path": "NG/QS/S0007/mint_0007_NG_QS_C3_20230908175157.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "OK",
+      "image_path": "NG/QS/S0007/mint_0007_NG_QS_C4_20230908175157.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "QS",
+      "image_path": "NG/QS/S0007/mint_0007_NG_QS_C5_20230908175157.jpg",
+      "mask_path": "NG/QS/S0007/mint_0007_NG_QS_C5_20230908175157.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "YW",
+      "image_path": "NG/YW/S0007/mint_0007_NG_YW_C1_20230910110814.jpg",
+      "mask_path": "NG/YW/S0007/mint_0007_NG_YW_C1_20230910110814.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "YW",
+      "image_path": "NG/YW/S0007/mint_0007_NG_YW_C2_20230910110814.jpg",
+      "mask_path": "NG/YW/S0007/mint_0007_NG_YW_C2_20230910110814.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "YW",
+      "image_path": "NG/YW/S0007/mint_0007_NG_YW_C3_20230910110814.jpg",
+      "mask_path": "NG/YW/S0007/mint_0007_NG_YW_C3_20230910110814.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "YW",
+      "image_path": "NG/YW/S0007/mint_0007_NG_YW_C4_20230910110814.jpg",
+      "mask_path": "NG/YW/S0007/mint_0007_NG_YW_C4_20230910110814.png"
+    },
+    {
+      "category": "mint",
+      "anomaly_class": "YW",
+      "image_path": "NG/YW/S0007/mint_0007_NG_YW_C5_20230910110814.jpg",
+      "mask_path": "NG/YW/S0007/mint_0007_NG_YW_C5_20230910110814.png"
+    }
+  ]
+}

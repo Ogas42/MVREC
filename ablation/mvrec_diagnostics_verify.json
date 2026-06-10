@@ -1,0 +1,415 @@
+{
+  "status": "pass",
+  "mvad_root": "F:\\baseline\\MVAD",
+  "seed": 11,
+  "batch_size": 2,
+  "topk": 4,
+  "checks": [
+    {
+      "scale": 0,
+      "output_shape": [
+        2,
+        64,
+        64,
+        64
+      ],
+      "diag": {
+        "target_dev": {
+          "shape": [
+            2,
+            196,
+            1
+          ],
+          "expected": [
+            2,
+            196,
+            1
+          ],
+          "status": "pass"
+        },
+        "adaptive_mask": {
+          "shape": [
+            2,
+            196,
+            1
+          ],
+          "expected": [
+            2,
+            196,
+            1
+          ],
+          "status": "pass"
+        },
+        "query_mask": {
+          "shape": [
+            2,
+            196,
+            1
+          ],
+          "expected": [
+            2,
+            196,
+            1
+          ],
+          "status": "pass"
+        },
+        "support_dev": {
+          "shape": [
+            2,
+            784
+          ],
+          "expected": [
+            2,
+            784
+          ],
+          "status": "pass"
+        },
+        "load": {
+          "shape": [
+            2,
+            784
+          ],
+          "expected": [
+            2,
+            784
+          ],
+          "status": "pass"
+        },
+        "overuse": {
+          "shape": [
+            2,
+            784
+          ],
+          "expected": [
+            2,
+            784
+          ],
+          "status": "pass"
+        },
+        "score_raw": {
+          "shape": [
+            2,
+            196,
+            784
+          ],
+          "expected": [
+            2,
+            196,
+            784
+          ],
+          "status": "pass"
+        },
+        "score_calibrated": {
+          "shape": [
+            2,
+            196,
+            784
+          ],
+          "expected": [
+            2,
+            196,
+            784
+          ],
+          "status": "pass"
+        },
+        "topk_index": {
+          "shape": [
+            2,
+            196,
+            4
+          ],
+          "expected": [
+            2,
+            196,
+            4
+          ],
+          "status": "pass"
+        },
+        "gate": {
+          "shape": [
+            2,
+            196,
+            1
+          ],
+          "expected": [
+            2,
+            196,
+            1
+          ],
+          "status": "pass"
+        }
+      }
+    },
+    {
+      "scale": 1,
+      "output_shape": [
+        2,
+        32,
+        32,
+        128
+      ],
+      "diag": {
+        "target_dev": {
+          "shape": [
+            2,
+            81,
+            1
+          ],
+          "expected": [
+            2,
+            81,
+            1
+          ],
+          "status": "pass"
+        },
+        "adaptive_mask": {
+          "shape": [
+            2,
+            81,
+            1
+          ],
+          "expected": [
+            2,
+            81,
+            1
+          ],
+          "status": "pass"
+        },
+        "query_mask": {
+          "shape": [
+            2,
+            81,
+            1
+          ],
+          "expected": [
+            2,
+            81,
+            1
+          ],
+          "status": "pass"
+        },
+        "support_dev": {
+          "shape": [
+            2,
+            324
+          ],
+          "expected": [
+            2,
+            324
+          ],
+          "status": "pass"
+        },
+        "load": {
+          "shape": [
+            2,
+            324
+          ],
+          "expected": [
+            2,
+            324
+          ],
+          "status": "pass"
+        },
+        "overuse": {
+          "shape": [
+            2,
+            324
+          ],
+          "expected": [
+            2,
+            324
+          ],
+          "status": "pass"
+        },
+        "score_raw": {
+          "shape": [
+            2,
+            81,
+            324
+          ],
+          "expected": [
+            2,
+            81,
+            324
+          ],
+          "status": "pass"
+        },
+        "score_calibrated": {
+          "shape": [
+            2,
+            81,
+            324
+          ],
+          "expected": [
+            2,
+            81,
+            324
+          ],
+          "status": "pass"
+        },
+        "topk_index": {
+          "shape": [
+            2,
+            81,
+            4
+          ],
+          "expected": [
+            2,
+            81,
+            4
+          ],
+          "status": "pass"
+        },
+        "gate": {
+          "shape": [
+            2,
+            81,
+            1
+          ],
+          "expected": [
+            2,
+            81,
+            1
+          ],
+          "status": "pass"
+        }
+      }
+    },
+    {
+      "scale": 2,
+      "output_shape": [
+        2,
+        16,
+        16,
+        256
+      ],
+      "diag": {
+        "target_dev": {
+          "shape": [
+            2,
+            36,
+            1
+          ],
+          "expected": [
+            2,
+            36,
+            1
+          ],
+          "status": "pass"
+        },
+        "adaptive_mask": {
+          "shape": [
+            2,
+            36,
+            1
+          ],
+          "expected": [
+            2,
+            36,
+            1
+          ],
+          "status": "pass"
+        },
+        "query_mask": {
+          "shape": [
+            2,
+            36,
+            1
+          ],
+          "expected": [
+            2,
+            36,
+            1
+          ],
+          "status": "pass"
+        },
+        "support_dev": {
+          "shape": [
+            2,
+            144
+          ],
+          "expected": [
+            2,
+            144
+          ],
+          "status": "pass"
+        },
+        "load": {
+          "shape": [
+            2,
+            144
+          ],
+          "expected": [
+            2,
+            144
+          ],
+          "status": "pass"
+        },
+        "overuse": {
+          "shape": [
+            2,
+            144
+          ],
+          "expected": [
+            2,
+            144
+          ],
+          "status": "pass"
+        },
+        "score_raw": {
+          "shape": [
+            2,
+            36,
+            144
+          ],
+          "expected": [
+            2,
+            36,
+            144
+          ],
+          "status": "pass"
+        },
+        "score_calibrated": {
+          "shape": [
+            2,
+            36,
+            144
+          ],
+          "expected": [
+            2,
+            36,
+            144
+          ],
+          "status": "pass"
+        },
+        "topk_index": {
+          "shape": [
+            2,
+            36,
+            4
+          ],
+          "expected": [
+            2,
+            36,
+            4
+          ],
+          "status": "pass"
+        },
+        "gate": {
+          "shape": [
+            2,
+            36,
+            1
+          ],
+          "expected": [
+            2,
+            36,
+            1
+          ],
+          "status": "pass"
+        }
+      }
+    }
+  ],
+  "failures": []
+}

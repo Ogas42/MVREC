@@ -1,0 +1,1211 @@
+{
+  "meta": {
+    "prefix": "pcb/",
+    "normal_class": "OK",
+    "pre_transform": false
+  },
+  "train": [
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0004/pcb_0004_OK_C1_20231027155941.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0004/pcb_0004_OK_C2_20231027155941.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0004/pcb_0004_OK_C3_20231027155941.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0004/pcb_0004_OK_C4_20231027155941.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0004/pcb_0004_OK_C5_20231027155941.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0006/pcb_0006_OK_C1_20231027160028.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0006/pcb_0006_OK_C2_20231027160028.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0006/pcb_0006_OK_C3_20231027160028.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0006/pcb_0006_OK_C4_20231027160028.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0006/pcb_0006_OK_C5_20231027160028.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0007/pcb_0007_OK_C1_20231027160348.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0007/pcb_0007_OK_C2_20231027160348.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0007/pcb_0007_OK_C3_20231027160348.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0007/pcb_0007_OK_C4_20231027160348.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0007/pcb_0007_OK_C5_20231027160348.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0009/pcb_0009_OK_C1_20231027160443.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0009/pcb_0009_OK_C2_20231027160443.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0009/pcb_0009_OK_C3_20231027160443.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0009/pcb_0009_OK_C4_20231027160443.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0009/pcb_0009_OK_C5_20231027160443.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0010/pcb_0010_OK_C1_20231027160454.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0010/pcb_0010_OK_C2_20231027160454.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0010/pcb_0010_OK_C3_20231027160454.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0010/pcb_0010_OK_C4_20231027160454.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0010/pcb_0010_OK_C5_20231027160454.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0011/pcb_0011_OK_C1_20231027160503.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0011/pcb_0011_OK_C2_20231027160503.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0011/pcb_0011_OK_C3_20231027160503.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0011/pcb_0011_OK_C4_20231027160503.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0011/pcb_0011_OK_C5_20231027160503.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0012/pcb_0012_OK_C1_20231027160513.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0012/pcb_0012_OK_C2_20231027160513.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0012/pcb_0012_OK_C3_20231027160513.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0012/pcb_0012_OK_C4_20231027160513.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0012/pcb_0012_OK_C5_20231027160513.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0015/pcb_0015_OK_C1_20231027160600.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0015/pcb_0015_OK_C2_20231027160600.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0015/pcb_0015_OK_C3_20231027160600.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0015/pcb_0015_OK_C4_20231027160600.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0015/pcb_0015_OK_C5_20231027160600.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0016/pcb_0016_OK_C1_20231027160609.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0016/pcb_0016_OK_C2_20231027160609.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0016/pcb_0016_OK_C3_20231027160609.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0016/pcb_0016_OK_C4_20231027160609.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0016/pcb_0016_OK_C5_20231027160609.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0017/pcb_0017_OK_C1_20231027160650.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0017/pcb_0017_OK_C2_20231027160650.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0017/pcb_0017_OK_C3_20231027160650.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0017/pcb_0017_OK_C4_20231027160650.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0017/pcb_0017_OK_C5_20231027160650.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0019/pcb_0019_OK_C1_20231027160755.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0019/pcb_0019_OK_C2_20231027160755.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0019/pcb_0019_OK_C3_20231027160755.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0019/pcb_0019_OK_C4_20231027160755.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0019/pcb_0019_OK_C5_20231027160755.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0027/pcb_0027_OK_C1_20231027161501.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0027/pcb_0027_OK_C2_20231027161501.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0027/pcb_0027_OK_C3_20231027161501.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0027/pcb_0027_OK_C4_20231027161501.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0027/pcb_0027_OK_C5_20231027161501.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0029/pcb_0029_OK_C1_20231027161517.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0029/pcb_0029_OK_C2_20231027161517.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0029/pcb_0029_OK_C3_20231027161517.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0029/pcb_0029_OK_C4_20231027161517.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0029/pcb_0029_OK_C5_20231027161517.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0030/pcb_0030_OK_C1_20231027161756.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0030/pcb_0030_OK_C2_20231027161756.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0030/pcb_0030_OK_C3_20231027161756.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0030/pcb_0030_OK_C4_20231027161756.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0030/pcb_0030_OK_C5_20231027161756.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0032/pcb_0032_OK_C1_20231027161812.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0032/pcb_0032_OK_C2_20231027161812.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0032/pcb_0032_OK_C3_20231027161812.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0032/pcb_0032_OK_C4_20231027161812.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0032/pcb_0032_OK_C5_20231027161812.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0033/pcb_0033_OK_C1_20231027161824.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0033/pcb_0033_OK_C2_20231027161824.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0033/pcb_0033_OK_C3_20231027161824.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0033/pcb_0033_OK_C4_20231027161824.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0033/pcb_0033_OK_C5_20231027161824.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0035/pcb_0035_OK_C1_20231027162013.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0035/pcb_0035_OK_C2_20231027162013.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0035/pcb_0035_OK_C3_20231027162013.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0035/pcb_0035_OK_C4_20231027162013.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0035/pcb_0035_OK_C5_20231027162013.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0037/pcb_0037_OK_C1_20231027162031.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0037/pcb_0037_OK_C2_20231027162031.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0037/pcb_0037_OK_C3_20231027162031.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0037/pcb_0037_OK_C4_20231027162031.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0037/pcb_0037_OK_C5_20231027162031.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0040/pcb_0040_OK_C1_20231027162327.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0040/pcb_0040_OK_C2_20231027162327.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0040/pcb_0040_OK_C3_20231027162327.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0040/pcb_0040_OK_C4_20231027162327.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0040/pcb_0040_OK_C5_20231027162327.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0041/pcb_0041_OK_C1_20231027162340.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0041/pcb_0041_OK_C2_20231027162340.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0041/pcb_0041_OK_C3_20231027162340.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0041/pcb_0041_OK_C4_20231027162340.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0041/pcb_0041_OK_C5_20231027162340.jpg",
+      "mask_path": null
+    }
+  ],
+  "test": [
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0001/pcb_0001_OK_C1_20231027155851.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0001/pcb_0001_OK_C2_20231027155851.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0001/pcb_0001_OK_C3_20231027155851.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0001/pcb_0001_OK_C4_20231027155851.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0001/pcb_0001_OK_C5_20231027155851.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0002/pcb_0002_OK_C1_20231027155917.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0002/pcb_0002_OK_C2_20231027155917.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0002/pcb_0002_OK_C3_20231027155917.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0002/pcb_0002_OK_C4_20231027155917.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0002/pcb_0002_OK_C5_20231027155917.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0003/pcb_0003_OK_C1_20231027155930.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0003/pcb_0003_OK_C2_20231027155930.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0003/pcb_0003_OK_C3_20231027155930.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0003/pcb_0003_OK_C4_20231027155930.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0003/pcb_0003_OK_C5_20231027155930.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0005/pcb_0005_OK_C1_20231027155953.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0005/pcb_0005_OK_C2_20231027155953.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0005/pcb_0005_OK_C3_20231027155953.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0005/pcb_0005_OK_C4_20231027155953.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0005/pcb_0005_OK_C5_20231027155953.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0008/pcb_0008_OK_C1_20231027160357.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0008/pcb_0008_OK_C2_20231027160357.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0008/pcb_0008_OK_C3_20231027160357.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0008/pcb_0008_OK_C4_20231027160357.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0008/pcb_0008_OK_C5_20231027160357.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0013/pcb_0013_OK_C1_20231027160523.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0013/pcb_0013_OK_C2_20231027160523.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0013/pcb_0013_OK_C3_20231027160523.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0013/pcb_0013_OK_C4_20231027160523.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0013/pcb_0013_OK_C5_20231027160523.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0014/pcb_0014_OK_C1_20231027160533.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0014/pcb_0014_OK_C2_20231027160533.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0014/pcb_0014_OK_C3_20231027160533.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0014/pcb_0014_OK_C4_20231027160533.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0014/pcb_0014_OK_C5_20231027160533.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0018/pcb_0018_OK_C1_20231027160746.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0018/pcb_0018_OK_C2_20231027160746.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0018/pcb_0018_OK_C3_20231027160746.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0018/pcb_0018_OK_C4_20231027160746.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0018/pcb_0018_OK_C5_20231027160746.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0020/pcb_0020_OK_C1_20231027160841.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0020/pcb_0020_OK_C2_20231027160841.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0020/pcb_0020_OK_C3_20231027160841.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0020/pcb_0020_OK_C4_20231027160841.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0020/pcb_0020_OK_C5_20231027160841.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0021/pcb_0021_OK_C1_20231027160850.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0021/pcb_0021_OK_C2_20231027160850.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0021/pcb_0021_OK_C3_20231027160850.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0021/pcb_0021_OK_C4_20231027160850.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0021/pcb_0021_OK_C5_20231027160850.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "HS",
+      "image_path": "NG/HS/S0001/pcb_0001_NG_HS_C1_20231028093757.jpg",
+      "mask_path": "NG/HS/S0001/pcb_0001_NG_HS_C1_20231028093757.png"
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "HS",
+      "image_path": "NG/HS/S0001/pcb_0001_NG_HS_C2_20231028093757.jpg",
+      "mask_path": "NG/HS/S0001/pcb_0001_NG_HS_C2_20231028093757.png"
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "HS",
+      "image_path": "NG/HS/S0001/pcb_0001_NG_HS_C3_20231028093757.jpg",
+      "mask_path": "NG/HS/S0001/pcb_0001_NG_HS_C3_20231028093757.png"
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "HS",
+      "image_path": "NG/HS/S0001/pcb_0001_NG_HS_C4_20231028093757.jpg",
+      "mask_path": "NG/HS/S0001/pcb_0001_NG_HS_C4_20231028093757.png"
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "HS",
+      "image_path": "NG/HS/S0001/pcb_0001_NG_HS_C5_20231028093757.jpg",
+      "mask_path": "NG/HS/S0001/pcb_0001_NG_HS_C5_20231028093757.png"
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "QS",
+      "image_path": "NG/QS/S0001/pcb_0001_NG_QS_C1_20231028094158.jpg",
+      "mask_path": "NG/QS/S0001/pcb_0001_NG_QS_C1_20231028094158.png"
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "QS",
+      "image_path": "NG/QS/S0001/pcb_0001_NG_QS_C2_20231028094158.jpg",
+      "mask_path": "NG/QS/S0001/pcb_0001_NG_QS_C2_20231028094158.png"
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "QS",
+      "image_path": "NG/QS/S0001/pcb_0001_NG_QS_C3_20231028094158.jpg",
+      "mask_path": "NG/QS/S0001/pcb_0001_NG_QS_C3_20231028094158.png"
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "QS",
+      "image_path": "NG/QS/S0001/pcb_0001_NG_QS_C4_20231028094158.jpg",
+      "mask_path": "NG/QS/S0001/pcb_0001_NG_QS_C4_20231028094158.png"
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "QS",
+      "image_path": "NG/QS/S0001/pcb_0001_NG_QS_C5_20231028094158.jpg",
+      "mask_path": "NG/QS/S0001/pcb_0001_NG_QS_C5_20231028094158.png"
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "YW",
+      "image_path": "NG/YW/S0001/pcb_0001_NG_YW_C1_20231029113856.jpg",
+      "mask_path": "NG/YW/S0001/pcb_0001_NG_YW_C1_20231029113856.png"
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "YW",
+      "image_path": "NG/YW/S0001/pcb_0001_NG_YW_C2_20231029113856.jpg",
+      "mask_path": "NG/YW/S0001/pcb_0001_NG_YW_C2_20231029113856.png"
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "YW",
+      "image_path": "NG/YW/S0001/pcb_0001_NG_YW_C3_20231029113856.jpg",
+      "mask_path": "NG/YW/S0001/pcb_0001_NG_YW_C3_20231029113856.png"
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "YW",
+      "image_path": "NG/YW/S0001/pcb_0001_NG_YW_C4_20231029113856.jpg",
+      "mask_path": "NG/YW/S0001/pcb_0001_NG_YW_C4_20231029113856.png"
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "YW",
+      "image_path": "NG/YW/S0001/pcb_0001_NG_YW_C5_20231029113856.jpg",
+      "mask_path": "NG/YW/S0001/pcb_0001_NG_YW_C5_20231029113856.png"
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "ZW",
+      "image_path": "NG/ZW/S0001/pcb_0001_NG_ZW_C1_20231028093901.jpg",
+      "mask_path": "NG/ZW/S0001/pcb_0001_NG_ZW_C1_20231028093901.png"
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "ZW",
+      "image_path": "NG/ZW/S0001/pcb_0001_NG_ZW_C2_20231028093901.jpg",
+      "mask_path": "NG/ZW/S0001/pcb_0001_NG_ZW_C2_20231028093901.png"
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "ZW",
+      "image_path": "NG/ZW/S0001/pcb_0001_NG_ZW_C3_20231028093901.jpg",
+      "mask_path": "NG/ZW/S0001/pcb_0001_NG_ZW_C3_20231028093901.png"
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "ZW",
+      "image_path": "NG/ZW/S0001/pcb_0001_NG_ZW_C4_20231028093901.jpg",
+      "mask_path": "NG/ZW/S0001/pcb_0001_NG_ZW_C4_20231028093901.png"
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "ZW",
+      "image_path": "NG/ZW/S0001/pcb_0001_NG_ZW_C5_20231028093901.jpg",
+      "mask_path": "NG/ZW/S0001/pcb_0001_NG_ZW_C5_20231028093901.png"
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "NG/HS/S0002/pcb_0002_NG_HS_C1_20231028093811.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "NG/HS/S0002/pcb_0002_NG_HS_C2_20231028093811.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "NG/HS/S0002/pcb_0002_NG_HS_C3_20231028093811.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "HS",
+      "image_path": "NG/HS/S0002/pcb_0002_NG_HS_C4_20231028093811.jpg",
+      "mask_path": "NG/HS/S0002/pcb_0002_NG_HS_C4_20231028093811.png"
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "NG/HS/S0002/pcb_0002_NG_HS_C5_20231028093811.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "OK",
+      "image_path": "NG/QS/S0002/pcb_0002_NG_QS_C1_20231029100347.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "QS",
+      "image_path": "NG/QS/S0002/pcb_0002_NG_QS_C2_20231029100347.jpg",
+      "mask_path": "NG/QS/S0002/pcb_0002_NG_QS_C2_20231029100347.png"
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "QS",
+      "image_path": "NG/QS/S0002/pcb_0002_NG_QS_C3_20231029100347.jpg",
+      "mask_path": "NG/QS/S0002/pcb_0002_NG_QS_C3_20231029100347.png"
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "QS",
+      "image_path": "NG/QS/S0002/pcb_0002_NG_QS_C4_20231029100347.jpg",
+      "mask_path": "NG/QS/S0002/pcb_0002_NG_QS_C4_20231029100347.png"
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "QS",
+      "image_path": "NG/QS/S0002/pcb_0002_NG_QS_C5_20231029100347.jpg",
+      "mask_path": "NG/QS/S0002/pcb_0002_NG_QS_C5_20231029100347.png"
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "YW",
+      "image_path": "NG/YW/S0002/pcb_0002_NG_YW_C1_20231029114119.jpg",
+      "mask_path": "NG/YW/S0002/pcb_0002_NG_YW_C1_20231029114119.png"
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "YW",
+      "image_path": "NG/YW/S0002/pcb_0002_NG_YW_C2_20231029114119.jpg",
+      "mask_path": "NG/YW/S0002/pcb_0002_NG_YW_C2_20231029114119.png"
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "YW",
+      "image_path": "NG/YW/S0002/pcb_0002_NG_YW_C3_20231029114119.jpg",
+      "mask_path": "NG/YW/S0002/pcb_0002_NG_YW_C3_20231029114119.png"
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "YW",
+      "image_path": "NG/YW/S0002/pcb_0002_NG_YW_C4_20231029114119.jpg",
+      "mask_path": "NG/YW/S0002/pcb_0002_NG_YW_C4_20231029114119.png"
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "YW",
+      "image_path": "NG/YW/S0002/pcb_0002_NG_YW_C5_20231029114119.jpg",
+      "mask_path": "NG/YW/S0002/pcb_0002_NG_YW_C5_20231029114119.png"
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "ZW",
+      "image_path": "NG/ZW/S0002/pcb_0002_NG_ZW_C1_20231028093914.jpg",
+      "mask_path": "NG/ZW/S0002/pcb_0002_NG_ZW_C1_20231028093914.png"
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "ZW",
+      "image_path": "NG/ZW/S0002/pcb_0002_NG_ZW_C2_20231028093914.jpg",
+      "mask_path": "NG/ZW/S0002/pcb_0002_NG_ZW_C2_20231028093914.png"
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "ZW",
+      "image_path": "NG/ZW/S0002/pcb_0002_NG_ZW_C3_20231028093914.jpg",
+      "mask_path": "NG/ZW/S0002/pcb_0002_NG_ZW_C3_20231028093914.png"
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "ZW",
+      "image_path": "NG/ZW/S0002/pcb_0002_NG_ZW_C4_20231028093914.jpg",
+      "mask_path": "NG/ZW/S0002/pcb_0002_NG_ZW_C4_20231028093914.png"
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "ZW",
+      "image_path": "NG/ZW/S0002/pcb_0002_NG_ZW_C5_20231028093914.jpg",
+      "mask_path": "NG/ZW/S0002/pcb_0002_NG_ZW_C5_20231028093914.png"
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "HS",
+      "image_path": "NG/HS/S0003/pcb_0003_NG_HS_C1_20231028114201.jpg",
+      "mask_path": "NG/HS/S0003/pcb_0003_NG_HS_C1_20231028114201.png"
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "HS",
+      "image_path": "NG/HS/S0003/pcb_0003_NG_HS_C2_20231028114201.jpg",
+      "mask_path": "NG/HS/S0003/pcb_0003_NG_HS_C2_20231028114201.png"
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "HS",
+      "image_path": "NG/HS/S0003/pcb_0003_NG_HS_C3_20231028114201.jpg",
+      "mask_path": "NG/HS/S0003/pcb_0003_NG_HS_C3_20231028114201.png"
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "HS",
+      "image_path": "NG/HS/S0003/pcb_0003_NG_HS_C4_20231028114201.jpg",
+      "mask_path": "NG/HS/S0003/pcb_0003_NG_HS_C4_20231028114201.png"
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "HS",
+      "image_path": "NG/HS/S0003/pcb_0003_NG_HS_C5_20231028114201.jpg",
+      "mask_path": "NG/HS/S0003/pcb_0003_NG_HS_C5_20231028114201.png"
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "QS",
+      "image_path": "NG/QS/S0003/pcb_0003_NG_QS_C1_20231029104558.jpg",
+      "mask_path": "NG/QS/S0003/pcb_0003_NG_QS_C1_20231029104558.png"
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "QS",
+      "image_path": "NG/QS/S0003/pcb_0003_NG_QS_C2_20231029104558.jpg",
+      "mask_path": "NG/QS/S0003/pcb_0003_NG_QS_C2_20231029104558.png"
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "QS",
+      "image_path": "NG/QS/S0003/pcb_0003_NG_QS_C3_20231029104558.jpg",
+      "mask_path": "NG/QS/S0003/pcb_0003_NG_QS_C3_20231029104558.png"
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "QS",
+      "image_path": "NG/QS/S0003/pcb_0003_NG_QS_C4_20231029104558.jpg",
+      "mask_path": "NG/QS/S0003/pcb_0003_NG_QS_C4_20231029104558.png"
+    },
+    {
+      "category": "pcb",
+      "anomaly_class": "QS",
+      "image_path": "NG/QS/S0003/pcb_0003_NG_QS_C5_20231029104558.jpg",
+      "mask_path": "NG/QS/S0003/pcb_0003_NG_QS_C5_20231029104558.png"
+    }
+  ]
+}

@@ -1,0 +1,1211 @@
+{
+  "meta": {
+    "prefix": "audiojack/",
+    "normal_class": "OK",
+    "pre_transform": false
+  },
+  "train": [
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0004/audiojack_0004_OK_C1_20231021130716.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0004/audiojack_0004_OK_C2_20231021130716.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0004/audiojack_0004_OK_C3_20231021130716.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0004/audiojack_0004_OK_C4_20231021130716.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0004/audiojack_0004_OK_C5_20231021130716.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0007/audiojack_0007_OK_C1_20231021130744.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0007/audiojack_0007_OK_C2_20231021130744.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0007/audiojack_0007_OK_C3_20231021130744.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0007/audiojack_0007_OK_C4_20231021130744.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0007/audiojack_0007_OK_C5_20231021130744.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0010/audiojack_0010_OK_C1_20231021130814.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0010/audiojack_0010_OK_C2_20231021130814.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0010/audiojack_0010_OK_C3_20231021130814.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0010/audiojack_0010_OK_C4_20231021130814.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0010/audiojack_0010_OK_C5_20231021130814.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0011/audiojack_0011_OK_C1_20231021130823.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0011/audiojack_0011_OK_C2_20231021130823.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0011/audiojack_0011_OK_C3_20231021130823.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0011/audiojack_0011_OK_C4_20231021130823.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0011/audiojack_0011_OK_C5_20231021130823.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0014/audiojack_0014_OK_C1_20231021130910.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0014/audiojack_0014_OK_C2_20231021130910.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0014/audiojack_0014_OK_C3_20231021130910.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0014/audiojack_0014_OK_C4_20231021130910.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0014/audiojack_0014_OK_C5_20231021130910.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0015/audiojack_0015_OK_C1_20231021130918.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0015/audiojack_0015_OK_C2_20231021130918.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0015/audiojack_0015_OK_C3_20231021130918.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0015/audiojack_0015_OK_C4_20231021130918.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0015/audiojack_0015_OK_C5_20231021130918.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0018/audiojack_0018_OK_C1_20231021131016.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0018/audiojack_0018_OK_C2_20231021131016.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0018/audiojack_0018_OK_C3_20231021131016.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0018/audiojack_0018_OK_C4_20231021131016.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0018/audiojack_0018_OK_C5_20231021131016.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0022/audiojack_0022_OK_C1_20231021131108.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0022/audiojack_0022_OK_C2_20231021131108.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0022/audiojack_0022_OK_C3_20231021131108.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0022/audiojack_0022_OK_C4_20231021131108.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0022/audiojack_0022_OK_C5_20231021131108.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0025/audiojack_0025_OK_C1_20231021131132.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0025/audiojack_0025_OK_C2_20231021131132.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0025/audiojack_0025_OK_C3_20231021131132.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0025/audiojack_0025_OK_C4_20231021131132.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0025/audiojack_0025_OK_C5_20231021131132.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0027/audiojack_0027_OK_C1_20231021131153.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0027/audiojack_0027_OK_C2_20231021131153.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0027/audiojack_0027_OK_C3_20231021131153.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0027/audiojack_0027_OK_C4_20231021131153.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0027/audiojack_0027_OK_C5_20231021131153.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0028/audiojack_0028_OK_C1_20231021131209.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0028/audiojack_0028_OK_C2_20231021131209.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0028/audiojack_0028_OK_C3_20231021131209.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0028/audiojack_0028_OK_C4_20231021131209.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0028/audiojack_0028_OK_C5_20231021131209.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0029/audiojack_0029_OK_C1_20231021131221.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0029/audiojack_0029_OK_C2_20231021131221.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0029/audiojack_0029_OK_C3_20231021131221.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0029/audiojack_0029_OK_C4_20231021131221.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0029/audiojack_0029_OK_C5_20231021131221.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0032/audiojack_0032_OK_C1_20231021131305.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0032/audiojack_0032_OK_C2_20231021131305.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0032/audiojack_0032_OK_C3_20231021131305.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0032/audiojack_0032_OK_C4_20231021131305.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0032/audiojack_0032_OK_C5_20231021131305.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0034/audiojack_0034_OK_C1_20231021131324.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0034/audiojack_0034_OK_C2_20231021131324.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0034/audiojack_0034_OK_C3_20231021131324.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0034/audiojack_0034_OK_C4_20231021131324.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0034/audiojack_0034_OK_C5_20231021131324.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0036/audiojack_0036_OK_C1_20231021131348.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0036/audiojack_0036_OK_C2_20231021131348.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0036/audiojack_0036_OK_C3_20231021131348.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0036/audiojack_0036_OK_C4_20231021131348.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0036/audiojack_0036_OK_C5_20231021131348.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0037/audiojack_0037_OK_C1_20231021131357.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0037/audiojack_0037_OK_C2_20231021131357.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0037/audiojack_0037_OK_C3_20231021131357.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0037/audiojack_0037_OK_C4_20231021131357.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0037/audiojack_0037_OK_C5_20231021131357.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0041/audiojack_0041_OK_C1_20231021131449.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0041/audiojack_0041_OK_C2_20231021131449.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0041/audiojack_0041_OK_C3_20231021131449.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0041/audiojack_0041_OK_C4_20231021131449.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0041/audiojack_0041_OK_C5_20231021131449.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0047/audiojack_0047_OK_C1_20231021131738.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0047/audiojack_0047_OK_C2_20231021131738.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0047/audiojack_0047_OK_C3_20231021131738.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0047/audiojack_0047_OK_C4_20231021131738.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0047/audiojack_0047_OK_C5_20231021131738.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0048/audiojack_0048_OK_C1_20231021131749.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0048/audiojack_0048_OK_C2_20231021131749.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0048/audiojack_0048_OK_C3_20231021131749.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0048/audiojack_0048_OK_C4_20231021131749.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0048/audiojack_0048_OK_C5_20231021131749.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0052/audiojack_0052_OK_C1_20231021131844.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0052/audiojack_0052_OK_C2_20231021131844.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0052/audiojack_0052_OK_C3_20231021131844.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0052/audiojack_0052_OK_C4_20231021131844.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0052/audiojack_0052_OK_C5_20231021131844.jpg",
+      "mask_path": null
+    }
+  ],
+  "test": [
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0001/audiojack_0001_OK_C1_20231021130235.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0001/audiojack_0001_OK_C2_20231021130235.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0001/audiojack_0001_OK_C3_20231021130235.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0001/audiojack_0001_OK_C4_20231021130235.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0001/audiojack_0001_OK_C5_20231021130235.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0002/audiojack_0002_OK_C1_20231021130649.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0002/audiojack_0002_OK_C2_20231021130649.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0002/audiojack_0002_OK_C3_20231021130649.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0002/audiojack_0002_OK_C4_20231021130649.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0002/audiojack_0002_OK_C5_20231021130649.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0003/audiojack_0003_OK_C1_20231021130702.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0003/audiojack_0003_OK_C2_20231021130702.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0003/audiojack_0003_OK_C3_20231021130702.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0003/audiojack_0003_OK_C4_20231021130702.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0003/audiojack_0003_OK_C5_20231021130702.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0005/audiojack_0005_OK_C1_20231021130724.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0005/audiojack_0005_OK_C2_20231021130724.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0005/audiojack_0005_OK_C3_20231021130724.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0005/audiojack_0005_OK_C4_20231021130724.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0005/audiojack_0005_OK_C5_20231021130724.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0006/audiojack_0006_OK_C1_20231021130735.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0006/audiojack_0006_OK_C2_20231021130735.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0006/audiojack_0006_OK_C3_20231021130735.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0006/audiojack_0006_OK_C4_20231021130735.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0006/audiojack_0006_OK_C5_20231021130735.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0008/audiojack_0008_OK_C1_20231021130752.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0008/audiojack_0008_OK_C2_20231021130752.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0008/audiojack_0008_OK_C3_20231021130752.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0008/audiojack_0008_OK_C4_20231021130752.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0008/audiojack_0008_OK_C5_20231021130752.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0009/audiojack_0009_OK_C1_20231021130805.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0009/audiojack_0009_OK_C2_20231021130805.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0009/audiojack_0009_OK_C3_20231021130805.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0009/audiojack_0009_OK_C4_20231021130805.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0009/audiojack_0009_OK_C5_20231021130805.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0012/audiojack_0012_OK_C1_20231021130850.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0012/audiojack_0012_OK_C2_20231021130850.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0012/audiojack_0012_OK_C3_20231021130850.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0012/audiojack_0012_OK_C4_20231021130850.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0012/audiojack_0012_OK_C5_20231021130850.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0016/audiojack_0016_OK_C1_20231021130959.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0016/audiojack_0016_OK_C2_20231021130959.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0016/audiojack_0016_OK_C3_20231021130959.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0016/audiojack_0016_OK_C4_20231021130959.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0016/audiojack_0016_OK_C5_20231021130959.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0017/audiojack_0017_OK_C1_20231021131007.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0017/audiojack_0017_OK_C2_20231021131007.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0017/audiojack_0017_OK_C3_20231021131007.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0017/audiojack_0017_OK_C4_20231021131007.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0017/audiojack_0017_OK_C5_20231021131007.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "NG/HS/S1013/audiojack_1013_NG_HS_C1_20231021130901.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "HS",
+      "image_path": "NG/HS/S1013/audiojack_1013_NG_HS_C2_20231021130901.jpg",
+      "mask_path": "NG/HS/S1013/audiojack_1013_NG_HS_C2_20231021130901.png"
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "NG/HS/S1013/audiojack_1013_NG_HS_C3_20231021130901.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "NG/HS/S1013/audiojack_1013_NG_HS_C4_20231021130901.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "NG/HS/S1013/audiojack_1013_NG_HS_C5_20231021130901.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "NG/HS/S1116/audiojack_1116_NG_HS_C1_20231021133250.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "HS",
+      "image_path": "NG/HS/S1116/audiojack_1116_NG_HS_C2_20231021133250.jpg",
+      "mask_path": "NG/HS/S1116/audiojack_1116_NG_HS_C2_20231021133250.png"
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "NG/HS/S1116/audiojack_1116_NG_HS_C3_20231021133250.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "NG/HS/S1116/audiojack_1116_NG_HS_C4_20231021133250.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "NG/HS/S1116/audiojack_1116_NG_HS_C5_20231021133250.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "NG/QS/S1123/audiojack_1123_NG_QS_C1_20231021133408.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "NG/QS/S1123/audiojack_1123_NG_QS_C2_20231021133408.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "NG/QS/S1123/audiojack_1123_NG_QS_C3_20231021133408.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "QS",
+      "image_path": "NG/QS/S1123/audiojack_1123_NG_QS_C4_20231021133408.jpg",
+      "mask_path": "NG/QS/S1123/audiojack_1123_NG_QS_C4_20231021133408.png"
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "QS",
+      "image_path": "NG/QS/S1123/audiojack_1123_NG_QS_C5_20231021133408.jpg",
+      "mask_path": "NG/QS/S1123/audiojack_1123_NG_QS_C5_20231021133408.png"
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "NG/HS/S1189/audiojack_1189_NG_HS_C1_20231021134910.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "HS",
+      "image_path": "NG/HS/S1189/audiojack_1189_NG_HS_C2_20231021134910.jpg",
+      "mask_path": "NG/HS/S1189/audiojack_1189_NG_HS_C2_20231021134910.png"
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "NG/HS/S1189/audiojack_1189_NG_HS_C3_20231021134910.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "NG/HS/S1189/audiojack_1189_NG_HS_C4_20231021134910.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "NG/HS/S1189/audiojack_1189_NG_HS_C5_20231021134910.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "NG/QS/S1206/audiojack_1206_NG_QS_C1_20231021141951.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "NG/QS/S1206/audiojack_1206_NG_QS_C2_20231021141951.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "NG/QS/S1206/audiojack_1206_NG_QS_C3_20231021141951.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "NG/QS/S1206/audiojack_1206_NG_QS_C4_20231021141951.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "QS",
+      "image_path": "NG/QS/S1206/audiojack_1206_NG_QS_C5_20231021141951.jpg",
+      "mask_path": "NG/QS/S1206/audiojack_1206_NG_QS_C5_20231021141951.png"
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "NG/QS/S1225/audiojack_1225_NG_QS_C1_20231021142549.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "NG/QS/S1225/audiojack_1225_NG_QS_C2_20231021142549.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "NG/QS/S1225/audiojack_1225_NG_QS_C3_20231021142549.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "QS",
+      "image_path": "NG/QS/S1225/audiojack_1225_NG_QS_C4_20231021142549.jpg",
+      "mask_path": "NG/QS/S1225/audiojack_1225_NG_QS_C4_20231021142549.png"
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "QS",
+      "image_path": "NG/QS/S1225/audiojack_1225_NG_QS_C5_20231021142549.jpg",
+      "mask_path": "NG/QS/S1225/audiojack_1225_NG_QS_C5_20231021142549.png"
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "NG/ZW/S1342/audiojack_1342_NG_ZW_C1_20231021145303.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "NG/ZW/S1342/audiojack_1342_NG_ZW_C2_20231021145303.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "ZW",
+      "image_path": "NG/ZW/S1342/audiojack_1342_NG_ZW_C3_20231021145303.jpg",
+      "mask_path": "NG/ZW/S1342/audiojack_1342_NG_ZW_C3_20231021145303.png"
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "NG/ZW/S1342/audiojack_1342_NG_ZW_C4_20231021145303.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "NG/ZW/S1342/audiojack_1342_NG_ZW_C5_20231021145303.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "BX",
+      "image_path": "NG/BX/S0001/audiojack__0001_NG_BX_C1_20231023111538.jpg",
+      "mask_path": "NG/BX/S0001/audiojack__0001_NG_BX_C1_20231023111538.png"
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "NG/BX/S0001/audiojack__0001_NG_BX_C2_20231023111538.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "BX",
+      "image_path": "NG/BX/S0001/audiojack__0001_NG_BX_C3_20231023111538.jpg",
+      "mask_path": "NG/BX/S0001/audiojack__0001_NG_BX_C3_20231023111538.png"
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "BX",
+      "image_path": "NG/BX/S0001/audiojack__0001_NG_BX_C4_20231023111538.jpg",
+      "mask_path": "NG/BX/S0001/audiojack__0001_NG_BX_C4_20231023111538.png"
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "BX",
+      "image_path": "NG/BX/S0001/audiojack__0001_NG_BX_C5_20231023111538.jpg",
+      "mask_path": "NG/BX/S0001/audiojack__0001_NG_BX_C5_20231023111538.png"
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "NG/HS/S0001/audiojack__0001_NG_HS_C1_20231023091121.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "NG/HS/S0001/audiojack__0001_NG_HS_C2_20231023091121.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "NG/HS/S0001/audiojack__0001_NG_HS_C3_20231023091121.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "HS",
+      "image_path": "NG/HS/S0001/audiojack__0001_NG_HS_C4_20231023091121.jpg",
+      "mask_path": "NG/HS/S0001/audiojack__0001_NG_HS_C4_20231023091121.png"
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "NG/HS/S0001/audiojack__0001_NG_HS_C5_20231023091121.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "OK",
+      "image_path": "NG/QS/S0001/audiojack__0001_NG_QS_C1_20231023093914.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "QS",
+      "image_path": "NG/QS/S0001/audiojack__0001_NG_QS_C2_20231023093914.jpg",
+      "mask_path": "NG/QS/S0001/audiojack__0001_NG_QS_C2_20231023093914.png"
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "QS",
+      "image_path": "NG/QS/S0001/audiojack__0001_NG_QS_C3_20231023093914.jpg",
+      "mask_path": "NG/QS/S0001/audiojack__0001_NG_QS_C3_20231023093914.png"
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "QS",
+      "image_path": "NG/QS/S0001/audiojack__0001_NG_QS_C4_20231023093914.jpg",
+      "mask_path": "NG/QS/S0001/audiojack__0001_NG_QS_C4_20231023093914.png"
+    },
+    {
+      "category": "audiojack",
+      "anomaly_class": "QS",
+      "image_path": "NG/QS/S0001/audiojack__0001_NG_QS_C5_20231023093914.jpg",
+      "mask_path": "NG/QS/S0001/audiojack__0001_NG_QS_C5_20231023093914.png"
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+06/11 06:45:37 AM - ==> Logging on master GPU: 0
+06/11 06:45:37 AM - ==> Running Trainer: MVADTrainer
+06/11 06:45:37 AM - ==> Using GPU: [0] for Training
+06/11 06:45:37 AM - ==> Building model
+06/11 06:45:38 AM - Loaded  from checkpoint 'model/pretrain/resnet34-43635321.pth'
+06/11 06:45:38 AM - ==> Creating optimizer
+06/11 06:45:38 AM - ==> Loading dataset: RealIAD_MV_Split
+06/11 06:45:39 AM - ==> ********** cfg ********** 
+fvcore_is                            : False                               
+fvcore_b                             : 5                                   
+fvcore_c                             : 3                                   
+epoch_full                           : 100                                 
+metrics                              : ['mAUROC_sa_max', 'mAP_sa_max', 'mF1_max_sa_max', 'mAUROC_sp_max', 'mAP_sp_max', 'mF1_max_sp_max', 'mAUROC_px', 'mAP_px', 'mF1_max_px', 'mAUPRO_px']
+use_adeval                           : True                                
+evaluator.kwargs                     : {'metrics': ['mAUROC_sa_max', 'mAP_sa_max', 'mF1_max_sa_max', 'mAUROC_sp_max', 'mAP_sp_max', 'mF1_max_sp_max', 'mAUROC_px', 'mAP_px', 'mF1_max_px', 'mAUPRO_px'], 'pooling_ks': None, 'max_step_aupro': 100, 'use_adeval': True}
+vis                                  : False                               
+vis_dir                              : realiad_mvad                        
+optim.lr                             : 0.0125                              
+optim.kwargs                         : {'name': 'adamw', 'betas': (0.9, 0.999), 'eps': 1e-08, 'weight_decay': 0.0001, 'amsgrad': False}
+trainer.name                         : MVADTrainer                         
+trainer.checkpoint                   : runs                                
+trainer.logdir_sub                   : mvrec_full_real_pxfix_0611_baseline 
+trainer.resume_dir                   :                                     
+trainer.cuda_deterministic           : False                               
+trainer.epoch_full                   : 100                                 
+trainer.scheduler_kwargs             : {'name': 'step', 'lr_noise': None, 'noise_pct': 0.67, 'noise_std': 1.0, 'noise_seed': 42, 'lr_min': 0.000125, 'warmup_lr': 1.25e-05, 'warmup_iters': -1, 'cooldown_iters': 0, 'warmup_epochs': 0, 'cooldown_epochs': 0, 'use_iters': True, 'patience_iters': 0, 'patience_epochs': 0, 'decay_iters': 0, 'decay_epochs': 80, 'cycle_decay': 0.1, 'decay_rate': 0.1}
+trainer.mixup_kwargs                 : {'mixup_alpha': 0.8, 'cutmix_alpha': 1.0, 'cutmix_minmax': None, 'prob': 0.0, 'switch_prob': 0.5, 'mode': 'batch', 'correct_lam': True, 'label_smoothing': 0.1}
+trainer.test_start_epoch             : 100                                 
+trainer.test_per_epoch               : 100                                 
+trainer.find_unused_parameters       : False                               
+trainer.sync_BN                      : apex                                
+trainer.dist_BN                      :                                     
+trainer.scaler                       : none                                
+trainer.data.batch_size              : 8                                   
+trainer.data.batch_size_per_gpu      : 8                                   
+trainer.data.batch_size_test         : 1                                   
+trainer.data.batch_size_per_gpu_test : 1                                   
+trainer.data.num_workers_per_gpu     : 0                                   
+trainer.data.drop_last               : True                                
+trainer.data.pin_memory              : True                                
+trainer.data.persistent_workers      : False                               
+trainer.data.num_workers             : 0                                   
+trainer.iter                         : 0                                   
+trainer.epoch                        : 0                                   
+trainer.iter_full                    : 91100                               
+trainer.metric_recorder              : {'mAUROC_sa_max_audiojack': [], 'mAP_sa_max_audiojack': [], 'mF1_max_sa_max_audiojack': [], 'mAUROC_sp_max_audiojack': [], 'mAP_sp_max_audiojack': [], 'mF1_max_sp_max_audiojack': [], 'mAUROC_px_audiojack': [], 'mAP_px_audiojack': [], 'mF1_max_px_audiojack': [], 'mAUPRO_px_audiojack': [], 'mAUROC_sa_max_bottle_cap': [], 'mAP_sa_max_bottle_cap': [], 'mF1_max_sa_max_bottle_cap': [], 'mAUROC_sp_max_bottle_cap': [], 'mAP_sp_max_bottle_cap': [], 'mF1_max_sp_max_bottle_cap': [], 'mAUROC_px_bottle_cap': [], 'mAP_px_bottle_cap': [], 'mF1_max_px_bottle_cap': [], 'mAUPRO_px_bottle_cap': [], 'mAUROC_sa_max_button_battery': [], 'mAP_sa_max_button_battery': [], 'mF1_max_sa_max_button_battery': [], 'mAUROC_sp_max_button_battery': [], 'mAP_sp_max_button_battery': [], 'mF1_max_sp_max_button_battery': [], 'mAUROC_px_button_battery': [], 'mAP_px_button_battery': [], 'mF1_max_px_button_battery': [], 'mAUPRO_px_button_battery': [], 'mAUROC_sa_max_end_cap': [], 'mAP_sa_max_end_cap': [], 'mF1_max_sa_max_end_cap': [], 'mAUROC_sp_max_end_cap': [], 'mAP_sp_max_end_cap': [], 'mF1_max_sp_max_end_cap': [], 'mAUROC_px_end_cap': [], 'mAP_px_end_cap': [], 'mF1_max_px_end_cap': [], 'mAUPRO_px_end_cap': [], 'mAUROC_sa_max_eraser': [], 'mAP_sa_max_eraser': [], 'mF1_max_sa_max_eraser': [], 'mAUROC_sp_max_eraser': [], 'mAP_sp_max_eraser': [], 'mF1_max_sp_max_eraser': [], 'mAUROC_px_eraser': [], 'mAP_px_eraser': [], 'mF1_max_px_eraser': [], 'mAUPRO_px_eraser': [], 'mAUROC_sa_max_fire_hood': [], 'mAP_sa_max_fire_hood': [], 'mF1_max_sa_max_fire_hood': [], 'mAUROC_sp_max_fire_hood': [], 'mAP_sp_max_fire_hood': [], 'mF1_max_sp_max_fire_hood': [], 'mAUROC_px_fire_hood': [], 'mAP_px_fire_hood': [], 'mF1_max_px_fire_hood': [], 'mAUPRO_px_fire_hood': [], 'mAUROC_sa_max_mint': [], 'mAP_sa_max_mint': [], 'mF1_max_sa_max_mint': [], 'mAUROC_sp_max_mint': [], 'mAP_sp_max_mint': [], 'mF1_max_sp_max_mint': [], 'mAUROC_px_mint': [], 'mAP_px_mint': [], 'mF1_max_px_mint': [], 'mAUPRO_px_mint': [], 'mAUROC_sa_max_mounts': [], 'mAP_sa_max_mounts': [], 'mF1_max_sa_max_mounts': [], 'mAUROC_sp_max_mounts': [], 'mAP_sp_max_mounts': [], 'mF1_max_sp_max_mounts': [], 'mAUROC_px_mounts': [], 'mAP_px_mounts': [], 'mF1_max_px_mounts': [], 'mAUPRO_px_mounts': [], 'mAUROC_sa_max_pcb': [], 'mAP_sa_max_pcb': [], 'mF1_max_sa_max_pcb': [], 'mAUROC_sp_max_pcb': [], 'mAP_sp_max_pcb': [], 'mF1_max_sp_max_pcb': [], 'mAUROC_px_pcb': [], 'mAP_px_pcb': [], 'mF1_max_px_pcb': [], 'mAUPRO_px_pcb': [], 'mAUROC_sa_max_phone_battery': [], 'mAP_sa_max_phone_battery': [], 'mF1_max_sa_max_phone_battery': [], 'mAUROC_sp_max_phone_battery': [], 'mAP_sp_max_phone_battery': [], 'mF1_max_sp_max_phone_battery': [], 'mAUROC_px_phone_battery': [], 'mAP_px_phone_battery': [], 'mF1_max_px_phone_battery': [], 'mAUPRO_px_phone_battery': [], 'mAUROC_sa_max_plastic_nut': [], 'mAP_sa_max_plastic_nut': [], 'mF1_max_sa_max_plastic_nut': [], 'mAUROC_sp_max_plastic_nut': [], 'mAP_sp_max_plastic_nut': [], 'mF1_max_sp_max_plastic_nut': [], 'mAUROC_px_plastic_nut': [], 'mAP_px_plastic_nut': [], 'mF1_max_px_plastic_nut': [], 'mAUPRO_px_plastic_nut': [], 'mAUROC_sa_max_plastic_plug': [], 'mAP_sa_max_plastic_plug': [], 'mF1_max_sa_max_plastic_plug': [], 'mAUROC_sp_max_plastic_plug': [], 'mAP_sp_max_plastic_plug': [], 'mF1_max_sp_max_plastic_plug': [], 'mAUROC_px_plastic_plug': [], 'mAP_px_plastic_plug': [], 'mF1_max_px_plastic_plug': [], 'mAUPRO_px_plastic_plug': [], 'mAUROC_sa_max_porcelain_doll': [], 'mAP_sa_max_porcelain_doll': [], 'mF1_max_sa_max_porcelain_doll': [], 'mAUROC_sp_max_porcelain_doll': [], 'mAP_sp_max_porcelain_doll': [], 'mF1_max_sp_max_porcelain_doll': [], 'mAUROC_px_porcelain_doll': [], 'mAP_px_porcelain_doll': [], 'mF1_max_px_porcelain_doll': [], 'mAUPRO_px_porcelain_doll': [], 'mAUROC_sa_max_regulator': [], 'mAP_sa_max_regulator': [], 'mF1_max_sa_max_regulator': [], 'mAUROC_sp_max_regulator': [], 'mAP_sp_max_regulator': [], 'mF1_max_sp_max_regulator': [], 'mAUROC_px_regulator': [], 'mAP_px_regulator': [], 'mF1_max_px_regulator': [], 'mAUPRO_px_regulator': [], 'mAUROC_sa_max_rolled_strip_base': [], 'mAP_sa_max_rolled_strip_base': [], 'mF1_max_sa_max_rolled_strip_base': [], 'mAUROC_sp_max_rolled_strip_base': [], 'mAP_sp_max_rolled_strip_base': [], 'mF1_max_sp_max_rolled_strip_base': [], 'mAUROC_px_rolled_strip_base': [], 'mAP_px_rolled_strip_base': [], 'mF1_max_px_rolled_strip_base': [], 'mAUPRO_px_rolled_strip_base': [], 'mAUROC_sa_max_sim_card_set': [], 'mAP_sa_max_sim_card_set': [], 'mF1_max_sa_max_sim_card_set': [], 'mAUROC_sp_max_sim_card_set': [], 'mAP_sp_max_sim_card_set': [], 'mF1_max_sp_max_sim_card_set': [], 'mAUROC_px_sim_card_set': [], 'mAP_px_sim_card_set': [], 'mF1_max_px_sim_card_set': [], 'mAUPRO_px_sim_card_set': [], 'mAUROC_sa_max_switch': [], 'mAP_sa_max_switch': [], 'mF1_max_sa_max_switch': [], 'mAUROC_sp_max_switch': [], 'mAP_sp_max_switch': [], 'mF1_max_sp_max_switch': [], 'mAUROC_px_switch': [], 'mAP_px_switch': [], 'mF1_max_px_switch': [], 'mAUPRO_px_switch': [], 'mAUROC_sa_max_tape': [], 'mAP_sa_max_tape': [], 'mF1_max_sa_max_tape': [], 'mAUROC_sp_max_tape': [], 'mAP_sp_max_tape': [], 'mF1_max_sp_max_tape': [], 'mAUROC_px_tape': [], 'mAP_px_tape': [], 'mF1_max_px_tape': [], 'mAUPRO_px_tape': [], 'mAUROC_sa_max_terminalblock': [], 'mAP_sa_max_terminalblock': [], 'mF1_max_sa_max_terminalblock': [], 'mAUROC_sp_max_terminalblock': [], 'mAP_sp_max_terminalblock': [], 'mF1_max_sp_max_terminalblock': [], 'mAUROC_px_terminalblock': [], 'mAP_px_terminalblock': [], 'mF1_max_px_terminalblock': [], 'mAUPRO_px_terminalblock': [], 'mAUROC_sa_max_toothbrush': [], 'mAP_sa_max_toothbrush': [], 'mF1_max_sa_max_toothbrush': [], 'mAUROC_sp_max_toothbrush': [], 'mAP_sp_max_toothbrush': [], 'mF1_max_sp_max_toothbrush': [], 'mAUROC_px_toothbrush': [], 'mAP_px_toothbrush': [], 'mF1_max_px_toothbrush': [], 'mAUPRO_px_toothbrush': [], 'mAUROC_sa_max_toy': [], 'mAP_sa_max_toy': [], 'mF1_max_sa_max_toy': [], 'mAUROC_sp_max_toy': [], 'mAP_sp_max_toy': [], 'mF1_max_sp_max_toy': [], 'mAUROC_px_toy': [], 'mAP_px_toy': [], 'mF1_max_px_toy': [], 'mAUPRO_px_toy': [], 'mAUROC_sa_max_toy_brick': [], 'mAP_sa_max_toy_brick': [], 'mF1_max_sa_max_toy_brick': [], 'mAUROC_sp_max_toy_brick': [], 'mAP_sp_max_toy_brick': [], 'mF1_max_sp_max_toy_brick': [], 'mAUROC_px_toy_brick': [], 'mAP_px_toy_brick': [], 'mF1_max_px_toy_brick': [], 'mAUPRO_px_toy_brick': [], 'mAUROC_sa_max_transistor1': [], 'mAP_sa_max_transistor1': [], 'mF1_max_sa_max_transistor1': [], 'mAUROC_sp_max_transistor1': [], 'mAP_sp_max_transistor1': [], 'mF1_max_sp_max_transistor1': [], 'mAUROC_px_transistor1': [], 'mAP_px_transistor1': [], 'mF1_max_px_transistor1': [], 'mAUPRO_px_transistor1': [], 'mAUROC_sa_max_u_block': [], 'mAP_sa_max_u_block': [], 'mF1_max_sa_max_u_block': [], 'mAUROC_sp_max_u_block': [], 'mAP_sp_max_u_block': [], 'mF1_max_sp_max_u_block': [], 'mAUROC_px_u_block': [], 'mAP_px_u_block': [], 'mF1_max_px_u_block': [], 'mAUPRO_px_u_block': [], 'mAUROC_sa_max_usb': [], 'mAP_sa_max_usb': [], 'mF1_max_sa_max_usb': [], 'mAUROC_sp_max_usb': [], 'mAP_sp_max_usb': [], 'mF1_max_sp_max_usb': [], 'mAUROC_px_usb': [], 'mAP_px_usb': [], 'mF1_max_px_usb': [], 'mAUPRO_px_usb': [], 'mAUROC_sa_max_usb_adaptor': [], 'mAP_sa_max_usb_adaptor': [], 'mF1_max_sa_max_usb_adaptor': [], 'mAUROC_sp_max_usb_adaptor': [], 'mAP_sp_max_usb_adaptor': [], 'mF1_max_sp_max_usb_adaptor': [], 'mAUROC_px_usb_adaptor': [], 'mAP_px_usb_adaptor': [], 'mF1_max_px_usb_adaptor': [], 'mAUPRO_px_usb_adaptor': [], 'mAUROC_sa_max_vcpill': [], 'mAP_sa_max_vcpill': [], 'mF1_max_sa_max_vcpill': [], 'mAUROC_sp_max_vcpill': [], 'mAP_sp_max_vcpill': [], 'mF1_max_sp_max_vcpill': [], 'mAUROC_px_vcpill': [], 'mAP_px_vcpill': [], 'mF1_max_px_vcpill': [], 'mAUPRO_px_vcpill': [], 'mAUROC_sa_max_wooden_beads': [], 'mAP_sa_max_wooden_beads': [], 'mF1_max_sa_max_wooden_beads': [], 'mAUROC_sp_max_wooden_beads': [], 'mAP_sp_max_wooden_beads': [], 'mF1_max_sp_max_wooden_beads': [], 'mAUROC_px_wooden_beads': [], 'mAP_px_wooden_beads': [], 'mF1_max_px_wooden_beads': [], 'mAUPRO_px_wooden_beads': [], 'mAUROC_sa_max_woodstick': [], 'mAP_sa_max_woodstick': [], 'mF1_max_sa_max_woodstick': [], 'mAUROC_sp_max_woodstick': [], 'mAP_sp_max_woodstick': [], 'mF1_max_sp_max_woodstick': [], 'mAUROC_px_woodstick': [], 'mAP_px_woodstick': [], 'mF1_max_px_woodstick': [], 'mAUPRO_px_woodstick': [], 'mAUROC_sa_max_zipper': [], 'mAUROC_sa_max_Avg': [], 'mAP_sa_max_zipper': [], 'mAP_sa_max_Avg': [], 'mF1_max_sa_max_zipper': [], 'mF1_max_sa_max_Avg': [], 'mAUROC_sp_max_zipper': [], 'mAUROC_sp_max_Avg': [], 'mAP_sp_max_zipper': [], 'mAP_sp_max_Avg': [], 'mF1_max_sp_max_zipper': [], 'mF1_max_sp_max_Avg': [], 'mAUROC_px_zipper': [], 'mAUROC_px_Avg': [], 'mAP_px_zipper': [], 'mAP_px_Avg': [], 'mF1_max_px_zipper': [], 'mF1_max_px_Avg': [], 'mAUPRO_px_zipper': [], 'mAUPRO_px_Avg': []}
+loss.loss_terms                      : [{'type': 'L2Loss', 'name': 'pixel', 'lam': 5.0}]
+loss.clip_grad                       : 5.0                                 
+loss.create_graph                    : False                               
+loss.retain_graph                    : False                               
+adv                                  : False                               
+logging.log_terms_train              : [{'name': 'batch_t', 'fmt': ':>5.3f', 'add_name': 'avg'}, {'name': 'data_t', 'fmt': ':>5.3f'}, {'name': 'optim_t', 'fmt': ':>5.3f'}, {'name': 'lr', 'fmt': ':>7.6f'}, {'name': 'cos', 'suffixes': [''], 'fmt': ':>5.3f', 'add_name': 'avg'}]
+logging.log_terms_test               : [{'name': 'batch_t', 'fmt': ':>5.3f', 'add_name': 'avg'}, {'name': 'cos', 'suffixes': [''], 'fmt': ':>5.3f', 'add_name': 'avg'}]
+logging.train_reset_log_per          : 50                                  
+logging.train_log_per                : 50                                  
+logging.test_log_per                 : 50                                  
+data.sampler                         : naive                               
+data.loader_type                     : pil                                 
+data.loader_type_target              : pil_L                               
+data.type                            : RealIAD_MV_Split                    
+data.root                            : data/realiad                        
+data.meta                            : meta.json                           
+data.cls_names                       : []                                  
+data.train_transforms                : [{'type': 'Resize', 'size': (256, 256), 'interpolation': <InterpolationMode.BILINEAR: 'bilinear'>}, {'type': 'CenterCrop', 'size': (256, 256)}, {'type': 'ToTensor'}, {'type': 'Normalize', 'mean': (0.485, 0.456, 0.406), 'std': (0.229, 0.224, 0.225), 'inplace': True}]
+data.test_transforms                 : [{'type': 'Resize', 'size': (256, 256), 'interpolation': <InterpolationMode.BILINEAR: 'bilinear'>}, {'type': 'CenterCrop', 'size': (256, 256)}, {'type': 'ToTensor'}, {'type': 'Normalize', 'mean': (0.485, 0.456, 0.406), 'std': (0.229, 0.224, 0.225), 'inplace': True}]
+data.target_transforms               : [{'type': 'Resize', 'size': (256, 256), 'interpolation': <InterpolationMode.BILINEAR: 'bilinear'>}, {'type': 'CenterCrop', 'size': (256, 256)}, {'type': 'ToTensor'}]
+data.use_sample                      : True                                
+data.views                           : []                                  
+data.image_root                      : F:\realiad\realiad_256              
+data.json_root                       : F:\realiad\realiad_jsons            
+data.train_size                      : 911                                 
+data.test_size                       : 22917                               
+data.train_length                    : 7293                                
+data.test_length                     : 22917                               
+model_t.name                         : timm_resnet34                       
+model_t.kwargs                       : {'pretrained': False, 'checkpoint_path': 'model/pretrain/resnet34-43635321.pth', 'strict': False, 'features_only': True, 'out_indices': [1, 2, 3]}
+model_s.name                         : de_resnet34                         
+model_s.kwargs                       : {'pretrained': False, 'checkpoint_path': '', 'strict': False}
+model.name                           : mvad                                
+model.kwargs                         : {'pretrained': False, 'checkpoint_path': '', 'strict': False, 'model_t': Namespace(name='timm_resnet34', kwargs={'pretrained': False, 'checkpoint_path': 'model/pretrain/resnet34-43635321.pth', 'strict': False, 'features_only': True, 'out_indices': [1, 2, 3]}), 'model_s': Namespace(name='de_resnet34', kwargs={'pretrained': False, 'checkpoint_path': '', 'strict': False})}
+seed                                 : 42                                  
+size                                 : 256                                 
+warmup_epochs                        : 0                                   
+test_start_epoch                     : 100                                 
+test_per_epoch                       : 100                                 
+batch_train                          : 8                                   
+batch_test_per                       : 8                                   
+lr                                   : 0.0125                              
+weight_decay                         : 0.0001                              
+cfg_path                             : configs.mvad.mvad_realiad_split     
+mode                                 : train                               
+sleep                                : -1                                  
+memory                               : -1                                  
+dist_url                             : env://                              
+logger_rank                          : 0                                   
+opts                                 : ['trainer.data.batch_size_per_gpu_test=1', 'trainer.data.num_workers_per_gpu=0', 'fvcore_is=False', "trainer.logdir_sub='mvrec_full_real_pxfix_0611_baseline'"]
+command                              : python3 -m torch.distributed.launch --nproc_per_node=$nproc_per_node --nnodes=$nnodes --node_rank=$node_rank --master_addr=$master_addr --master_port=$master_port --use_env run.py -c configs.mvad.mvad_realiad_split -m train --sleep -1 --memory -1 --dist_url env:// --logger_rank 0 trainer.data.batch_size_per_gpu_test=1 trainer.data.num_workers_per_gpu=0 fvcore_is=False trainer.logdir_sub='mvrec_full_real_pxfix_0611_baseline'
+task_start_time                      : 199124.7703743                      
+dist                                 : False                               
+world_size                           : 1                                   
+rank                                 : 0                                   
+local_rank                           : 0                                   
+ngpus_per_node                       : 1                                   
+nnodes                               : 1                                   
+master                               : True                                
+logdir                               : runs/MVADTrainer_configs_mvad_mvad_realiad_split_mvrec_full_real_pxfix_0611_baseline
+logger.filters                       : []                                  
+logger.name                          : root                                
+logger.level                         : 20                                  
+logger.parent                        : None                                
+logger.propagate                     : True                                
+logger.disabled                      : False                               
+logdir_train                         : runs/MVADTrainer_configs_mvad_mvad_realiad_split_mvrec_full_real_pxfix_0611_baseline/show_train
+logdir_test                          : runs/MVADTrainer_configs_mvad_mvad_realiad_split_mvrec_full_real_pxfix_0611_baseline/show_test
+06/11 06:45:39 AM - ==> Starting training with 1 nodes x 1 GPUs
+06/11 06:46:17 AM - Train: 0.05% [50/91100]  [0.1/100.0] [batch_t 0.724 (0.776)] [data_t 0.335] [optim_t 0.389] [lr 0.012500]
+06/11 06:46:54 AM - Train: 0.11% [100/91100]  [0.1/100.0] [batch_t 0.750 (0.736)] [data_t 0.352] [optim_t 0.398] [lr 0.012500]
+06/11 06:47:30 AM - Train: 0.16% [150/91100]  [0.2/100.0] [batch_t 0.740 (0.722)] [data_t 0.361] [optim_t 0.379] [lr 0.012500]
+06/11 06:48:07 AM - Train: 0.22% [200/91100]  [0.2/100.0] [batch_t 0.728 (0.732)] [data_t 0.348] [optim_t 0.380] [lr 0.012500]
+06/11 06:48:44 AM - Train: 0.27% [250/91100]  [0.3/100.0] [batch_t 0.739 (0.733)] [data_t 0.349] [optim_t 0.390] [lr 0.012500]
+06/11 06:49:21 AM - Train: 0.33% [300/91100]  [0.3/100.0] [batch_t 0.753 (0.751)] [data_t 0.368] [optim_t 0.385] [lr 0.012500]
+06/11 06:49:59 AM - Train: 0.38% [350/91100]  [0.4/100.0] [batch_t 0.761 (0.759)] [data_t 0.374] [optim_t 0.386] [lr 0.012500]
+06/11 06:50:38 AM - Train: 0.44% [400/91100]  [0.4/100.0] [batch_t 0.798 (0.786)] [data_t 0.392] [optim_t 0.406] [lr 0.012500]
+06/11 06:51:17 AM - Train: 0.49% [450/91100]  [0.5/100.0] [batch_t 0.771 (0.773)] [data_t 0.385] [optim_t 0.387] [lr 0.012500]
+06/11 06:51:55 AM - Train: 0.55% [500/91100]  [0.5/100.0] [batch_t 0.775 (0.764)] [data_t 0.382] [optim_t 0.393] [lr 0.012500]
+06/11 06:52:34 AM - Train: 0.60% [550/91100]  [0.6/100.0] [batch_t 0.758 (0.768)] [data_t 0.366] [optim_t 0.392] [lr 0.012500]
+06/11 06:53:12 AM - Train: 0.66% [600/91100]  [0.7/100.0] [batch_t 0.768 (0.773)] [data_t 0.377] [optim_t 0.391] [lr 0.012500]
+06/11 06:53:51 AM - Train: 0.71% [650/91100]  [0.7/100.0] [batch_t 0.778 (0.775)] [data_t 0.385] [optim_t 0.392] [lr 0.012500]
+06/11 06:54:30 AM - Train: 0.77% [700/91100]  [0.8/100.0] [batch_t 0.776 (0.779)] [data_t 0.380] [optim_t 0.395] [lr 0.012500]
+06/11 06:55:09 AM - Train: 0.82% [750/91100]  [0.8/100.0] [batch_t 0.794 (0.782)] [data_t 0.393] [optim_t 0.401] [lr 0.012500]
+06/11 06:55:48 AM - Train: 0.88% [800/91100]  [0.9/100.0] [batch_t 0.833 (0.784)] [data_t 0.429] [optim_t 0.404] [lr 0.012500]
+06/11 06:56:28 AM - Train: 0.93% [850/91100]  [0.9/100.0] [batch_t 0.798 (0.793)] [data_t 0.396] [optim_t 0.402] [lr 0.012500]
+06/11 06:57:08 AM - Train: 0.99% [900/91100]  [1.0/100.0] [batch_t 0.794 (0.802)] [data_t 0.385] [optim_t 0.409] [lr 0.012500]
+06/11 06:57:17 AM - ==> Total time: 0:11:39	 Eta: 19:14:07 	Logged in 'runs/MVADTrainer_configs_mvad_mvad_realiad_split_mvrec_full_real_pxfix_0611_baseline'
+06/11 06:57:36 AM - Train: 1.04% [950/91100]  [1.0/100.0] [batch_t 0.481 (0.487)] [data_t 0.070] [optim_t 0.411] [lr 0.012500]
+06/11 06:58:01 AM - Train: 1.10% [1000/91100]  [1.1/100.0] [batch_t 0.495 (0.493)] [data_t 0.076] [optim_t 0.419] [lr 0.012500]
+06/11 06:58:26 AM - Train: 1.15% [1050/91100]  [1.2/100.0] [batch_t 0.526 (0.504)] [data_t 0.067] [optim_t 0.459] [lr 0.012500]
+06/11 06:58:51 AM - Train: 1.21% [1100/91100]  [1.2/100.0] [batch_t 0.508 (0.508)] [data_t 0.074] [optim_t 0.434] [lr 0.012500]
+06/11 06:59:16 AM - Train: 1.26% [1150/91100]  [1.3/100.0] [batch_t 0.503 (0.501)] [data_t 0.075] [optim_t 0.428] [lr 0.012500]
+06/11 06:59:42 AM - Train: 1.32% [1200/91100]  [1.3/100.0] [batch_t 0.496 (0.506)] [data_t 0.076] [optim_t 0.420] [lr 0.012500]
+06/11 07:00:07 AM - Train: 1.37% [1250/91100]  [1.4/100.0] [batch_t 0.495 (0.506)] [data_t 0.071] [optim_t 0.423] [lr 0.012500]
+06/11 07:00:33 AM - Train: 1.43% [1300/91100]  [1.4/100.0] [batch_t 0.586 (0.513)] [data_t 0.072] [optim_t 0.513] [lr 0.012500]
+06/11 07:00:58 AM - Train: 1.48% [1350/91100]  [1.5/100.0] [batch_t 0.503 (0.505)] [data_t 0.079] [optim_t 0.425] [lr 0.012500]
+06/11 07:01:24 AM - Train: 1.54% [1400/91100]  [1.5/100.0] [batch_t 0.503 (0.510)] [data_t 0.077] [optim_t 0.426] [lr 0.012500]
+06/11 07:01:49 AM - Train: 1.59% [1450/91100]  [1.6/100.0] [batch_t 0.514 (0.509)] [data_t 0.080] [optim_t 0.433] [lr 0.012500]
+06/11 07:02:15 AM - Train: 1.65% [1500/91100]  [1.6/100.0] [batch_t 0.495 (0.511)] [data_t 0.079] [optim_t 0.416] [lr 0.012500]
+06/11 07:02:40 AM - Train: 1.70% [1550/91100]  [1.7/100.0] [batch_t 0.510 (0.508)] [data_t 0.076] [optim_t 0.434] [lr 0.012500]
+06/11 07:03:06 AM - Train: 1.76% [1600/91100]  [1.8/100.0] [batch_t 0.558 (0.512)] [data_t 0.076] [optim_t 0.482] [lr 0.012500]
+06/11 07:03:31 AM - Train: 1.81% [1650/91100]  [1.8/100.0] [batch_t 0.498 (0.512)] [data_t 0.077] [optim_t 0.420] [lr 0.012500]
+06/11 07:03:57 AM - Train: 1.87% [1700/91100]  [1.9/100.0] [batch_t 0.511 (0.524)] [data_t 0.088] [optim_t 0.423] [lr 0.012500]
+06/11 07:04:23 AM - Train: 1.92% [1750/91100]  [1.9/100.0] [batch_t 0.497 (0.506)] [data_t 0.079] [optim_t 0.418] [lr 0.012500]
+06/11 07:04:48 AM - Train: 1.98% [1800/91100]  [2.0/100.0] [batch_t 0.489 (0.502)] [data_t 0.075] [optim_t 0.414] [lr 0.012500]
+06/11 07:04:59 AM - ==> Total time: 0:19:21	 Eta: 15:48:26 	Logged in 'runs/MVADTrainer_configs_mvad_mvad_realiad_split_mvrec_full_real_pxfix_0611_baseline'
+06/11 07:05:13 AM - Train: 2.03% [1850/91100]  [2.0/100.0] [batch_t 0.493 (0.503)] [data_t 0.072] [optim_t 0.422] [lr 0.012500]
+06/11 07:05:38 AM - Train: 2.09% [1900/91100]  [2.1/100.0] [batch_t 0.493 (0.499)] [data_t 0.076] [optim_t 0.417] [lr 0.012500]
+06/11 07:06:03 AM - Train: 2.14% [1950/91100]  [2.1/100.0] [batch_t 0.495 (0.503)] [data_t 0.074] [optim_t 0.421] [lr 0.012500]
+06/11 07:06:29 AM - Train: 2.20% [2000/91100]  [2.2/100.0] [batch_t 0.509 (0.508)] [data_t 0.079] [optim_t 0.431] [lr 0.012500]
+06/11 07:06:54 AM - Train: 2.25% [2050/91100]  [2.3/100.0] [batch_t 0.508 (0.510)] [data_t 0.085] [optim_t 0.424] [lr 0.012500]
+06/11 07:07:19 AM - Train: 2.31% [2100/91100]  [2.3/100.0] [batch_t 0.493 (0.504)] [data_t 0.075] [optim_t 0.418] [lr 0.012500]
+06/11 07:07:45 AM - Train: 2.36% [2150/91100]  [2.4/100.0] [batch_t 0.499 (0.505)] [data_t 0.078] [optim_t 0.421] [lr 0.012500]
+06/11 07:08:10 AM - Train: 2.41% [2200/91100]  [2.4/100.0] [batch_t 0.493 (0.501)] [data_t 0.076] [optim_t 0.418] [lr 0.012500]
+06/11 07:08:35 AM - Train: 2.47% [2250/91100]  [2.5/100.0] [batch_t 0.477 (0.503)] [data_t 0.074] [optim_t 0.404] [lr 0.012500]
+06/11 07:09:00 AM - Train: 2.52% [2300/91100]  [2.5/100.0] [batch_t 0.516 (0.495)] [data_t 0.086] [optim_t 0.430] [lr 0.012500]
+06/11 07:09:25 AM - Train: 2.58% [2350/91100]  [2.6/100.0] [batch_t 0.500 (0.518)] [data_t 0.078] [optim_t 0.422] [lr 0.012500]
+06/11 07:09:51 AM - Train: 2.63% [2400/91100]  [2.6/100.0] [batch_t 0.515 (0.512)] [data_t 0.089] [optim_t 0.426] [lr 0.012500]
+06/11 07:10:17 AM - Train: 2.69% [2450/91100]  [2.7/100.0] [batch_t 0.503 (0.516)] [data_t 0.077] [optim_t 0.425] [lr 0.012500]
+06/11 07:10:43 AM - Train: 2.74% [2500/91100]  [2.7/100.0] [batch_t 0.537 (0.515)] [data_t 0.086] [optim_t 0.451] [lr 0.012500]
+06/11 07:11:08 AM - Train: 2.80% [2550/91100]  [2.8/100.0] [batch_t 0.516 (0.515)] [data_t 0.084] [optim_t 0.431] [lr 0.012500]
+06/11 07:11:34 AM - Train: 2.85% [2600/91100]  [2.9/100.0] [batch_t 0.506 (0.516)] [data_t 0.084] [optim_t 0.422] [lr 0.012500]
+06/11 07:12:00 AM - Train: 2.91% [2650/91100]  [2.9/100.0] [batch_t 0.510 (0.512)] [data_t 0.074] [optim_t 0.436] [lr 0.012500]
+06/11 07:12:25 AM - Train: 2.96% [2700/91100]  [3.0/100.0] [batch_t 0.501 (0.505)] [data_t 0.072] [optim_t 0.430] [lr 0.012500]
+06/11 07:12:42 AM - ==> Total time: 0:27:04	 Eta: 14:35:21 	Logged in 'runs/MVADTrainer_configs_mvad_mvad_realiad_split_mvrec_full_real_pxfix_0611_baseline'
+06/11 07:12:51 AM - Train: 3.02% [2750/91100]  [3.0/100.0] [batch_t 0.497 (0.506)] [data_t 0.080] [optim_t 0.417] [lr 0.012500]
+06/11 07:13:16 AM - Train: 3.07% [2800/91100]  [3.1/100.0] [batch_t 0.507 (0.512)] [data_t 0.081] [optim_t 0.427] [lr 0.012500]
+06/11 07:13:42 AM - Train: 3.13% [2850/91100]  [3.1/100.0] [batch_t 0.509 (0.514)] [data_t 0.083] [optim_t 0.426] [lr 0.012500]
+06/11 07:14:07 AM - Train: 3.18% [2900/91100]  [3.2/100.0] [batch_t 0.500 (0.509)] [data_t 0.083] [optim_t 0.417] [lr 0.012500]

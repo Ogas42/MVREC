@@ -1,0 +1,936 @@
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+06/09 11:36:10 PM - ==> Logging on master GPU: 0
+06/09 11:36:10 PM - ==> Running Trainer: MVADTrainer
+06/09 11:36:10 PM - ==> Using GPU: [0] for Training
+06/09 11:36:10 PM - ==> Building model
+06/09 11:36:11 PM - Loaded  from checkpoint 'model/pretrain/resnet34-43635321.pth'
+06/09 11:36:14 PM - 
+------------------------------------ MVAD ------------------------------------
+| module                          | #parameters or shape   | #flops   |
+|:--------------------------------|:-----------------------|:---------|
+| model                           | 17.803M                | 45.032G  |
+| net_t                           | 8.17M                  | 19.775G  |
+| net_t.conv1                     | 9.408K                 | 0.771G   |
+| net_t.conv1.weight              | (64, 3, 7, 7)          |          |
+| net_t.bn1                       | 0.128K                 | 10.486M  |
+| net_t.bn1.weight                | (64,)                  |          |
+| net_t.bn1.bias                  | (64,)                  |          |
+| net_t.layer1                    | 0.222M                 | 4.546G   |
+| net_t.layer1.0                  | 73.984K                | 1.515G   |
+| net_t.layer1.0.conv1            | 36.864K                | 0.755G   |
+| net_t.layer1.0.conv1.weight     | (64, 64, 3, 3)         |          |
+| net_t.layer1.0.bn1              | 0.128K                 | 2.621M   |
+| net_t.layer1.0.bn1.weight       | (64,)                  |          |
+| net_t.layer1.0.bn1.bias         | (64,)                  |          |
+| net_t.layer1.0.conv2            | 36.864K                | 0.755G   |
+| net_t.layer1.0.conv2.weight     | (64, 64, 3, 3)         |          |
+| net_t.layer1.0.bn2              | 0.128K                 | 2.621M   |
+| net_t.layer1.0.bn2.weight       | (64,)                  |          |
+| net_t.layer1.0.bn2.bias         | (64,)                  |          |
+| net_t.layer1.1                  | 73.984K                | 1.515G   |
+| net_t.layer1.1.conv1            | 36.864K                | 0.755G   |
+| net_t.layer1.1.conv1.weight     | (64, 64, 3, 3)         |          |
+| net_t.layer1.1.bn1              | 0.128K                 | 2.621M   |
+| net_t.layer1.1.bn1.weight       | (64,)                  |          |
+| net_t.layer1.1.bn1.bias         | (64,)                  |          |
+| net_t.layer1.1.conv2            | 36.864K                | 0.755G   |
+| net_t.layer1.1.conv2.weight     | (64, 64, 3, 3)         |          |
+| net_t.layer1.1.bn2              | 0.128K                 | 2.621M   |
+| net_t.layer1.1.bn2.weight       | (64,)                  |          |
+| net_t.layer1.1.bn2.bias         | (64,)                  |          |
+| net_t.layer1.2                  | 73.984K                | 1.515G   |
+| net_t.layer1.2.conv1            | 36.864K                | 0.755G   |
+| net_t.layer1.2.conv1.weight     | (64, 64, 3, 3)         |          |
+| net_t.layer1.2.bn1              | 0.128K                 | 2.621M   |
+| net_t.layer1.2.bn1.weight       | (64,)                  |          |
+| net_t.layer1.2.bn1.bias         | (64,)                  |          |
+| net_t.layer1.2.conv2            | 36.864K                | 0.755G   |
+| net_t.layer1.2.conv2.weight     | (64, 64, 3, 3)         |          |
+| net_t.layer1.2.bn2              | 0.128K                 | 2.621M   |
+| net_t.layer1.2.bn2.weight       | (64,)                  |          |
+| net_t.layer1.2.bn2.bias         | (64,)                  |          |
+| net_t.layer2                    | 1.116M                 | 5.716G   |
+| net_t.layer2.0                  | 0.23M                  | 1.178G   |
+| net_t.layer2.0.conv1            | 73.728K                | 0.377G   |
+| net_t.layer2.0.conv1.weight     | (128, 64, 3, 3)        |          |
+| net_t.layer2.0.bn1              | 0.256K                 | 1.311M   |
+| net_t.layer2.0.bn1.weight       | (128,)                 |          |
+| net_t.layer2.0.bn1.bias         | (128,)                 |          |
+| net_t.layer2.0.conv2            | 0.147M                 | 0.755G   |
+| net_t.layer2.0.conv2.weight     | (128, 128, 3, 3)       |          |
+| net_t.layer2.0.bn2              | 0.256K                 | 1.311M   |
+| net_t.layer2.0.bn2.weight       | (128,)                 |          |
+| net_t.layer2.0.bn2.bias         | (128,)                 |          |
+| net_t.layer2.0.downsample       | 8.448K                 | 43.254M  |
+| net_t.layer2.0.downsample.0     | 8.192K                 | 41.943M  |
+| net_t.layer2.0.downsample.1     | 0.256K                 | 1.311M   |
+| net_t.layer2.1                  | 0.295M                 | 1.513G   |
+| net_t.layer2.1.conv1            | 0.147M                 | 0.755G   |
+| net_t.layer2.1.conv1.weight     | (128, 128, 3, 3)       |          |
+| net_t.layer2.1.bn1              | 0.256K                 | 1.311M   |
+| net_t.layer2.1.bn1.weight       | (128,)                 |          |
+| net_t.layer2.1.bn1.bias         | (128,)                 |          |
+| net_t.layer2.1.conv2            | 0.147M                 | 0.755G   |
+| net_t.layer2.1.conv2.weight     | (128, 128, 3, 3)       |          |
+| net_t.layer2.1.bn2              | 0.256K                 | 1.311M   |
+| net_t.layer2.1.bn2.weight       | (128,)                 |          |
+| net_t.layer2.1.bn2.bias         | (128,)                 |          |
+| net_t.layer2.2                  | 0.295M                 | 1.513G   |
+| net_t.layer2.2.conv1            | 0.147M                 | 0.755G   |
+| net_t.layer2.2.conv1.weight     | (128, 128, 3, 3)       |          |
+| net_t.layer2.2.bn1              | 0.256K                 | 1.311M   |
+| net_t.layer2.2.bn1.weight       | (128,)                 |          |
+| net_t.layer2.2.bn1.bias         | (128,)                 |          |
+| net_t.layer2.2.conv2            | 0.147M                 | 0.755G   |
+| net_t.layer2.2.conv2.weight     | (128, 128, 3, 3)       |          |
+| net_t.layer2.2.bn2              | 0.256K                 | 1.311M   |
+| net_t.layer2.2.bn2.weight       | (128,)                 |          |
+| net_t.layer2.2.bn2.bias         | (128,)                 |          |
+| net_t.layer2.3                  | 0.295M                 | 1.513G   |
+| net_t.layer2.3.conv1            | 0.147M                 | 0.755G   |
+| net_t.layer2.3.conv1.weight     | (128, 128, 3, 3)       |          |
+| net_t.layer2.3.bn1              | 0.256K                 | 1.311M   |
+| net_t.layer2.3.bn1.weight       | (128,)                 |          |
+| net_t.layer2.3.bn1.bias         | (128,)                 |          |
+| net_t.layer2.3.conv2            | 0.147M                 | 0.755G   |
+| net_t.layer2.3.conv2.weight     | (128, 128, 3, 3)       |          |
+| net_t.layer2.3.bn2              | 0.256K                 | 1.311M   |
+| net_t.layer2.3.bn2.weight       | (128,)                 |          |
+| net_t.layer2.3.bn2.bias         | (128,)                 |          |
+| net_t.layer3                    | 6.822M                 | 8.733G   |
+| net_t.layer3.0                  | 0.919M                 | 1.176G   |
+| net_t.layer3.0.conv1            | 0.295M                 | 0.377G   |
+| net_t.layer3.0.conv1.weight     | (256, 128, 3, 3)       |          |
+| net_t.layer3.0.bn1              | 0.512K                 | 0.655M   |
+| net_t.layer3.0.bn1.weight       | (256,)                 |          |
+| net_t.layer3.0.bn1.bias         | (256,)                 |          |
+| net_t.layer3.0.conv2            | 0.59M                  | 0.755G   |
+| net_t.layer3.0.conv2.weight     | (256, 256, 3, 3)       |          |
+| net_t.layer3.0.bn2              | 0.512K                 | 0.655M   |
+| net_t.layer3.0.bn2.weight       | (256,)                 |          |
+| net_t.layer3.0.bn2.bias         | (256,)                 |          |
+| net_t.layer3.0.downsample       | 33.28K                 | 42.598M  |
+| net_t.layer3.0.downsample.0     | 32.768K                | 41.943M  |
+| net_t.layer3.0.downsample.1     | 0.512K                 | 0.655M   |
+| net_t.layer3.1                  | 1.181M                 | 1.511G   |
+| net_t.layer3.1.conv1            | 0.59M                  | 0.755G   |
+| net_t.layer3.1.conv1.weight     | (256, 256, 3, 3)       |          |
+| net_t.layer3.1.bn1              | 0.512K                 | 0.655M   |
+| net_t.layer3.1.bn1.weight       | (256,)                 |          |
+| net_t.layer3.1.bn1.bias         | (256,)                 |          |
+| net_t.layer3.1.conv2            | 0.59M                  | 0.755G   |
+| net_t.layer3.1.conv2.weight     | (256, 256, 3, 3)       |          |
+| net_t.layer3.1.bn2              | 0.512K                 | 0.655M   |
+| net_t.layer3.1.bn2.weight       | (256,)                 |          |
+| net_t.layer3.1.bn2.bias         | (256,)                 |          |
+| net_t.layer3.2                  | 1.181M                 | 1.511G   |
+| net_t.layer3.2.conv1            | 0.59M                  | 0.755G   |
+| net_t.layer3.2.conv1.weight     | (256, 256, 3, 3)       |          |
+| net_t.layer3.2.bn1              | 0.512K                 | 0.655M   |
+| net_t.layer3.2.bn1.weight       | (256,)                 |          |
+| net_t.layer3.2.bn1.bias         | (256,)                 |          |
+| net_t.layer3.2.conv2            | 0.59M                  | 0.755G   |
+| net_t.layer3.2.conv2.weight     | (256, 256, 3, 3)       |          |
+| net_t.layer3.2.bn2              | 0.512K                 | 0.655M   |
+| net_t.layer3.2.bn2.weight       | (256,)                 |          |
+| net_t.layer3.2.bn2.bias         | (256,)                 |          |
+| net_t.layer3.3                  | 1.181M                 | 1.511G   |
+| net_t.layer3.3.conv1            | 0.59M                  | 0.755G   |
+| net_t.layer3.3.conv1.weight     | (256, 256, 3, 3)       |          |
+| net_t.layer3.3.bn1              | 0.512K                 | 0.655M   |
+| net_t.layer3.3.bn1.weight       | (256,)                 |          |
+| net_t.layer3.3.bn1.bias         | (256,)                 |          |
+| net_t.layer3.3.conv2            | 0.59M                  | 0.755G   |
+| net_t.layer3.3.conv2.weight     | (256, 256, 3, 3)       |          |
+| net_t.layer3.3.bn2              | 0.512K                 | 0.655M   |
+| net_t.layer3.3.bn2.weight       | (256,)                 |          |
+| net_t.layer3.3.bn2.bias         | (256,)                 |          |
+| net_t.layer3.4                  | 1.181M                 | 1.511G   |
+| net_t.layer3.4.conv1            | 0.59M                  | 0.755G   |
+| net_t.layer3.4.conv1.weight     | (256, 256, 3, 3)       |          |
+| net_t.layer3.4.bn1              | 0.512K                 | 0.655M   |
+| net_t.layer3.4.bn1.weight       | (256,)                 |          |
+| net_t.layer3.4.bn1.bias         | (256,)                 |          |
+| net_t.layer3.4.conv2            | 0.59M                  | 0.755G   |
+| net_t.layer3.4.conv2.weight     | (256, 256, 3, 3)       |          |
+| net_t.layer3.4.bn2              | 0.512K                 | 0.655M   |
+| net_t.layer3.4.bn2.weight       | (256,)                 |          |
+| net_t.layer3.4.bn2.bias         | (256,)                 |          |
+| net_t.layer3.5                  | 1.181M                 | 1.511G   |
+| net_t.layer3.5.conv1            | 0.59M                  | 0.755G   |
+| net_t.layer3.5.conv1.weight     | (256, 256, 3, 3)       |          |
+| net_t.layer3.5.bn1              | 0.512K                 | 0.655M   |
+| net_t.layer3.5.bn1.weight       | (256,)                 |          |
+| net_t.layer3.5.bn1.bias         | (256,)                 |          |
+| net_t.layer3.5.conv2            | 0.59M                  | 0.755G   |
+| net_t.layer3.5.conv2.weight     | (256, 256, 3, 3)       |          |
+| net_t.layer3.5.bn2              | 0.512K                 | 0.655M   |
+| net_t.layer3.5.bn2.weight       | (256,)                 |          |
+| net_t.layer3.5.bn2.bias         | (256,)                 |          |
+| mff_oce                         | 3.862M                 | 6.835G   |
+| mff_oce.bn_layer                | 0.94M                  | 0.332G   |
+| mff_oce.bn_layer.0              | 0.379M                 | 0.153G   |
+| mff_oce.bn_layer.0.conv1        | 32.768K                | 41.943M  |
+| mff_oce.bn_layer.0.conv1.weight | (128, 256, 1, 1)       |          |
+| mff_oce.bn_layer.0.bn1          | 0.256K                 | 0.328M   |
+| mff_oce.bn_layer.0.bn1.weight   | (128,)                 |          |
+| mff_oce.bn_layer.0.bn1.bias     | (128,)                 |          |
+| mff_oce.bn_layer.0.conv2        | 0.147M                 | 47.186M  |
+| mff_oce.bn_layer.0.conv2.weight | (128, 128, 3, 3)       |          |
+| mff_oce.bn_layer.0.bn2          | 0.256K                 | 81.92K   |
+| mff_oce.bn_layer.0.bn2.weight   | (128,)                 |          |
+| mff_oce.bn_layer.0.bn2.bias     | (128,)                 |          |
+| mff_oce.bn_layer.0.conv3        | 65.536K                | 20.972M  |
+| mff_oce.bn_layer.0.conv3.weight | (512, 128, 1, 1)       |          |
+| mff_oce.bn_layer.0.bn3          | 1.024K                 | 0.328M   |
+| mff_oce.bn_layer.0.bn3.weight   | (512,)                 |          |
+| mff_oce.bn_layer.0.bn3.bias     | (512,)                 |          |
+| mff_oce.bn_layer.0.downsample   | 0.132M                 | 42.271M  |
+| mff_oce.bn_layer.0.downsample.0 | 0.131M                 | 41.943M  |
+| mff_oce.bn_layer.0.downsample.1 | 1.024K                 | 0.328M   |
+| mff_oce.bn_layer.1              | 0.28M                  | 89.62M   |
+| mff_oce.bn_layer.1.conv1        | 65.536K                | 20.972M  |
+| mff_oce.bn_layer.1.conv1.weight | (128, 512, 1, 1)       |          |
+| mff_oce.bn_layer.1.bn1          | 0.256K                 | 81.92K   |
+| mff_oce.bn_layer.1.bn1.weight   | (128,)                 |          |
+| mff_oce.bn_layer.1.bn1.bias     | (128,)                 |          |
+| mff_oce.bn_layer.1.conv2        | 0.147M                 | 47.186M  |
+| mff_oce.bn_layer.1.conv2.weight | (128, 128, 3, 3)       |          |
+| mff_oce.bn_layer.1.bn2          | 0.256K                 | 81.92K   |
+| mff_oce.bn_layer.1.bn2.weight   | (128,)                 |          |
+| mff_oce.bn_layer.1.bn2.bias     | (128,)                 |          |
+| mff_oce.bn_layer.1.conv3        | 65.536K                | 20.972M  |
+| mff_oce.bn_layer.1.conv3.weight | (512, 128, 1, 1)       |          |
+| mff_oce.bn_layer.1.bn3          | 1.024K                 | 0.328M   |
+| mff_oce.bn_layer.1.bn3.weight   | (512,)                 |          |
+| mff_oce.bn_layer.1.bn3.bias     | (512,)                 |          |
+| mff_oce.bn_layer.2              | 0.28M                  | 89.62M   |
+| mff_oce.bn_layer.2.conv1        | 65.536K                | 20.972M  |
+| mff_oce.bn_layer.2.conv1.weight | (128, 512, 1, 1)       |          |
+| mff_oce.bn_layer.2.bn1          | 0.256K                 | 81.92K   |
+| mff_oce.bn_layer.2.bn1.weight   | (128,)                 |          |
+| mff_oce.bn_layer.2.bn1.bias     | (128,)                 |          |
+| mff_oce.bn_layer.2.conv2        | 0.147M                 | 47.186M  |
+| mff_oce.bn_layer.2.conv2.weight | (128, 128, 3, 3)       |          |
+| mff_oce.bn_layer.2.bn2          | 0.256K                 | 81.92K   |
+| mff_oce.bn_layer.2.bn2.weight   | (128,)                 |          |
+| mff_oce.bn_layer.2.bn2.bias     | (128,)                 |          |
+| mff_oce.bn_layer.2.conv3        | 65.536K                | 20.972M  |
+| mff_oce.bn_layer.2.conv3.weight | (512, 128, 1, 1)       |          |
+| mff_oce.bn_layer.2.bn3          | 1.024K                 | 0.328M   |
+| mff_oce.bn_layer.2.bn3.weight   | (512,)                 |          |
+| mff_oce.bn_layer.2.bn3.bias     | (512,)                 |          |
+| mff_oce.conv1                   | 73.728K                | 0.377G   |
+| mff_oce.conv1.weight            | (128, 64, 3, 3)        |          |
+| mff_oce.bn1                     | 0.256K                 | 1.311M   |
+| mff_oce.bn1.weight              | (128,)                 |          |
+| mff_oce.bn1.bias                | (128,)                 |          |
+| mff_oce.conv2                   | 0.295M                 | 0.377G   |
+| mff_oce.conv2.weight            | (256, 128, 3, 3)       |          |
+| mff_oce.bn2                     | 0.512K                 | 0.655M   |
+| mff_oce.bn2.weight              | (256,)                 |          |
+| mff_oce.bn2.bias                | (256,)                 |          |
+| mff_oce.conv21                  | 16.512K                | 83.886M  |
+| mff_oce.conv21.weight           | (128, 128, 1, 1)       |          |
+| mff_oce.conv21.bias             | (128,)                 |          |
+| mff_oce.bn21                    | 0.256K                 | 1.311M   |
+| mff_oce.bn21.weight             | (128,)                 |          |
+| mff_oce.bn21.bias               | (128,)                 |          |
+| mff_oce.conv31                  | 65.792K                | 83.886M  |
+| mff_oce.conv31.weight           | (256, 256, 1, 1)       |          |
+| mff_oce.conv31.bias             | (256,)                 |          |
+| mff_oce.bn31                    | 0.512K                 | 0.655M   |
+| mff_oce.bn31.weight             | (256,)                 |          |
+| mff_oce.bn31.bias               | (256,)                 |          |
+| mff_oce.convf                   | 65.792K                | 83.886M  |
+| mff_oce.convf.weight            | (256, 256, 1, 1)       |          |
+| mff_oce.convf.bias              | (256,)                 |          |
+| mff_oce.bnf                     | 0.512K                 | 0.655M   |
+| mff_oce.bnf.weight              | (256,)                 |          |
+| mff_oce.bnf.bias                | (256,)                 |          |
+| mff_oce.norm01                  | 0.128K                 | 6.554M   |
+| mff_oce.norm01.weight           | (64,)                  |          |
+| mff_oce.norm01.bias             | (64,)                  |          |
+| mff_oce.mlp0                    | 33.088K                | 0.671G   |
+| mff_oce.mlp0.0                  | 16.64K                 | 0.336G   |
+| mff_oce.mlp0.0.weight           | (256, 64)              |          |
+| mff_oce.mlp0.0.bias             | (256,)                 |          |
+| mff_oce.mlp0.3                  | 16.448K                | 0.336G   |
+| mff_oce.mlp0.3.weight           | (64, 256)              |          |
+| mff_oce.mlp0.3.bias             | (64,)                  |          |
+| mff_oce.norm02                  | 0.128K                 | 6.554M   |
+| mff_oce.norm02.weight           | (64,)                  |          |
+| mff_oce.norm02.bias             | (64,)                  |          |
+| mff_oce.norm11                  | 0.256K                 | 3.277M   |
+| mff_oce.norm11.weight           | (128,)                 |          |
+| mff_oce.norm11.bias             | (128,)                 |          |
+| mff_oce.mlp1                    | 0.132M                 | 0.671G   |
+| mff_oce.mlp1.0                  | 66.048K                | 0.336G   |
+| mff_oce.mlp1.0.weight           | (512, 128)             |          |
+| mff_oce.mlp1.0.bias             | (512,)                 |          |
+| mff_oce.mlp1.3                  | 65.664K                | 0.336G   |
+| mff_oce.mlp1.3.weight           | (128, 512)             |          |
+| mff_oce.mlp1.3.bias             | (128,)                 |          |
+| mff_oce.norm12                  | 0.256K                 | 3.277M   |
+| mff_oce.norm12.weight           | (128,)                 |          |
+| mff_oce.norm12.bias             | (128,)                 |          |
+| mff_oce.norm111                 | 0.256K                 | 3.277M   |
+| mff_oce.norm111.weight          | (128,)                 |          |
+| mff_oce.norm111.bias            | (128,)                 |          |
+| mff_oce.mlp11                   | 0.132M                 | 0.671G   |
+| mff_oce.mlp11.0                 | 66.048K                | 0.336G   |
+| mff_oce.mlp11.0.weight          | (512, 128)             |          |
+| mff_oce.mlp11.0.bias            | (512,)                 |          |
+| mff_oce.mlp11.3                 | 65.664K                | 0.336G   |
+| mff_oce.mlp11.3.weight          | (128, 512)             |          |
+| mff_oce.mlp11.3.bias            | (128,)                 |          |
+| mff_oce.norm121                 | 0.256K                 | 3.277M   |
+| mff_oce.norm121.weight          | (128,)                 |          |
+| mff_oce.norm121.bias            | (128,)                 |          |
+| mff_oce.norm21                  | 0.512K                 | 1.638M   |
+| mff_oce.norm21.weight           | (256,)                 |          |
+| mff_oce.norm21.bias             | (256,)                 |          |
+| mff_oce.mlp2                    | 0.526M                 | 0.671G   |
+| mff_oce.mlp2.0                  | 0.263M                 | 0.336G   |
+| mff_oce.mlp2.0.weight           | (1024, 256)            |          |
+| mff_oce.mlp2.0.bias             | (1024,)                |          |
+| mff_oce.mlp2.3                  | 0.262M                 | 0.336G   |
+| mff_oce.mlp2.3.weight           | (256, 1024)            |          |
+| mff_oce.mlp2.3.bias             | (256,)                 |          |
+| mff_oce.norm22                  | 0.512K                 | 1.638M   |
+| mff_oce.norm22.weight           | (256,)                 |          |
+| mff_oce.norm22.bias             | (256,)                 |          |
+| mff_oce.norm211                 | 0.512K                 | 1.638M   |
+| mff_oce.norm211.weight          | (256,)                 |          |
+| mff_oce.norm211.bias            | (256,)                 |          |
+| mff_oce.mlp21                   | 0.526M                 | 0.671G   |
+| mff_oce.mlp21.0                 | 0.263M                 | 0.336G   |
+| mff_oce.mlp21.0.weight          | (1024, 256)            |          |
+| mff_oce.mlp21.0.bias            | (1024,)                |          |
+| mff_oce.mlp21.3                 | 0.262M                 | 0.336G   |
+| mff_oce.mlp21.3.weight          | (256, 1024)            |          |
+| mff_oce.mlp21.3.bias            | (256,)                 |          |
+| mff_oce.norm221                 | 0.512K                 | 1.638M   |
+| mff_oce.norm221.weight          | (256,)                 |          |
+| mff_oce.norm221.bias            | (256,)                 |          |
+| mff_oce.norm212                 | 0.512K                 | 1.638M   |
+| mff_oce.norm212.weight          | (256,)                 |          |
+| mff_oce.norm212.bias            | (256,)                 |          |
+| mff_oce.mlp22                   | 0.526M                 | 0.671G   |
+| mff_oce.mlp22.0                 | 0.263M                 | 0.336G   |
+| mff_oce.mlp22.0.weight          | (1024, 256)            |          |
+| mff_oce.mlp22.0.bias            | (1024,)                |          |
+| mff_oce.mlp22.3                 | 0.262M                 | 0.336G   |
+| mff_oce.mlp22.3.weight          | (256, 1024)            |          |
+| mff_oce.mlp22.3.bias            | (256,)                 |          |
+| mff_oce.norm222                 | 0.512K                 | 1.638M   |
+| mff_oce.norm222.weight          | (256,)                 |          |
+| mff_oce.norm222.bias            | (256,)                 |          |
+| mff_oce.norm213                 | 0.512K                 | 1.638M   |
+| mff_oce.norm213.weight          | (256,)                 |          |
+| mff_oce.norm213.bias            | (256,)                 |          |
+| mff_oce.mlp23                   | 0.526M                 | 0.671G   |
+| mff_oce.mlp23.0                 | 0.263M                 | 0.336G   |
+| mff_oce.mlp23.0.weight          | (1024, 256)            |          |
+| mff_oce.mlp23.0.bias            | (1024,)                |          |
+| mff_oce.mlp23.3                 | 0.262M                 | 0.336G   |
+| mff_oce.mlp23.3.weight          | (256, 1024)            |          |
+| mff_oce.mlp23.3.bias            | (256,)                 |          |
+| mff_oce.norm223                 | 0.512K                 | 1.638M   |
+| mff_oce.norm223.weight          | (256,)                 |          |
+| mff_oce.norm223.bias            | (256,)                 |          |
+| mff_oce.mvas0                   |                        | 0.363G   |
+| mff_oce.mvas0.ftopk             |                        | 49.172M  |
+| mff_oce.mvas1                   |                        | 0.123G   |
+| mff_oce.mvas1.ftopk             |                        | 16.796M  |
+| mff_oce.mvas11                  |                        | 0.123G   |
+| mff_oce.mvas11.ftopk            |                        | 16.796M  |
+| mff_oce.mvas2                   |                        | 36.495M  |
+| mff_oce.mvas2.ftopk             |                        | 6.636M   |
+| mff_oce.mvas21                  |                        | 36.495M  |
+| mff_oce.mvas21.ftopk            |                        | 6.636M   |
+| mff_oce.mvas22                  |                        | 36.495M  |
+| mff_oce.mvas22.ftopk            |                        | 6.636M   |
+| mff_oce.mvas23                  |                        | 36.495M  |
+| mff_oce.mvas23.ftopk            |                        | 6.636M   |
+| net_s                           | 5.771M                 | 18.422G  |
+| net_s.layer1                    | 4.001M                 | 4.115G   |
+| net_s.layer1.0                  | 1.64M                  | 1.092G   |
+| net_s.layer1.0.conv1            | 0.524M                 | 0.168G   |
+| net_s.layer1.0.conv1.weight     | (512, 256, 2, 2)       |          |
+| net_s.layer1.0.bn1              | 0.512K                 | 0.655M   |
+| net_s.layer1.0.bn1.weight       | (256,)                 |          |
+| net_s.layer1.0.bn1.bias         | (256,)                 |          |
+| net_s.layer1.0.conv2            | 0.59M                  | 0.755G   |
+| net_s.layer1.0.conv2.weight     | (256, 256, 3, 3)       |          |
+| net_s.layer1.0.bn2              | 0.512K                 | 0.655M   |
+| net_s.layer1.0.bn2.weight       | (256,)                 |          |
+| net_s.layer1.0.bn2.bias         | (256,)                 |          |
+| net_s.layer1.0.upsample         | 0.525M                 | 0.168G   |
+| net_s.layer1.0.upsample.0       | 0.524M                 | 0.168G   |
+| net_s.layer1.0.upsample.1       | 0.512K                 | 0.655M   |
+| net_s.layer1.1                  | 1.181M                 | 1.511G   |
+| net_s.layer1.1.conv1            | 0.59M                  | 0.755G   |
+| net_s.layer1.1.conv1.weight     | (256, 256, 3, 3)       |          |
+| net_s.layer1.1.bn1              | 0.512K                 | 0.655M   |
+| net_s.layer1.1.bn1.weight       | (256,)                 |          |
+| net_s.layer1.1.bn1.bias         | (256,)                 |          |
+| net_s.layer1.1.conv2            | 0.59M                  | 0.755G   |
+| net_s.layer1.1.conv2.weight     | (256, 256, 3, 3)       |          |
+| net_s.layer1.1.bn2              | 0.512K                 | 0.655M   |
+| net_s.layer1.1.bn2.weight       | (256,)                 |          |
+| net_s.layer1.1.bn2.bias         | (256,)                 |          |
+| net_s.layer1.2                  | 1.181M                 | 1.511G   |
+| net_s.layer1.2.conv1            | 0.59M                  | 0.755G   |
+| net_s.layer1.2.conv1.weight     | (256, 256, 3, 3)       |          |
+| net_s.layer1.2.bn1              | 0.512K                 | 0.655M   |
+| net_s.layer1.2.bn1.weight       | (256,)                 |          |
+| net_s.layer1.2.bn1.bias         | (256,)                 |          |
+| net_s.layer1.2.conv2            | 0.59M                  | 0.755G   |
+| net_s.layer1.2.conv2.weight     | (256, 256, 3, 3)       |          |
+| net_s.layer1.2.bn2              | 0.512K                 | 0.655M   |
+| net_s.layer1.2.bn2.weight       | (256,)                 |          |
+| net_s.layer1.2.bn2.bias         | (256,)                 |          |
+| net_s.layer2                    | 1.297M                 | 5.632G   |
+| net_s.layer2.0                  | 0.41M                  | 1.094G   |
+| net_s.layer2.0.conv1            | 0.131M                 | 0.168G   |
+| net_s.layer2.0.conv1.weight     | (256, 128, 2, 2)       |          |
+| net_s.layer2.0.bn1              | 0.256K                 | 1.311M   |
+| net_s.layer2.0.bn1.weight       | (128,)                 |          |
+| net_s.layer2.0.bn1.bias         | (128,)                 |          |
+| net_s.layer2.0.conv2            | 0.147M                 | 0.755G   |
+| net_s.layer2.0.conv2.weight     | (128, 128, 3, 3)       |          |
+| net_s.layer2.0.bn2              | 0.256K                 | 1.311M   |
+| net_s.layer2.0.bn2.weight       | (128,)                 |          |
+| net_s.layer2.0.bn2.bias         | (128,)                 |          |
+| net_s.layer2.0.upsample         | 0.131M                 | 0.169G   |
+| net_s.layer2.0.upsample.0       | 0.131M                 | 0.168G   |
+| net_s.layer2.0.upsample.1       | 0.256K                 | 1.311M   |
+| net_s.layer2.1                  | 0.295M                 | 1.513G   |
+| net_s.layer2.1.conv1            | 0.147M                 | 0.755G   |
+| net_s.layer2.1.conv1.weight     | (128, 128, 3, 3)       |          |
+| net_s.layer2.1.bn1              | 0.256K                 | 1.311M   |
+| net_s.layer2.1.bn1.weight       | (128,)                 |          |
+| net_s.layer2.1.bn1.bias         | (128,)                 |          |
+| net_s.layer2.1.conv2            | 0.147M                 | 0.755G   |
+| net_s.layer2.1.conv2.weight     | (128, 128, 3, 3)       |          |
+| net_s.layer2.1.bn2              | 0.256K                 | 1.311M   |
+| net_s.layer2.1.bn2.weight       | (128,)                 |          |
+| net_s.layer2.1.bn2.bias         | (128,)                 |          |
+| net_s.layer2.2                  | 0.295M                 | 1.513G   |
+| net_s.layer2.2.conv1            | 0.147M                 | 0.755G   |
+| net_s.layer2.2.conv1.weight     | (128, 128, 3, 3)       |          |
+| net_s.layer2.2.bn1              | 0.256K                 | 1.311M   |
+| net_s.layer2.2.bn1.weight       | (128,)                 |          |
+| net_s.layer2.2.bn1.bias         | (128,)                 |          |
+| net_s.layer2.2.conv2            | 0.147M                 | 0.755G   |
+| net_s.layer2.2.conv2.weight     | (128, 128, 3, 3)       |          |
+| net_s.layer2.2.bn2              | 0.256K                 | 1.311M   |
+| net_s.layer2.2.bn2.weight       | (128,)                 |          |
+| net_s.layer2.2.bn2.bias         | (128,)                 |          |
+| net_s.layer2.3                  | 0.295M                 | 1.513G   |
+| net_s.layer2.3.conv1            | 0.147M                 | 0.755G   |
+| net_s.layer2.3.conv1.weight     | (128, 128, 3, 3)       |          |
+| net_s.layer2.3.bn1              | 0.256K                 | 1.311M   |
+| net_s.layer2.3.bn1.weight       | (128,)                 |          |
+| net_s.layer2.3.bn1.bias         | (128,)                 |          |
+| net_s.layer2.3.conv2            | 0.147M                 | 0.755G   |
+| net_s.layer2.3.conv2.weight     | (128, 128, 3, 3)       |          |
+| net_s.layer2.3.bn2              | 0.256K                 | 1.311M   |
+| net_s.layer2.3.bn2.weight       | (128,)                 |          |
+| net_s.layer2.3.bn2.bias         | (128,)                 |          |
+| net_s.layer3                    | 0.473M                 | 8.674G   |
+| net_s.layer3.0                  | 0.103M                 | 1.098G   |
+| net_s.layer3.0.conv1            | 32.768K                | 0.168G   |
+| net_s.layer3.0.conv1.weight     | (128, 64, 2, 2)        |          |
+| net_s.layer3.0.bn1              | 0.128K                 | 2.621M   |
+| net_s.layer3.0.bn1.weight       | (64,)                  |          |
+| net_s.layer3.0.bn1.bias         | (64,)                  |          |
+| net_s.layer3.0.conv2            | 36.864K                | 0.755G   |
+| net_s.layer3.0.conv2.weight     | (64, 64, 3, 3)         |          |
+| net_s.layer3.0.bn2              | 0.128K                 | 2.621M   |
+| net_s.layer3.0.bn2.weight       | (64,)                  |          |
+| net_s.layer3.0.bn2.bias         | (64,)                  |          |
+| net_s.layer3.0.upsample         | 32.896K                | 0.17G    |
+| net_s.layer3.0.upsample.0       | 32.768K                | 0.168G   |
+| net_s.layer3.0.upsample.1       | 0.128K                 | 2.621M   |
+| net_s.layer3.1                  | 73.984K                | 1.515G   |
+| net_s.layer3.1.conv1            | 36.864K                | 0.755G   |
+| net_s.layer3.1.conv1.weight     | (64, 64, 3, 3)         |          |
+| net_s.layer3.1.bn1              | 0.128K                 | 2.621M   |
+| net_s.layer3.1.bn1.weight       | (64,)                  |          |
+| net_s.layer3.1.bn1.bias         | (64,)                  |          |
+| net_s.layer3.1.conv2            | 36.864K                | 0.755G   |
+| net_s.layer3.1.conv2.weight     | (64, 64, 3, 3)         |          |
+| net_s.layer3.1.bn2              | 0.128K                 | 2.621M   |
+| net_s.layer3.1.bn2.weight       | (64,)                  |          |
+| net_s.layer3.1.bn2.bias         | (64,)                  |          |
+| net_s.layer3.2                  | 73.984K                | 1.515G   |
+| net_s.layer3.2.conv1            | 36.864K                | 0.755G   |
+| net_s.layer3.2.conv1.weight     | (64, 64, 3, 3)         |          |
+| net_s.layer3.2.bn1              | 0.128K                 | 2.621M   |
+| net_s.layer3.2.bn1.weight       | (64,)                  |          |
+| net_s.layer3.2.bn1.bias         | (64,)                  |          |
+| net_s.layer3.2.conv2            | 36.864K                | 0.755G   |
+| net_s.layer3.2.conv2.weight     | (64, 64, 3, 3)         |          |
+| net_s.layer3.2.bn2              | 0.128K                 | 2.621M   |
+| net_s.layer3.2.bn2.weight       | (64,)                  |          |
+| net_s.layer3.2.bn2.bias         | (64,)                  |          |
+| net_s.layer3.3                  | 73.984K                | 1.515G   |
+| net_s.layer3.3.conv1            | 36.864K                | 0.755G   |
+| net_s.layer3.3.conv1.weight     | (64, 64, 3, 3)         |          |
+| net_s.layer3.3.bn1              | 0.128K                 | 2.621M   |
+| net_s.layer3.3.bn1.weight       | (64,)                  |          |
+| net_s.layer3.3.bn1.bias         | (64,)                  |          |
+| net_s.layer3.3.conv2            | 36.864K                | 0.755G   |
+| net_s.layer3.3.conv2.weight     | (64, 64, 3, 3)         |          |
+| net_s.layer3.3.bn2              | 0.128K                 | 2.621M   |
+| net_s.layer3.3.bn2.weight       | (64,)                  |          |
+| net_s.layer3.3.bn2.bias         | (64,)                  |          |
+| net_s.layer3.4                  | 73.984K                | 1.515G   |
+| net_s.layer3.4.conv1            | 36.864K                | 0.755G   |
+| net_s.layer3.4.conv1.weight     | (64, 64, 3, 3)         |          |
+| net_s.layer3.4.bn1              | 0.128K                 | 2.621M   |
+| net_s.layer3.4.bn1.weight       | (64,)                  |          |
+| net_s.layer3.4.bn1.bias         | (64,)                  |          |
+| net_s.layer3.4.conv2            | 36.864K                | 0.755G   |
+| net_s.layer3.4.conv2.weight     | (64, 64, 3, 3)         |          |
+| net_s.layer3.4.bn2              | 0.128K                 | 2.621M   |
+| net_s.layer3.4.bn2.weight       | (64,)                  |          |
+| net_s.layer3.4.bn2.bias         | (64,)                  |          |
+| net_s.layer3.5                  | 73.984K                | 1.515G   |
+| net_s.layer3.5.conv1            | 36.864K                | 0.755G   |
+| net_s.layer3.5.conv1.weight     | (64, 64, 3, 3)         |          |
+| net_s.layer3.5.bn1              | 0.128K                 | 2.621M   |
+| net_s.layer3.5.bn1.weight       | (64,)                  |          |
+| net_s.layer3.5.bn1.bias         | (64,)                  |          |
+| net_s.layer3.5.conv2            | 36.864K                | 0.755G   |
+| net_s.layer3.5.conv2.weight     | (64, 64, 3, 3)         |          |
+| net_s.layer3.5.bn2              | 0.128K                 | 2.621M   |
+| net_s.layer3.5.bn2.weight       | (64,)                  |          |
+| net_s.layer3.5.bn2.bias         | (64,)                  |          |
+------------------------------------------------------------------------------
+06/09 11:36:14 PM - ==> Creating optimizer
+06/09 11:36:14 PM - ==> Loading dataset: RealIAD_MV_Split
+06/09 11:36:14 PM - ==> ********** cfg ********** 
+fvcore_is                            : True                                
+fvcore_b                             : 5                                   
+fvcore_c                             : 3                                   
+epoch_full                           : 100                                 
+metrics                              : ['mAUROC_sa_max', 'mAP_sa_max', 'mF1_max_sa_max', 'mAUROC_sp_max', 'mAP_sp_max', 'mF1_max_sp_max', 'mAUROC_px', 'mAP_px', 'mF1_max_px', 'mAUPRO_px']
+use_adeval                           : True                                
+evaluator.kwargs                     : {'metrics': ['mAUROC_sa_max', 'mAP_sa_max', 'mF1_max_sa_max', 'mAUROC_sp_max', 'mAP_sp_max', 'mF1_max_sp_max', 'mAUROC_px', 'mAP_px', 'mF1_max_px', 'mAUPRO_px'], 'pooling_ks': None, 'max_step_aupro': 100, 'use_adeval': True}
+vis                                  : False                               
+vis_dir                              : realiad_mvad                        
+optim.lr                             : 0.0125                              
+optim.kwargs                         : {'name': 'adamw', 'betas': (0.9, 0.999), 'eps': 1e-08, 'weight_decay': 0.0001, 'amsgrad': False}
+trainer.name                         : MVADTrainer                         
+trainer.checkpoint                   : runs                                
+trainer.logdir_sub                   : mvrec_20ep_baseline                 
+trainer.resume_dir                   :                                     
+trainer.cuda_deterministic           : False                               
+trainer.epoch_full                   : 20                                  
+trainer.scheduler_kwargs             : {'name': 'step', 'lr_noise': None, 'noise_pct': 0.67, 'noise_std': 1.0, 'noise_seed': 42, 'lr_min': 0.000125, 'warmup_lr': 1.25e-05, 'warmup_iters': -1, 'cooldown_iters': 0, 'warmup_epochs': 0, 'cooldown_epochs': 0, 'use_iters': True, 'patience_iters': 0, 'patience_epochs': 0, 'decay_iters': 0, 'decay_epochs': 80, 'cycle_decay': 0.1, 'decay_rate': 0.1}
+trainer.mixup_kwargs                 : {'mixup_alpha': 0.8, 'cutmix_alpha': 1.0, 'cutmix_minmax': None, 'prob': 0.0, 'switch_prob': 0.5, 'mode': 'batch', 'correct_lam': True, 'label_smoothing': 0.1}
+trainer.test_start_epoch             : 10                                  
+trainer.test_per_epoch               : 10                                  
+trainer.find_unused_parameters       : False                               
+trainer.sync_BN                      : apex                                
+trainer.dist_BN                      :                                     
+trainer.scaler                       : none                                
+trainer.data.batch_size              : 8                                   
+trainer.data.batch_size_per_gpu      : 8                                   
+trainer.data.batch_size_test         : 8                                   
+trainer.data.batch_size_per_gpu_test : 8                                   
+trainer.data.num_workers_per_gpu     : 4                                   
+trainer.data.drop_last               : True                                
+trainer.data.pin_memory              : True                                
+trainer.data.persistent_workers      : False                               
+trainer.data.num_workers             : 4                                   
+trainer.iter                         : 0                                   
+trainer.epoch                        : 0                                   
+trainer.iter_full                    : 18220                               
+trainer.metric_recorder              : {'mAUROC_sa_max_audiojack': [], 'mAP_sa_max_audiojack': [], 'mF1_max_sa_max_audiojack': [], 'mAUROC_sp_max_audiojack': [], 'mAP_sp_max_audiojack': [], 'mF1_max_sp_max_audiojack': [], 'mAUROC_px_audiojack': [], 'mAP_px_audiojack': [], 'mF1_max_px_audiojack': [], 'mAUPRO_px_audiojack': [], 'mAUROC_sa_max_bottle_cap': [], 'mAP_sa_max_bottle_cap': [], 'mF1_max_sa_max_bottle_cap': [], 'mAUROC_sp_max_bottle_cap': [], 'mAP_sp_max_bottle_cap': [], 'mF1_max_sp_max_bottle_cap': [], 'mAUROC_px_bottle_cap': [], 'mAP_px_bottle_cap': [], 'mF1_max_px_bottle_cap': [], 'mAUPRO_px_bottle_cap': [], 'mAUROC_sa_max_button_battery': [], 'mAP_sa_max_button_battery': [], 'mF1_max_sa_max_button_battery': [], 'mAUROC_sp_max_button_battery': [], 'mAP_sp_max_button_battery': [], 'mF1_max_sp_max_button_battery': [], 'mAUROC_px_button_battery': [], 'mAP_px_button_battery': [], 'mF1_max_px_button_battery': [], 'mAUPRO_px_button_battery': [], 'mAUROC_sa_max_end_cap': [], 'mAP_sa_max_end_cap': [], 'mF1_max_sa_max_end_cap': [], 'mAUROC_sp_max_end_cap': [], 'mAP_sp_max_end_cap': [], 'mF1_max_sp_max_end_cap': [], 'mAUROC_px_end_cap': [], 'mAP_px_end_cap': [], 'mF1_max_px_end_cap': [], 'mAUPRO_px_end_cap': [], 'mAUROC_sa_max_eraser': [], 'mAP_sa_max_eraser': [], 'mF1_max_sa_max_eraser': [], 'mAUROC_sp_max_eraser': [], 'mAP_sp_max_eraser': [], 'mF1_max_sp_max_eraser': [], 'mAUROC_px_eraser': [], 'mAP_px_eraser': [], 'mF1_max_px_eraser': [], 'mAUPRO_px_eraser': [], 'mAUROC_sa_max_fire_hood': [], 'mAP_sa_max_fire_hood': [], 'mF1_max_sa_max_fire_hood': [], 'mAUROC_sp_max_fire_hood': [], 'mAP_sp_max_fire_hood': [], 'mF1_max_sp_max_fire_hood': [], 'mAUROC_px_fire_hood': [], 'mAP_px_fire_hood': [], 'mF1_max_px_fire_hood': [], 'mAUPRO_px_fire_hood': [], 'mAUROC_sa_max_mint': [], 'mAP_sa_max_mint': [], 'mF1_max_sa_max_mint': [], 'mAUROC_sp_max_mint': [], 'mAP_sp_max_mint': [], 'mF1_max_sp_max_mint': [], 'mAUROC_px_mint': [], 'mAP_px_mint': [], 'mF1_max_px_mint': [], 'mAUPRO_px_mint': [], 'mAUROC_sa_max_mounts': [], 'mAP_sa_max_mounts': [], 'mF1_max_sa_max_mounts': [], 'mAUROC_sp_max_mounts': [], 'mAP_sp_max_mounts': [], 'mF1_max_sp_max_mounts': [], 'mAUROC_px_mounts': [], 'mAP_px_mounts': [], 'mF1_max_px_mounts': [], 'mAUPRO_px_mounts': [], 'mAUROC_sa_max_pcb': [], 'mAP_sa_max_pcb': [], 'mF1_max_sa_max_pcb': [], 'mAUROC_sp_max_pcb': [], 'mAP_sp_max_pcb': [], 'mF1_max_sp_max_pcb': [], 'mAUROC_px_pcb': [], 'mAP_px_pcb': [], 'mF1_max_px_pcb': [], 'mAUPRO_px_pcb': [], 'mAUROC_sa_max_phone_battery': [], 'mAP_sa_max_phone_battery': [], 'mF1_max_sa_max_phone_battery': [], 'mAUROC_sp_max_phone_battery': [], 'mAP_sp_max_phone_battery': [], 'mF1_max_sp_max_phone_battery': [], 'mAUROC_px_phone_battery': [], 'mAP_px_phone_battery': [], 'mF1_max_px_phone_battery': [], 'mAUPRO_px_phone_battery': [], 'mAUROC_sa_max_plastic_nut': [], 'mAP_sa_max_plastic_nut': [], 'mF1_max_sa_max_plastic_nut': [], 'mAUROC_sp_max_plastic_nut': [], 'mAP_sp_max_plastic_nut': [], 'mF1_max_sp_max_plastic_nut': [], 'mAUROC_px_plastic_nut': [], 'mAP_px_plastic_nut': [], 'mF1_max_px_plastic_nut': [], 'mAUPRO_px_plastic_nut': [], 'mAUROC_sa_max_plastic_plug': [], 'mAP_sa_max_plastic_plug': [], 'mF1_max_sa_max_plastic_plug': [], 'mAUROC_sp_max_plastic_plug': [], 'mAP_sp_max_plastic_plug': [], 'mF1_max_sp_max_plastic_plug': [], 'mAUROC_px_plastic_plug': [], 'mAP_px_plastic_plug': [], 'mF1_max_px_plastic_plug': [], 'mAUPRO_px_plastic_plug': [], 'mAUROC_sa_max_porcelain_doll': [], 'mAP_sa_max_porcelain_doll': [], 'mF1_max_sa_max_porcelain_doll': [], 'mAUROC_sp_max_porcelain_doll': [], 'mAP_sp_max_porcelain_doll': [], 'mF1_max_sp_max_porcelain_doll': [], 'mAUROC_px_porcelain_doll': [], 'mAP_px_porcelain_doll': [], 'mF1_max_px_porcelain_doll': [], 'mAUPRO_px_porcelain_doll': [], 'mAUROC_sa_max_regulator': [], 'mAP_sa_max_regulator': [], 'mF1_max_sa_max_regulator': [], 'mAUROC_sp_max_regulator': [], 'mAP_sp_max_regulator': [], 'mF1_max_sp_max_regulator': [], 'mAUROC_px_regulator': [], 'mAP_px_regulator': [], 'mF1_max_px_regulator': [], 'mAUPRO_px_regulator': [], 'mAUROC_sa_max_rolled_strip_base': [], 'mAP_sa_max_rolled_strip_base': [], 'mF1_max_sa_max_rolled_strip_base': [], 'mAUROC_sp_max_rolled_strip_base': [], 'mAP_sp_max_rolled_strip_base': [], 'mF1_max_sp_max_rolled_strip_base': [], 'mAUROC_px_rolled_strip_base': [], 'mAP_px_rolled_strip_base': [], 'mF1_max_px_rolled_strip_base': [], 'mAUPRO_px_rolled_strip_base': [], 'mAUROC_sa_max_sim_card_set': [], 'mAP_sa_max_sim_card_set': [], 'mF1_max_sa_max_sim_card_set': [], 'mAUROC_sp_max_sim_card_set': [], 'mAP_sp_max_sim_card_set': [], 'mF1_max_sp_max_sim_card_set': [], 'mAUROC_px_sim_card_set': [], 'mAP_px_sim_card_set': [], 'mF1_max_px_sim_card_set': [], 'mAUPRO_px_sim_card_set': [], 'mAUROC_sa_max_switch': [], 'mAP_sa_max_switch': [], 'mF1_max_sa_max_switch': [], 'mAUROC_sp_max_switch': [], 'mAP_sp_max_switch': [], 'mF1_max_sp_max_switch': [], 'mAUROC_px_switch': [], 'mAP_px_switch': [], 'mF1_max_px_switch': [], 'mAUPRO_px_switch': [], 'mAUROC_sa_max_tape': [], 'mAP_sa_max_tape': [], 'mF1_max_sa_max_tape': [], 'mAUROC_sp_max_tape': [], 'mAP_sp_max_tape': [], 'mF1_max_sp_max_tape': [], 'mAUROC_px_tape': [], 'mAP_px_tape': [], 'mF1_max_px_tape': [], 'mAUPRO_px_tape': [], 'mAUROC_sa_max_terminalblock': [], 'mAP_sa_max_terminalblock': [], 'mF1_max_sa_max_terminalblock': [], 'mAUROC_sp_max_terminalblock': [], 'mAP_sp_max_terminalblock': [], 'mF1_max_sp_max_terminalblock': [], 'mAUROC_px_terminalblock': [], 'mAP_px_terminalblock': [], 'mF1_max_px_terminalblock': [], 'mAUPRO_px_terminalblock': [], 'mAUROC_sa_max_toothbrush': [], 'mAP_sa_max_toothbrush': [], 'mF1_max_sa_max_toothbrush': [], 'mAUROC_sp_max_toothbrush': [], 'mAP_sp_max_toothbrush': [], 'mF1_max_sp_max_toothbrush': [], 'mAUROC_px_toothbrush': [], 'mAP_px_toothbrush': [], 'mF1_max_px_toothbrush': [], 'mAUPRO_px_toothbrush': [], 'mAUROC_sa_max_toy': [], 'mAP_sa_max_toy': [], 'mF1_max_sa_max_toy': [], 'mAUROC_sp_max_toy': [], 'mAP_sp_max_toy': [], 'mF1_max_sp_max_toy': [], 'mAUROC_px_toy': [], 'mAP_px_toy': [], 'mF1_max_px_toy': [], 'mAUPRO_px_toy': [], 'mAUROC_sa_max_toy_brick': [], 'mAP_sa_max_toy_brick': [], 'mF1_max_sa_max_toy_brick': [], 'mAUROC_sp_max_toy_brick': [], 'mAP_sp_max_toy_brick': [], 'mF1_max_sp_max_toy_brick': [], 'mAUROC_px_toy_brick': [], 'mAP_px_toy_brick': [], 'mF1_max_px_toy_brick': [], 'mAUPRO_px_toy_brick': [], 'mAUROC_sa_max_transistor1': [], 'mAP_sa_max_transistor1': [], 'mF1_max_sa_max_transistor1': [], 'mAUROC_sp_max_transistor1': [], 'mAP_sp_max_transistor1': [], 'mF1_max_sp_max_transistor1': [], 'mAUROC_px_transistor1': [], 'mAP_px_transistor1': [], 'mF1_max_px_transistor1': [], 'mAUPRO_px_transistor1': [], 'mAUROC_sa_max_u_block': [], 'mAP_sa_max_u_block': [], 'mF1_max_sa_max_u_block': [], 'mAUROC_sp_max_u_block': [], 'mAP_sp_max_u_block': [], 'mF1_max_sp_max_u_block': [], 'mAUROC_px_u_block': [], 'mAP_px_u_block': [], 'mF1_max_px_u_block': [], 'mAUPRO_px_u_block': [], 'mAUROC_sa_max_usb': [], 'mAP_sa_max_usb': [], 'mF1_max_sa_max_usb': [], 'mAUROC_sp_max_usb': [], 'mAP_sp_max_usb': [], 'mF1_max_sp_max_usb': [], 'mAUROC_px_usb': [], 'mAP_px_usb': [], 'mF1_max_px_usb': [], 'mAUPRO_px_usb': [], 'mAUROC_sa_max_usb_adaptor': [], 'mAP_sa_max_usb_adaptor': [], 'mF1_max_sa_max_usb_adaptor': [], 'mAUROC_sp_max_usb_adaptor': [], 'mAP_sp_max_usb_adaptor': [], 'mF1_max_sp_max_usb_adaptor': [], 'mAUROC_px_usb_adaptor': [], 'mAP_px_usb_adaptor': [], 'mF1_max_px_usb_adaptor': [], 'mAUPRO_px_usb_adaptor': [], 'mAUROC_sa_max_vcpill': [], 'mAP_sa_max_vcpill': [], 'mF1_max_sa_max_vcpill': [], 'mAUROC_sp_max_vcpill': [], 'mAP_sp_max_vcpill': [], 'mF1_max_sp_max_vcpill': [], 'mAUROC_px_vcpill': [], 'mAP_px_vcpill': [], 'mF1_max_px_vcpill': [], 'mAUPRO_px_vcpill': [], 'mAUROC_sa_max_wooden_beads': [], 'mAP_sa_max_wooden_beads': [], 'mF1_max_sa_max_wooden_beads': [], 'mAUROC_sp_max_wooden_beads': [], 'mAP_sp_max_wooden_beads': [], 'mF1_max_sp_max_wooden_beads': [], 'mAUROC_px_wooden_beads': [], 'mAP_px_wooden_beads': [], 'mF1_max_px_wooden_beads': [], 'mAUPRO_px_wooden_beads': [], 'mAUROC_sa_max_woodstick': [], 'mAP_sa_max_woodstick': [], 'mF1_max_sa_max_woodstick': [], 'mAUROC_sp_max_woodstick': [], 'mAP_sp_max_woodstick': [], 'mF1_max_sp_max_woodstick': [], 'mAUROC_px_woodstick': [], 'mAP_px_woodstick': [], 'mF1_max_px_woodstick': [], 'mAUPRO_px_woodstick': [], 'mAUROC_sa_max_zipper': [], 'mAUROC_sa_max_Avg': [], 'mAP_sa_max_zipper': [], 'mAP_sa_max_Avg': [], 'mF1_max_sa_max_zipper': [], 'mF1_max_sa_max_Avg': [], 'mAUROC_sp_max_zipper': [], 'mAUROC_sp_max_Avg': [], 'mAP_sp_max_zipper': [], 'mAP_sp_max_Avg': [], 'mF1_max_sp_max_zipper': [], 'mF1_max_sp_max_Avg': [], 'mAUROC_px_zipper': [], 'mAUROC_px_Avg': [], 'mAP_px_zipper': [], 'mAP_px_Avg': [], 'mF1_max_px_zipper': [], 'mF1_max_px_Avg': [], 'mAUPRO_px_zipper': [], 'mAUPRO_px_Avg': []}
+loss.loss_terms                      : [{'type': 'L2Loss', 'name': 'pixel', 'lam': 5.0}]
+loss.clip_grad                       : 5.0                                 
+loss.create_graph                    : False                               
+loss.retain_graph                    : False                               
+adv                                  : False                               
+logging.log_terms_train              : [{'name': 'batch_t', 'fmt': ':>5.3f', 'add_name': 'avg'}, {'name': 'data_t', 'fmt': ':>5.3f'}, {'name': 'optim_t', 'fmt': ':>5.3f'}, {'name': 'lr', 'fmt': ':>7.6f'}, {'name': 'cos', 'suffixes': [''], 'fmt': ':>5.3f', 'add_name': 'avg'}]
+logging.log_terms_test               : [{'name': 'batch_t', 'fmt': ':>5.3f', 'add_name': 'avg'}, {'name': 'cos', 'suffixes': [''], 'fmt': ':>5.3f', 'add_name': 'avg'}]
+logging.train_reset_log_per          : 50                                  
+logging.train_log_per                : 50                                  
+logging.test_log_per                 : 50                                  
+data.sampler                         : naive                               
+data.loader_type                     : pil                                 
+data.loader_type_target              : pil_L                               
+data.type                            : RealIAD_MV_Split                    
+data.root                            : data/realiad                        
+data.meta                            : meta.json                           
+data.cls_names                       : []                                  
+data.train_transforms                : [{'type': 'Resize', 'size': (256, 256), 'interpolation': <InterpolationMode.BILINEAR: 'bilinear'>}, {'type': 'CenterCrop', 'size': (256, 256)}, {'type': 'ToTensor'}, {'type': 'Normalize', 'mean': (0.485, 0.456, 0.406), 'std': (0.229, 0.224, 0.225), 'inplace': True}]
+data.test_transforms                 : [{'type': 'Resize', 'size': (256, 256), 'interpolation': <InterpolationMode.BILINEAR: 'bilinear'>}, {'type': 'CenterCrop', 'size': (256, 256)}, {'type': 'ToTensor'}, {'type': 'Normalize', 'mean': (0.485, 0.456, 0.406), 'std': (0.229, 0.224, 0.225), 'inplace': True}]
+data.target_transforms               : [{'type': 'Resize', 'size': (256, 256), 'interpolation': <InterpolationMode.BILINEAR: 'bilinear'>}, {'type': 'CenterCrop', 'size': (256, 256)}, {'type': 'ToTensor'}]
+data.use_sample                      : True                                
+data.views                           : []                                  
+data.image_root                      : F:\realiad\realiad_256              
+data.json_root                       : F:\realiad\realiad_jsons            
+data.train_size                      : 911                                 
+data.test_size                       : 2865                                
+data.train_length                    : 7293                                
+data.test_length                     : 22917                               
+model_t.name                         : timm_resnet34                       
+model_t.kwargs                       : {'pretrained': False, 'checkpoint_path': 'model/pretrain/resnet34-43635321.pth', 'strict': False, 'features_only': True, 'out_indices': [1, 2, 3]}
+model_s.name                         : de_resnet34                         
+model_s.kwargs                       : {'pretrained': False, 'checkpoint_path': '', 'strict': False}
+model.name                           : mvad                                
+model.kwargs                         : {'pretrained': False, 'checkpoint_path': '', 'strict': False, 'model_t': Namespace(name='timm_resnet34', kwargs={'pretrained': False, 'checkpoint_path': 'model/pretrain/resnet34-43635321.pth', 'strict': False, 'features_only': True, 'out_indices': [1, 2, 3]}), 'model_s': Namespace(name='de_resnet34', kwargs={'pretrained': False, 'checkpoint_path': '', 'strict': False})}
+seed                                 : 42                                  
+size                                 : 256                                 
+warmup_epochs                        : 0                                   
+test_start_epoch                     : 100                                 
+test_per_epoch                       : 100                                 
+batch_train                          : 8                                   
+batch_test_per                       : 8                                   
+lr                                   : 0.0125                              
+weight_decay                         : 0.0001                              
+cfg_path                             : configs.mvad.mvad_realiad_split     
+mode                                 : train                               
+sleep                                : -1                                  
+memory                               : -1                                  
+dist_url                             : env://                              
+logger_rank                          : 0                                   
+opts                                 : ['trainer.epoch_full=20', 'trainer.test_start_epoch=10', 'trainer.test_per_epoch=10', "trainer.logdir_sub='mvrec_20ep_baseline'"]
+command                              : python3 -m torch.distributed.launch --nproc_per_node=$nproc_per_node --nnodes=$nnodes --node_rank=$node_rank --master_addr=$master_addr --master_port=$master_port --use_env run.py -c configs.mvad.mvad_realiad_split -m train --sleep -1 --memory -1 --dist_url env:// --logger_rank 0 trainer.epoch_full=20 trainer.test_start_epoch=10 trainer.test_per_epoch=10 trainer.logdir_sub='mvrec_20ep_baseline'
+task_start_time                      : 86955.0726502                       
+dist                                 : False                               
+world_size                           : 1                                   
+rank                                 : 0                                   
+local_rank                           : 0                                   
+ngpus_per_node                       : 1                                   
+nnodes                               : 1                                   
+master                               : True                                
+logdir                               : runs/MVADTrainer_configs_mvad_mvad_realiad_split_mvrec_20ep_baseline
+logger.filters                       : []                                  
+logger.name                          : root                                
+logger.level                         : 20                                  
+logger.parent                        : None                                
+logger.propagate                     : True                                
+logger.disabled                      : False                               
+logdir_train                         : runs/MVADTrainer_configs_mvad_mvad_realiad_split_mvrec_20ep_baseline/show_train
+logdir_test                          : runs/MVADTrainer_configs_mvad_mvad_realiad_split_mvrec_20ep_baseline/show_test
+06/09 11:36:14 PM - ==> Starting training with 1 nodes x 1 GPUs
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+06/09 11:36:59 PM - Train: 0.27% [50/18220]  [0.1/20.0] [batch_t 0.398 (0.433)] [data_t 0.004] [optim_t 0.394] [lr 0.012500]
+06/09 11:37:19 PM - Train: 0.55% [100/18220]  [0.1/20.0] [batch_t 0.422 (0.406)] [data_t 0.004] [optim_t 0.418] [lr 0.012500]
+06/09 11:37:40 PM - Train: 0.82% [150/18220]  [0.2/20.0] [batch_t 0.416 (0.415)] [data_t 0.004] [optim_t 0.413] [lr 0.012500]
+06/09 11:38:01 PM - Train: 1.10% [200/18220]  [0.2/20.0] [batch_t 0.420 (0.418)] [data_t 0.004] [optim_t 0.416] [lr 0.012500]
+06/09 11:38:22 PM - Train: 1.37% [250/18220]  [0.3/20.0] [batch_t 0.426 (0.423)] [data_t 0.004] [optim_t 0.422] [lr 0.012500]
+06/09 11:38:43 PM - Train: 1.65% [300/18220]  [0.3/20.0] [batch_t 0.420 (0.430)] [data_t 0.004] [optim_t 0.416] [lr 0.012500]
+06/09 11:39:06 PM - Train: 1.92% [350/18220]  [0.4/20.0] [batch_t 0.466 (0.450)] [data_t 0.004] [optim_t 0.463] [lr 0.012500]
+06/09 11:39:29 PM - Train: 2.20% [400/18220]  [0.4/20.0] [batch_t 0.455 (0.457)] [data_t 0.004] [optim_t 0.451] [lr 0.012500]
+06/09 11:39:52 PM - Train: 2.47% [450/18220]  [0.5/20.0] [batch_t 0.450 (0.463)] [data_t 0.004] [optim_t 0.447] [lr 0.012500]
+06/09 11:40:15 PM - Train: 2.74% [500/18220]  [0.5/20.0] [batch_t 0.462 (0.458)] [data_t 0.004] [optim_t 0.458] [lr 0.012500]
+06/09 11:40:38 PM - Train: 3.02% [550/18220]  [0.6/20.0] [batch_t 0.462 (0.463)] [data_t 0.004] [optim_t 0.458] [lr 0.012500]
+06/09 11:41:01 PM - Train: 3.29% [600/18220]  [0.7/20.0] [batch_t 0.507 (0.467)] [data_t 0.004] [optim_t 0.503] [lr 0.012500]
+06/09 11:41:25 PM - Train: 3.57% [650/18220]  [0.7/20.0] [batch_t 0.463 (0.467)] [data_t 0.004] [optim_t 0.459] [lr 0.012500]
+06/09 11:41:48 PM - Train: 3.84% [700/18220]  [0.8/20.0] [batch_t 0.458 (0.464)] [data_t 0.004] [optim_t 0.454] [lr 0.012500]
+06/09 11:42:11 PM - Train: 4.12% [750/18220]  [0.8/20.0] [batch_t 0.455 (0.463)] [data_t 0.004] [optim_t 0.451] [lr 0.012500]
+06/09 11:42:34 PM - Train: 4.39% [800/18220]  [0.9/20.0] [batch_t 0.488 (0.466)] [data_t 0.004] [optim_t 0.484] [lr 0.012500]
+06/09 11:42:58 PM - Train: 4.67% [850/18220]  [0.9/20.0] [batch_t 0.454 (0.480)] [data_t 0.004] [optim_t 0.450] [lr 0.012500]
+06/09 11:43:21 PM - Train: 4.94% [900/18220]  [1.0/20.0] [batch_t 0.448 (0.450)] [data_t 0.004] [optim_t 0.444] [lr 0.012500]
+06/09 11:43:26 PM - ==> Total time: 0:07:15	 Eta: 2:17:49 	Logged in 'runs/MVADTrainer_configs_mvad_mvad_realiad_split_mvrec_20ep_baseline'
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+06/09 11:44:14 PM - Train: 5.21% [950/18220]  [1.0/20.0] [batch_t 0.430 (0.425)] [data_t 0.004] [optim_t 0.427] [lr 0.012500]
+06/09 11:44:36 PM - Train: 5.49% [1000/18220]  [1.1/20.0] [batch_t 0.429 (0.430)] [data_t 0.004] [optim_t 0.425] [lr 0.012500]
+06/09 11:44:58 PM - Train: 5.76% [1050/18220]  [1.2/20.0] [batch_t 0.445 (0.452)] [data_t 0.004] [optim_t 0.441] [lr 0.012500]
+06/09 11:45:21 PM - Train: 6.04% [1100/18220]  [1.2/20.0] [batch_t 0.459 (0.453)] [data_t 0.004] [optim_t 0.455] [lr 0.012500]
+06/09 11:45:44 PM - Train: 6.31% [1150/18220]  [1.3/20.0] [batch_t 0.453 (0.458)] [data_t 0.004] [optim_t 0.449] [lr 0.012500]
+06/09 11:46:07 PM - Train: 6.59% [1200/18220]  [1.3/20.0] [batch_t 0.462 (0.461)] [data_t 0.004] [optim_t 0.458] [lr 0.012500]
+06/09 11:46:31 PM - Train: 6.86% [1250/18220]  [1.4/20.0] [batch_t 0.473 (0.470)] [data_t 0.004] [optim_t 0.469] [lr 0.012500]
+06/09 11:46:55 PM - Train: 7.14% [1300/18220]  [1.4/20.0] [batch_t 0.466 (0.479)] [data_t 0.004] [optim_t 0.462] [lr 0.012500]
+06/09 11:47:18 PM - Train: 7.41% [1350/18220]  [1.5/20.0] [batch_t 0.487 (0.465)] [data_t 0.004] [optim_t 0.484] [lr 0.012500]
+06/09 11:47:41 PM - Train: 7.68% [1400/18220]  [1.5/20.0] [batch_t 0.491 (0.470)] [data_t 0.004] [optim_t 0.487] [lr 0.012500]
+06/09 11:48:05 PM - Train: 7.96% [1450/18220]  [1.6/20.0] [batch_t 0.480 (0.479)] [data_t 0.004] [optim_t 0.476] [lr 0.012500]
+06/09 11:48:29 PM - Train: 8.23% [1500/18220]  [1.6/20.0] [batch_t 0.491 (0.481)] [data_t 0.004] [optim_t 0.487] [lr 0.012500]
+06/09 11:48:53 PM - Train: 8.51% [1550/18220]  [1.7/20.0] [batch_t 0.453 (0.465)] [data_t 0.004] [optim_t 0.449] [lr 0.012500]
+06/09 11:49:16 PM - Train: 8.78% [1600/18220]  [1.8/20.0] [batch_t 0.466 (0.469)] [data_t 0.004] [optim_t 0.462] [lr 0.012500]
+06/09 11:49:39 PM - Train: 9.06% [1650/18220]  [1.8/20.0] [batch_t 0.466 (0.464)] [data_t 0.004] [optim_t 0.462] [lr 0.012500]
+06/09 11:50:02 PM - Train: 9.33% [1700/18220]  [1.9/20.0] [batch_t 0.455 (0.462)] [data_t 0.004] [optim_t 0.451] [lr 0.012500]
+06/09 11:50:26 PM - Train: 9.60% [1750/18220]  [1.9/20.0] [batch_t 0.457 (0.467)] [data_t 0.004] [optim_t 0.453] [lr 0.012500]
+06/09 11:50:49 PM - Train: 9.88% [1800/18220]  [2.0/20.0] [batch_t 0.484 (0.467)] [data_t 0.004] [optim_t 0.480] [lr 0.012500]
+06/09 11:51:00 PM - ==> Total time: 0:14:49	 Eta: 2:13:23 	Logged in 'runs/MVADTrainer_configs_mvad_mvad_realiad_split_mvrec_20ep_baseline'
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+06/09 11:51:47 PM - Train: 10.15% [1850/18220]  [2.0/20.0] [batch_t 0.498 (0.463)] [data_t 0.004] [optim_t 0.494] [lr 0.012500]
+06/09 11:52:11 PM - Train: 10.43% [1900/18220]  [2.1/20.0] [batch_t 0.481 (0.467)] [data_t 0.004] [optim_t 0.477] [lr 0.012500]
+06/09 11:52:35 PM - Train: 10.70% [1950/18220]  [2.1/20.0] [batch_t 0.485 (0.482)] [data_t 0.004] [optim_t 0.482] [lr 0.012500]
+06/09 11:52:59 PM - Train: 10.98% [2000/18220]  [2.2/20.0] [batch_t 0.480 (0.487)] [data_t 0.004] [optim_t 0.476] [lr 0.012500]
+06/09 11:53:24 PM - Train: 11.25% [2050/18220]  [2.3/20.0] [batch_t 0.491 (0.489)] [data_t 0.004] [optim_t 0.487] [lr 0.012500]
+06/09 11:53:48 PM - Train: 11.53% [2100/18220]  [2.3/20.0] [batch_t 0.477 (0.491)] [data_t 0.004] [optim_t 0.473] [lr 0.012500]
+06/09 11:54:13 PM - Train: 11.80% [2150/18220]  [2.4/20.0] [batch_t 0.500 (0.493)] [data_t 0.004] [optim_t 0.496] [lr 0.012500]
+06/09 11:54:38 PM - Train: 12.07% [2200/18220]  [2.4/20.0] [batch_t 0.486 (0.496)] [data_t 0.004] [optim_t 0.482] [lr 0.012500]
+06/09 11:55:02 PM - Train: 12.35% [2250/18220]  [2.5/20.0] [batch_t 0.488 (0.480)] [data_t 0.004] [optim_t 0.484] [lr 0.012500]
+06/09 11:55:24 PM - Train: 12.62% [2300/18220]  [2.5/20.0] [batch_t 0.449 (0.448)] [data_t 0.004] [optim_t 0.445] [lr 0.012500]
+06/09 11:55:48 PM - Train: 12.90% [2350/18220]  [2.6/20.0] [batch_t 0.462 (0.476)] [data_t 0.004] [optim_t 0.458] [lr 0.012500]
+06/09 11:56:12 PM - Train: 13.17% [2400/18220]  [2.6/20.0] [batch_t 0.485 (0.477)] [data_t 0.004] [optim_t 0.481] [lr 0.012500]
+06/09 11:56:36 PM - Train: 13.45% [2450/18220]  [2.7/20.0] [batch_t 0.474 (0.479)] [data_t 0.004] [optim_t 0.470] [lr 0.012500]
+06/09 11:57:00 PM - Train: 13.72% [2500/18220]  [2.7/20.0] [batch_t 0.496 (0.478)] [data_t 0.004] [optim_t 0.492] [lr 0.012500]
+06/09 11:57:23 PM - Train: 14.00% [2550/18220]  [2.8/20.0] [batch_t 0.520 (0.476)] [data_t 0.004] [optim_t 0.516] [lr 0.012500]
+06/09 11:57:48 PM - Train: 14.27% [2600/18220]  [2.9/20.0] [batch_t 0.490 (0.491)] [data_t 0.004] [optim_t 0.486] [lr 0.012500]
+06/09 11:58:12 PM - Train: 14.54% [2650/18220]  [2.9/20.0] [batch_t 0.491 (0.489)] [data_t 0.004] [optim_t 0.487] [lr 0.012500]
+06/09 11:58:37 PM - Train: 14.82% [2700/18220]  [3.0/20.0] [batch_t 0.495 (0.494)] [data_t 0.004] [optim_t 0.491] [lr 0.012500]
+06/09 11:58:53 PM - ==> Total time: 0:22:42	 Eta: 2:08:42 	Logged in 'runs/MVADTrainer_configs_mvad_mvad_realiad_split_mvrec_20ep_baseline'
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+06/09 11:59:36 PM - Train: 15.09% [2750/18220]  [3.0/20.0] [batch_t 0.471 (0.474)] [data_t 0.004] [optim_t 0.467] [lr 0.012500]
+06/10 12:00:00 AM - Train: 15.37% [2800/18220]  [3.1/20.0] [batch_t 0.488 (0.471)] [data_t 0.004] [optim_t 0.484] [lr 0.012500]
+06/10 12:00:24 AM - Train: 15.64% [2850/18220]  [3.1/20.0] [batch_t 0.484 (0.480)] [data_t 0.004] [optim_t 0.480] [lr 0.012500]
+06/10 12:00:49 AM - Train: 15.92% [2900/18220]  [3.2/20.0] [batch_t 0.517 (0.496)] [data_t 0.004] [optim_t 0.513] [lr 0.012500]
+06/10 12:01:13 AM - Train: 16.19% [2950/18220]  [3.2/20.0] [batch_t 0.486 (0.494)] [data_t 0.004] [optim_t 0.482] [lr 0.012500]
+06/10 12:01:37 AM - Train: 16.47% [3000/18220]  [3.3/20.0] [batch_t 0.484 (0.480)] [data_t 0.004] [optim_t 0.480] [lr 0.012500]
+06/10 12:02:02 AM - Train: 16.74% [3050/18220]  [3.3/20.0] [batch_t 0.501 (0.494)] [data_t 0.004] [optim_t 0.497] [lr 0.012500]
+06/10 12:02:27 AM - Train: 17.01% [3100/18220]  [3.4/20.0] [batch_t 0.491 (0.491)] [data_t 0.004] [optim_t 0.487] [lr 0.012500]
+06/10 12:02:51 AM - Train: 17.29% [3150/18220]  [3.5/20.0] [batch_t 0.496 (0.495)] [data_t 0.004] [optim_t 0.492] [lr 0.012500]
+06/10 12:03:16 AM - Train: 17.56% [3200/18220]  [3.5/20.0] [batch_t 0.503 (0.495)] [data_t 0.004] [optim_t 0.499] [lr 0.012500]
+06/10 12:03:41 AM - Train: 17.84% [3250/18220]  [3.6/20.0] [batch_t 0.494 (0.500)] [data_t 0.004] [optim_t 0.490] [lr 0.012500]
+06/10 12:04:06 AM - Train: 18.11% [3300/18220]  [3.6/20.0] [batch_t 0.493 (0.492)] [data_t 0.004] [optim_t 0.489] [lr 0.012500]
+06/10 12:04:30 AM - Train: 18.39% [3350/18220]  [3.7/20.0] [batch_t 0.497 (0.489)] [data_t 0.004] [optim_t 0.493] [lr 0.012500]
+06/10 12:04:55 AM - Train: 18.66% [3400/18220]  [3.7/20.0] [batch_t 0.501 (0.495)] [data_t 0.004] [optim_t 0.497] [lr 0.012500]
+06/10 12:05:20 AM - Train: 18.94% [3450/18220]  [3.8/20.0] [batch_t 0.501 (0.495)] [data_t 0.004] [optim_t 0.497] [lr 0.012500]
+06/10 12:05:44 AM - Train: 19.21% [3500/18220]  [3.8/20.0] [batch_t 0.488 (0.494)] [data_t 0.004] [optim_t 0.484] [lr 0.012500]
+06/10 12:06:09 AM - Train: 19.48% [3550/18220]  [3.9/20.0] [batch_t 0.500 (0.495)] [data_t 0.004] [optim_t 0.496] [lr 0.012500]
+06/10 12:06:34 AM - Train: 19.76% [3600/18220]  [4.0/20.0] [batch_t 0.489 (0.491)] [data_t 0.004] [optim_t 0.485] [lr 0.012500]
+06/10 12:06:55 AM - ==> Total time: 0:30:44	 Eta: 2:02:59 	Logged in 'runs/MVADTrainer_configs_mvad_mvad_realiad_split_mvrec_20ep_baseline'
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+06/10 12:07:33 AM - Train: 20.03% [3650/18220]  [4.0/20.0] [batch_t 0.442 (0.483)] [data_t 0.004] [optim_t 0.438] [lr 0.012500]
+06/10 12:07:55 AM - Train: 20.31% [3700/18220]  [4.1/20.0] [batch_t 0.507 (0.456)] [data_t 0.004] [optim_t 0.503] [lr 0.012500]
+06/10 12:08:19 AM - Train: 20.58% [3750/18220]  [4.1/20.0] [batch_t 0.489 (0.469)] [data_t 0.004] [optim_t 0.485] [lr 0.012500]
+06/10 12:08:43 AM - Train: 20.86% [3800/18220]  [4.2/20.0] [batch_t 0.458 (0.476)] [data_t 0.004] [optim_t 0.454] [lr 0.012500]
+06/10 12:09:06 AM - Train: 21.13% [3850/18220]  [4.2/20.0] [batch_t 0.477 (0.474)] [data_t 0.004] [optim_t 0.473] [lr 0.012500]
+06/10 12:09:30 AM - Train: 21.41% [3900/18220]  [4.3/20.0] [batch_t 0.473 (0.477)] [data_t 0.004] [optim_t 0.469] [lr 0.012500]
+06/10 12:09:54 AM - Train: 21.68% [3950/18220]  [4.3/20.0] [batch_t 0.478 (0.477)] [data_t 0.004] [optim_t 0.474] [lr 0.012500]
+06/10 12:10:18 AM - Train: 21.95% [4000/18220]  [4.4/20.0] [batch_t 0.476 (0.478)] [data_t 0.004] [optim_t 0.472] [lr 0.012500]
+06/10 12:10:42 AM - Train: 22.23% [4050/18220]  [4.4/20.0] [batch_t 0.476 (0.474)] [data_t 0.004] [optim_t 0.473] [lr 0.012500]
+06/10 12:11:05 AM - Train: 22.50% [4100/18220]  [4.5/20.0] [batch_t 0.471 (0.477)] [data_t 0.004] [optim_t 0.467] [lr 0.012500]
+06/10 12:11:29 AM - Train: 22.78% [4150/18220]  [4.6/20.0] [batch_t 0.462 (0.478)] [data_t 0.004] [optim_t 0.458] [lr 0.012500]
+06/10 12:11:53 AM - Train: 23.05% [4200/18220]  [4.6/20.0] [batch_t 0.502 (0.476)] [data_t 0.004] [optim_t 0.498] [lr 0.012500]
+06/10 12:12:17 AM - Train: 23.33% [4250/18220]  [4.7/20.0] [batch_t 0.470 (0.477)] [data_t 0.004] [optim_t 0.466] [lr 0.012500]
+06/10 12:12:41 AM - Train: 23.60% [4300/18220]  [4.7/20.0] [batch_t 0.487 (0.478)] [data_t 0.004] [optim_t 0.483] [lr 0.012500]
+06/10 12:13:05 AM - Train: 23.87% [4350/18220]  [4.8/20.0] [batch_t 0.469 (0.478)] [data_t 0.004] [optim_t 0.465] [lr 0.012500]
+06/10 12:13:29 AM - Train: 24.15% [4400/18220]  [4.8/20.0] [batch_t 0.481 (0.478)] [data_t 0.004] [optim_t 0.477] [lr 0.012500]
+06/10 12:13:53 AM - Train: 24.42% [4450/18220]  [4.9/20.0] [batch_t 0.473 (0.478)] [data_t 0.004] [optim_t 0.469] [lr 0.012500]
+06/10 12:14:16 AM - Train: 24.70% [4500/18220]  [4.9/20.0] [batch_t 0.525 (0.478)] [data_t 0.004] [optim_t 0.521] [lr 0.012500]
+06/10 12:14:40 AM - Train: 24.97% [4550/18220]  [5.0/20.0] [batch_t 0.467 (0.473)] [data_t 0.004] [optim_t 0.463] [lr 0.012500]
+06/10 12:14:43 AM - ==> Total time: 0:38:32	 Eta: 1:55:36 	Logged in 'runs/MVADTrainer_configs_mvad_mvad_realiad_split_mvrec_20ep_baseline'
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+06/10 12:15:35 AM - Train: 25.25% [4600/18220]  [5.0/20.0] [batch_t 0.443 (0.453)] [data_t 0.004] [optim_t 0.439] [lr 0.012500]
+06/10 12:15:58 AM - Train: 25.52% [4650/18220]  [5.1/20.0] [batch_t 0.456 (0.457)] [data_t 0.004] [optim_t 0.452] [lr 0.012500]
+06/10 12:16:21 AM - Train: 25.80% [4700/18220]  [5.2/20.0] [batch_t 0.474 (0.464)] [data_t 0.004] [optim_t 0.470] [lr 0.012500]
+06/10 12:16:45 AM - Train: 26.07% [4750/18220]  [5.2/20.0] [batch_t 0.464 (0.469)] [data_t 0.004] [optim_t 0.460] [lr 0.012500]
+06/10 12:17:08 AM - Train: 26.34% [4800/18220]  [5.3/20.0] [batch_t 0.480 (0.473)] [data_t 0.004] [optim_t 0.475] [lr 0.012500]
+06/10 12:17:32 AM - Train: 26.62% [4850/18220]  [5.3/20.0] [batch_t 0.478 (0.475)] [data_t 0.004] [optim_t 0.475] [lr 0.012500]
+06/10 12:17:56 AM - Train: 26.89% [4900/18220]  [5.4/20.0] [batch_t 0.476 (0.474)] [data_t 0.004] [optim_t 0.472] [lr 0.012500]
+06/10 12:18:20 AM - Train: 27.17% [4950/18220]  [5.4/20.0] [batch_t 0.468 (0.475)] [data_t 0.004] [optim_t 0.465] [lr 0.012500]
+06/10 12:18:43 AM - Train: 27.44% [5000/18220]  [5.5/20.0] [batch_t 0.464 (0.473)] [data_t 0.004] [optim_t 0.460] [lr 0.012500]
+06/10 12:19:07 AM - Train: 27.72% [5050/18220]  [5.5/20.0] [batch_t 0.492 (0.473)] [data_t 0.004] [optim_t 0.488] [lr 0.012500]
+06/10 12:19:31 AM - Train: 27.99% [5100/18220]  [5.6/20.0] [batch_t 0.452 (0.472)] [data_t 0.004] [optim_t 0.448] [lr 0.012500]
+06/10 12:19:54 AM - Train: 28.27% [5150/18220]  [5.7/20.0] [batch_t 0.476 (0.474)] [data_t 0.004] [optim_t 0.472] [lr 0.012500]
+06/10 12:20:18 AM - Train: 28.54% [5200/18220]  [5.7/20.0] [batch_t 0.476 (0.473)] [data_t 0.004] [optim_t 0.472] [lr 0.012500]
+06/10 12:20:42 AM - Train: 28.81% [5250/18220]  [5.8/20.0] [batch_t 0.478 (0.475)] [data_t 0.004] [optim_t 0.474] [lr 0.012500]
+06/10 12:21:05 AM - Train: 29.09% [5300/18220]  [5.8/20.0] [batch_t 0.466 (0.473)] [data_t 0.004] [optim_t 0.462] [lr 0.012500]
+06/10 12:21:29 AM - Train: 29.36% [5350/18220]  [5.9/20.0] [batch_t 0.476 (0.475)] [data_t 0.004] [optim_t 0.472] [lr 0.012500]
+06/10 12:21:53 AM - Train: 29.64% [5400/18220]  [5.9/20.0] [batch_t 0.476 (0.473)] [data_t 0.004] [optim_t 0.472] [lr 0.012500]
+06/10 12:22:17 AM - Train: 29.91% [5450/18220]  [6.0/20.0] [batch_t 0.492 (0.479)] [data_t 0.004] [optim_t 0.488] [lr 0.012500]
+06/10 12:22:24 AM - ==> Total time: 0:46:13	 Eta: 1:47:52 	Logged in 'runs/MVADTrainer_configs_mvad_mvad_realiad_split_mvrec_20ep_baseline'
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+06/10 12:23:12 AM - Train: 30.19% [5500/18220]  [6.0/20.0] [batch_t 0.459 (0.449)] [data_t 0.004] [optim_t 0.456] [lr 0.012500]
+06/10 12:23:34 AM - Train: 30.46% [5550/18220]  [6.1/20.0] [batch_t 0.421 (0.431)] [data_t 0.004] [optim_t 0.417] [lr 0.012500]
+06/10 12:23:56 AM - Train: 30.74% [5600/18220]  [6.1/20.0] [batch_t 0.433 (0.434)] [data_t 0.004] [optim_t 0.429] [lr 0.012500]
+06/10 12:24:18 AM - Train: 31.01% [5650/18220]  [6.2/20.0] [batch_t 0.469 (0.438)] [data_t 0.004] [optim_t 0.465] [lr 0.012500]
+06/10 12:24:40 AM - Train: 31.28% [5700/18220]  [6.3/20.0] [batch_t 0.457 (0.438)] [data_t 0.004] [optim_t 0.453] [lr 0.012500]
+06/10 12:25:02 AM - Train: 31.56% [5750/18220]  [6.3/20.0] [batch_t 0.435 (0.441)] [data_t 0.004] [optim_t 0.431] [lr 0.012500]
+06/10 12:25:25 AM - Train: 31.83% [5800/18220]  [6.4/20.0] [batch_t 0.468 (0.457)] [data_t 0.004] [optim_t 0.464] [lr 0.012500]
+06/10 12:25:48 AM - Train: 32.11% [5850/18220]  [6.4/20.0] [batch_t 0.484 (0.479)] [data_t 0.004] [optim_t 0.480] [lr 0.012500]
+06/10 12:26:12 AM - Train: 32.38% [5900/18220]  [6.5/20.0] [batch_t 0.463 (0.472)] [data_t 0.004] [optim_t 0.459] [lr 0.012500]
+06/10 12:26:36 AM - Train: 32.66% [5950/18220]  [6.5/20.0] [batch_t 0.484 (0.474)] [data_t 0.004] [optim_t 0.480] [lr 0.012500]
+06/10 12:27:00 AM - Train: 32.93% [6000/18220]  [6.6/20.0] [batch_t 0.477 (0.475)] [data_t 0.004] [optim_t 0.473] [lr 0.012500]
+06/10 12:27:23 AM - Train: 33.21% [6050/18220]  [6.6/20.0] [batch_t 0.564 (0.476)] [data_t 0.004] [optim_t 0.560] [lr 0.012500]
+06/10 12:27:47 AM - Train: 33.48% [6100/18220]  [6.7/20.0] [batch_t 0.463 (0.478)] [data_t 0.004] [optim_t 0.459] [lr 0.012500]
+06/10 12:28:11 AM - Train: 33.75% [6150/18220]  [6.8/20.0] [batch_t 0.461 (0.475)] [data_t 0.004] [optim_t 0.457] [lr 0.012500]
+06/10 12:28:35 AM - Train: 34.03% [6200/18220]  [6.8/20.0] [batch_t 0.459 (0.475)] [data_t 0.004] [optim_t 0.455] [lr 0.012500]
+06/10 12:28:59 AM - Train: 34.30% [6250/18220]  [6.9/20.0] [batch_t 0.488 (0.476)] [data_t 0.004] [optim_t 0.484] [lr 0.012500]
+06/10 12:29:22 AM - Train: 34.58% [6300/18220]  [6.9/20.0] [batch_t 0.469 (0.476)] [data_t 0.004] [optim_t 0.465] [lr 0.012500]
+06/10 12:29:46 AM - Train: 34.85% [6350/18220]  [7.0/20.0] [batch_t 0.469 (0.474)] [data_t 0.004] [optim_t 0.465] [lr 0.012500]
+06/10 12:29:59 AM - ==> Total time: 0:53:48	 Eta: 1:39:55 	Logged in 'runs/MVADTrainer_configs_mvad_mvad_realiad_split_mvrec_20ep_baseline'
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+06/10 12:30:43 AM - Train: 35.13% [6400/18220]  [7.0/20.0] [batch_t 0.435 (0.447)] [data_t 0.004] [optim_t 0.431] [lr 0.012500]
+06/10 12:31:05 AM - Train: 35.40% [6450/18220]  [7.1/20.0] [batch_t 0.444 (0.453)] [data_t 0.004] [optim_t 0.440] [lr 0.012500]
+06/10 12:31:28 AM - Train: 35.68% [6500/18220]  [7.1/20.0] [batch_t 0.493 (0.465)] [data_t 0.004] [optim_t 0.489] [lr 0.012500]
+06/10 12:31:52 AM - Train: 35.95% [6550/18220]  [7.2/20.0] [batch_t 0.455 (0.467)] [data_t 0.004] [optim_t 0.451] [lr 0.012500]
+06/10 12:32:15 AM - Train: 36.22% [6600/18220]  [7.2/20.0] [batch_t 0.458 (0.469)] [data_t 0.004] [optim_t 0.454] [lr 0.012500]
+06/10 12:32:39 AM - Train: 36.50% [6650/18220]  [7.3/20.0] [batch_t 0.481 (0.470)] [data_t 0.004] [optim_t 0.477] [lr 0.012500]
+06/10 12:33:02 AM - Train: 36.77% [6700/18220]  [7.4/20.0] [batch_t 0.457 (0.470)] [data_t 0.004] [optim_t 0.453] [lr 0.012500]
+06/10 12:33:26 AM - Train: 37.05% [6750/18220]  [7.4/20.0] [batch_t 0.481 (0.471)] [data_t 0.004] [optim_t 0.477] [lr 0.012500]
+06/10 12:33:49 AM - Train: 37.32% [6800/18220]  [7.5/20.0] [batch_t 0.472 (0.472)] [data_t 0.004] [optim_t 0.468] [lr 0.012500]
+06/10 12:34:13 AM - Train: 37.60% [6850/18220]  [7.5/20.0] [batch_t 0.475 (0.476)] [data_t 0.004] [optim_t 0.471] [lr 0.012500]
+06/10 12:34:38 AM - Train: 37.87% [6900/18220]  [7.6/20.0] [batch_t 0.496 (0.498)] [data_t 0.004] [optim_t 0.492] [lr 0.012500]
+06/10 12:35:03 AM - Train: 38.14% [6950/18220]  [7.6/20.0] [batch_t 0.494 (0.491)] [data_t 0.004] [optim_t 0.490] [lr 0.012500]
+06/10 12:35:27 AM - Train: 38.42% [7000/18220]  [7.7/20.0] [batch_t 0.503 (0.487)] [data_t 0.004] [optim_t 0.499] [lr 0.012500]
+06/10 12:35:51 AM - Train: 38.69% [7050/18220]  [7.7/20.0] [batch_t 0.479 (0.486)] [data_t 0.004] [optim_t 0.475] [lr 0.012500]
+06/10 12:36:16 AM - Train: 38.97% [7100/18220]  [7.8/20.0] [batch_t 0.453 (0.485)] [data_t 0.004] [optim_t 0.449] [lr 0.012500]
+06/10 12:36:40 AM - Train: 39.24% [7150/18220]  [7.8/20.0] [batch_t 0.487 (0.480)] [data_t 0.004] [optim_t 0.483] [lr 0.012500]
+06/10 12:37:04 AM - Train: 39.52% [7200/18220]  [7.9/20.0] [batch_t 0.472 (0.489)] [data_t 0.004] [optim_t 0.468] [lr 0.012500]
+06/10 12:37:26 AM - Train: 39.79% [7250/18220]  [8.0/20.0] [batch_t 0.450 (0.449)] [data_t 0.004] [optim_t 0.446] [lr 0.012500]
+06/10 12:37:44 AM - ==> Total time: 1:01:33	 Eta: 1:32:19 	Logged in 'runs/MVADTrainer_configs_mvad_mvad_realiad_split_mvrec_20ep_baseline'
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+06/10 12:38:21 AM - Train: 40.07% [7300/18220]  [8.0/20.0] [batch_t 0.419 (0.451)] [data_t 0.004] [optim_t 0.415] [lr 0.012500]
+06/10 12:38:44 AM - Train: 40.34% [7350/18220]  [8.1/20.0] [batch_t 0.465 (0.465)] [data_t 0.004] [optim_t 0.462] [lr 0.012500]
+06/10 12:39:08 AM - Train: 40.61% [7400/18220]  [8.1/20.0] [batch_t 0.493 (0.477)] [data_t 0.004] [optim_t 0.489] [lr 0.012500]
+06/10 12:39:32 AM - Train: 40.89% [7450/18220]  [8.2/20.0] [batch_t 0.478 (0.477)] [data_t 0.004] [optim_t 0.474] [lr 0.012500]
+06/10 12:39:56 AM - Train: 41.16% [7500/18220]  [8.2/20.0] [batch_t 0.480 (0.478)] [data_t 0.004] [optim_t 0.476] [lr 0.012500]
+06/10 12:40:20 AM - Train: 41.44% [7550/18220]  [8.3/20.0] [batch_t 0.495 (0.483)] [data_t 0.004] [optim_t 0.492] [lr 0.012500]
+06/10 12:40:44 AM - Train: 41.71% [7600/18220]  [8.3/20.0] [batch_t 0.485 (0.487)] [data_t 0.004] [optim_t 0.481] [lr 0.012500]
+06/10 12:41:09 AM - Train: 41.99% [7650/18220]  [8.4/20.0] [batch_t 0.477 (0.482)] [data_t 0.004] [optim_t 0.473] [lr 0.012500]
+06/10 12:41:33 AM - Train: 42.26% [7700/18220]  [8.5/20.0] [batch_t 0.489 (0.485)] [data_t 0.004] [optim_t 0.486] [lr 0.012500]
+06/10 12:41:57 AM - Train: 42.54% [7750/18220]  [8.5/20.0] [batch_t 0.473 (0.484)] [data_t 0.004] [optim_t 0.470] [lr 0.012500]
+06/10 12:42:21 AM - Train: 42.81% [7800/18220]  [8.6/20.0] [batch_t 0.485 (0.486)] [data_t 0.004] [optim_t 0.482] [lr 0.012500]
+06/10 12:42:44 AM - Train: 43.08% [7850/18220]  [8.6/20.0] [batch_t 0.468 (0.463)] [data_t 0.004] [optim_t 0.464] [lr 0.012500]
+06/10 12:43:07 AM - Train: 43.36% [7900/18220]  [8.7/20.0] [batch_t 0.448 (0.447)] [data_t 0.004] [optim_t 0.444] [lr 0.012500]
+06/10 12:43:29 AM - Train: 43.63% [7950/18220]  [8.7/20.0] [batch_t 0.438 (0.445)] [data_t 0.004] [optim_t 0.434] [lr 0.012500]
+06/10 12:43:51 AM - Train: 43.91% [8000/18220]  [8.8/20.0] [batch_t 0.441 (0.448)] [data_t 0.004] [optim_t 0.437] [lr 0.012500]
+06/10 12:44:14 AM - Train: 44.18% [8050/18220]  [8.8/20.0] [batch_t 0.443 (0.444)] [data_t 0.004] [optim_t 0.439] [lr 0.012500]
+06/10 12:44:36 AM - Train: 44.46% [8100/18220]  [8.9/20.0] [batch_t 0.439 (0.441)] [data_t 0.004] [optim_t 0.436] [lr 0.012500]
+06/10 12:44:58 AM - Train: 44.73% [8150/18220]  [8.9/20.0] [batch_t 0.445 (0.440)] [data_t 0.004] [optim_t 0.441] [lr 0.012500]
+06/10 12:45:19 AM - ==> Total time: 1:09:09	 Eta: 1:24:31 	Logged in 'runs/MVADTrainer_configs_mvad_mvad_realiad_split_mvrec_20ep_baseline'
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+06/10 12:45:52 AM - Train: 45.01% [8200/18220]  [9.0/20.0] [batch_t 0.755 (0.755)] [data_t 0.007] [optim_t 0.748] [lr 0.012500]
+06/10 12:46:16 AM - Train: 45.28% [8250/18220]  [9.1/20.0] [batch_t 0.467 (0.467)] [data_t 0.004] [optim_t 0.464] [lr 0.012500]
+06/10 12:46:39 AM - Train: 45.55% [8300/18220]  [9.1/20.0] [batch_t 0.475 (0.475)] [data_t 0.004] [optim_t 0.471] [lr 0.012500]
+06/10 12:47:03 AM - Train: 45.83% [8350/18220]  [9.2/20.0] [batch_t 0.481 (0.477)] [data_t 0.004] [optim_t 0.478] [lr 0.012500]
+06/10 12:47:27 AM - Train: 46.10% [8400/18220]  [9.2/20.0] [batch_t 0.467 (0.481)] [data_t 0.004] [optim_t 0.463] [lr 0.012500]
+06/10 12:47:52 AM - Train: 46.38% [8450/18220]  [9.3/20.0] [batch_t 0.475 (0.483)] [data_t 0.004] [optim_t 0.471] [lr 0.012500]
+06/10 12:48:16 AM - Train: 46.65% [8500/18220]  [9.3/20.0] [batch_t 0.487 (0.481)] [data_t 0.004] [optim_t 0.483] [lr 0.012500]
+06/10 12:48:40 AM - Train: 46.93% [8550/18220]  [9.4/20.0] [batch_t 0.490 (0.495)] [data_t 0.004] [optim_t 0.486] [lr 0.012500]
+06/10 12:49:05 AM - Train: 47.20% [8600/18220]  [9.4/20.0] [batch_t 0.479 (0.485)] [data_t 0.004] [optim_t 0.475] [lr 0.012500]
+06/10 12:49:29 AM - Train: 47.48% [8650/18220]  [9.5/20.0] [batch_t 0.481 (0.485)] [data_t 0.004] [optim_t 0.477] [lr 0.012500]
+06/10 12:49:53 AM - Train: 47.75% [8700/18220]  [9.5/20.0] [batch_t 0.480 (0.485)] [data_t 0.004] [optim_t 0.476] [lr 0.012500]
+06/10 12:50:18 AM - Train: 48.02% [8750/18220]  [9.6/20.0] [batch_t 0.482 (0.489)] [data_t 0.004] [optim_t 0.478] [lr 0.012500]
+06/10 12:50:42 AM - Train: 48.30% [8800/18220]  [9.7/20.0] [batch_t 0.515 (0.490)] [data_t 0.004] [optim_t 0.511] [lr 0.012500]
+06/10 12:51:06 AM - Train: 48.57% [8850/18220]  [9.7/20.0] [batch_t 0.481 (0.489)] [data_t 0.004] [optim_t 0.477] [lr 0.012500]
+06/10 12:51:31 AM - Train: 48.85% [8900/18220]  [9.8/20.0] [batch_t 0.484 (0.489)] [data_t 0.004] [optim_t 0.480] [lr 0.012500]
+06/10 12:51:55 AM - Train: 49.12% [8950/18220]  [9.8/20.0] [batch_t 0.499 (0.489)] [data_t 0.004] [optim_t 0.495] [lr 0.012500]
+06/10 12:52:20 AM - Train: 49.40% [9000/18220]  [9.9/20.0] [batch_t 0.475 (0.491)] [data_t 0.004] [optim_t 0.471] [lr 0.012500]
+06/10 12:52:42 AM - Train: 49.67% [9050/18220]  [9.9/20.0] [batch_t 0.439 (0.445)] [data_t 0.004] [optim_t 0.436] [lr 0.012500]
+06/10 12:53:04 AM - Train: 49.95% [9100/18220]  [10.0/20.0] [batch_t 0.468 (0.444)] [data_t 0.004] [optim_t 0.464] [lr 0.012500]
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+1/28652/28653/28654/28655/28656/28657/28658/28659/286510/286511/286512/286513/286514/286515/286516/286517/286518/286519/286520/286521/286522/286523/286524/286525/286526/286527/286528/286529/286530/286531/286532/286533/286534/286535/286536/286537/286538/286539/286540/286541/286542/286543/286544/286545/286546/286547/286548/286549/286550/286506/10 12:53:54 AM - Test: 1.75% [50/2865] [batch_t 0.339 (0.356)]
+51/286552/286553/286554/286555/286556/286557/286558/286559/286560/286561/286562/286563/286564/286565/286566/286567/286568/286569/286570/286571/286572/286573/286574/286575/286576/286577/286578/286579/286580/286581/286582/286583/286584/286585/286586/286587/286588/286589/286590/286591/286592/286593/286594/286595/286596/286597/286598/286599/2865100/286506/10 12:54:11 AM - Test: 3.49% [100/2865] [batch_t 0.332 (0.352)]
+101/2865102/2865103/2865104/2865105/2865106/2865107/2865108/2865109/2865110/2865111/2865112/2865113/2865114/2865115/2865116/2865117/2865118/2865119/2865120/2865121/2865122/2865123/2865124/2865125/2865126/2865127/2865128/2865129/2865130/2865131/2865132/2865133/2865134/2865135/2865136/2865137/2865138/2865139/2865140/2865141/2865142/2865143/2865144/2865145/2865146/2865147/2865148/2865149/2865150/286506/10 12:54:29 AM - Test: 5.24% [150/2865] [batch_t 0.342 (0.351)]
+151/2865152/2865153/2865154/2865155/2865156/2865157/2865158/2865159/2865160/2865161/2865162/2865163/2865164/2865165/2865166/2865167/2865168/2865169/2865170/2865171/2865172/2865173/2865174/2865175/2865176/2865177/2865178/2865179/2865180/2865181/2865182/2865183/2865184/2865185/2865186/2865187/2865188/2865189/2865190/2865191/2865192/2865193/2865194/2865195/2865196/2865197/2865198/2865199/2865200/286506/10 12:54:46 AM - Test: 6.98% [200/2865] [batch_t 0.363 (0.351)]
+201/2865202/2865203/2865204/2865205/2865206/2865207/2865208/2865209/2865210/2865211/2865212/2865213/2865214/2865215/2865216/2865217/2865218/2865219/2865220/2865221/2865222/2865223/2865224/2865225/2865226/2865227/2865228/2865229/2865230/2865231/2865232/2865233/2865234/2865235/2865236/2865237/2865238/2865239/2865240/2865241/2865242/2865243/2865244/2865245/2865246/2865247/2865248/2865249/2865250/286506/10 12:55:04 AM - Test: 8.73% [250/2865] [batch_t 0.354 (0.351)]
+251/2865252/2865253/2865254/2865255/2865256/2865257/2865258/2865259/2865260/2865261/2865262/2865263/2865264/2865265/2865266/2865267/2865268/2865269/2865270/2865271/2865272/2865273/2865274/2865275/2865276/2865277/2865278/2865279/2865280/2865281/2865282/2865283/2865284/2865285/2865286/2865287/2865288/2865289/2865290/2865291/2865292/2865293/2865294/2865295/2865296/2865297/2865298/2865299/2865300/286506/10 12:55:22 AM - Test: 10.47% [300/2865] [batch_t 0.352 (0.351)]
+301/2865302/2865303/2865304/2865305/2865306/2865307/2865308/2865309/2865310/2865311/2865312/2865313/2865314/2865315/2865316/2865317/2865318/2865319/2865320/2865321/2865322/2865323/2865324/2865325/2865326/2865327/2865328/2865329/2865330/2865331/2865332/2865333/2865334/2865335/2865336/2865337/2865338/2865339/2865340/2865341/2865342/2865343/2865344/2865345/2865346/2865347/2865348/2865349/2865350/286506/10 12:55:40 AM - Test: 12.22% [350/2865] [batch_t 0.356 (0.352)]
+351/2865352/2865353/2865354/2865355/2865356/2865357/2865358/2865359/2865360/2865361/2865362/2865363/2865364/2865365/2865366/2865367/2865368/2865369/2865370/2865371/2865372/2865373/2865374/2865375/2865376/2865377/2865378/2865379/2865380/2865381/2865382/2865383/2865384/2865385/2865386/2865387/2865388/2865389/2865390/2865391/2865392/2865393/2865394/2865395/2865396/2865397/2865398/2865399/2865400/286506/10 12:55:57 AM - Test: 13.96% [400/2865] [batch_t 0.352 (0.353)]
+Traceback (most recent call last):
+  File "F:\baseline\MVAD\run.py", line 29, in <module>
+    main()
+    ~~~~^^
+  File "F:\baseline\MVAD\run.py", line 25, in main
+    trainer.run()
+    ~~~~~~~~~~~^^
+  File "F:\baseline\MVAD\trainer\_base_trainer.py", line 252, in run
+    self.train()
+    ~~~~~~~~~~^^
+  File "F:\baseline\MVAD\trainer\_base_trainer.py", line 205, in train
+    self.test()
+    ~~~~~~~~~^^
+  File "C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\torch\utils\_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+  File "F:\baseline\MVAD\trainer\mvad_trainer.py", line 103, in test
+    anomaly_map, _ = self.evaluator.cal_anomaly_map(self.feats_t, self.feats_s,
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                                    [self.imgs.shape[2], self.imgs.shape[3]], uni_am=False,
+                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                                    amap_mode='add', gaussian_sigma=4)
+                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\baseline\MVAD\util\metric.py", line 260, in cal_anomaly_map
+    anomaly_map = np.ones([bs] + out_size) if amap_mode == 'mul' else np.zeros([bs] + out_size)
+                                                                      ~~~~~~~~^^^^^^^^^^^^^^^^^
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 20.0 MiB for an array with shape (40, 256, 256) and data type float64

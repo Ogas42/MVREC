@@ -1,0 +1,1577 @@
+{
+  "overall_status": "incomplete",
+  "mvrec_root": "F:\\baseline\\MVREC",
+  "mvad_root": "F:\\baseline\\MVAD",
+  "sections": [
+    {
+      "name": "source",
+      "checks": [
+        {
+          "name": "core class exists: ReferenceBank",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\model\\mvrec_plugin.py"
+        },
+        {
+          "name": "core class exists: QueryVeil",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\model\\mvrec_plugin.py"
+        },
+        {
+          "name": "core class exists: LoadReferenceCalibration",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\model\\mvrec_plugin.py"
+        },
+        {
+          "name": "core class exists: MVRECSelector",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\model\\mvrec_plugin.py"
+        },
+        {
+          "name": "core class exists: EvidenceGate",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\model\\mvrec_plugin.py"
+        },
+        {
+          "name": "core class exists: MVREC_MVAS",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\model\\mvrec_plugin.py"
+        },
+        {
+          "name": "original MVAD class still exists: TopK",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVAD\\model\\mvad.py"
+        },
+        {
+          "name": "original MVAD class still exists: KVG",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVAD\\model\\mvad.py"
+        },
+        {
+          "name": "original MVAD class still exists: MVAS",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVAD\\model\\mvad.py"
+        },
+        {
+          "name": "original MVAD class still exists: MID_LAYER",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVAD\\model\\mvad.py"
+        },
+        {
+          "name": "original MVAD class still exists: MVAD",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVAD\\model\\mvad.py"
+        },
+        {
+          "name": "use_mvrec=False returns original MVAD builder",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\model\\mvad_mvrec.py"
+        },
+        {
+          "name": "MVREC shim subclasses MID_LAYER and keeps original MVAD available",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\model\\mvad_mvrec.py"
+        },
+        {
+          "name": "diagnostic key present: target_dev",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\model\\mvrec_plugin.py"
+        },
+        {
+          "name": "diagnostic key present: adaptive_mask",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\model\\mvrec_plugin.py"
+        },
+        {
+          "name": "diagnostic key present: query_mask",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\model\\mvrec_plugin.py"
+        },
+        {
+          "name": "diagnostic key present: support_dev",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\model\\mvrec_plugin.py"
+        },
+        {
+          "name": "diagnostic key present: load",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\model\\mvrec_plugin.py"
+        },
+        {
+          "name": "diagnostic key present: overuse",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\model\\mvrec_plugin.py"
+        },
+        {
+          "name": "diagnostic key present: score_raw",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\model\\mvrec_plugin.py"
+        },
+        {
+          "name": "diagnostic key present: score_calibrated",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\model\\mvrec_plugin.py"
+        },
+        {
+          "name": "diagnostic key present: topk_index",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\model\\mvrec_plugin.py"
+        },
+        {
+          "name": "diagnostic key present: gate",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\model\\mvrec_plugin.py"
+        },
+        {
+          "name": "LRC subtracts load-reference penalty from raw score",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\model\\mvrec_plugin.py"
+        },
+        {
+          "name": "QueryVeil mask uses detached target deviation",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\model\\mvrec_plugin.py"
+        },
+        {
+          "name": "calibration penalty can detach",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\model\\mvrec_plugin.py"
+        },
+        {
+          "name": "EvidenceGate gates only cross-view context",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\model\\mvrec_plugin.py"
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "no_forbidden_integration",
+      "checks": [
+        {
+          "name": "MV-REC does not touch forbidden integration surface: trainer",
+          "status": "pass",
+          "evidence": {
+            "path": "F:\\baseline\\MVAD\\trainer",
+            "matches": []
+          }
+        },
+        {
+          "name": "MV-REC does not touch forbidden integration surface: loss",
+          "status": "pass",
+          "evidence": {
+            "path": "F:\\baseline\\MVAD\\loss",
+            "matches": []
+          }
+        },
+        {
+          "name": "MV-REC does not touch forbidden integration surface: optim",
+          "status": "pass",
+          "evidence": {
+            "path": "F:\\baseline\\MVAD\\optim",
+            "matches": []
+          }
+        },
+        {
+          "name": "MV-REC does not touch forbidden integration surface: util/metric.py",
+          "status": "pass",
+          "evidence": {
+            "path": "F:\\baseline\\MVAD\\util\\metric.py",
+            "matches": []
+          }
+        },
+        {
+          "name": "MV-REC does not touch forbidden integration surface: model/mvad.py",
+          "status": "pass",
+          "evidence": {
+            "path": "F:\\baseline\\MVAD\\model\\mvad.py",
+            "matches": []
+          }
+        },
+        {
+          "name": "MV-REC does not touch forbidden integration surface: run.py",
+          "status": "pass",
+          "evidence": {
+            "path": "F:\\baseline\\MVAD\\run.py",
+            "matches": []
+          }
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "configs",
+      "checks": [
+        {
+          "name": "MVREC config exists: baseline",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_split.py"
+        },
+        {
+          "name": "MVREC config exists: plugin_skeleton",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec_skeleton.py"
+        },
+        {
+          "name": "MVREC plugin_skeleton switch use_query_veil=False",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec_skeleton.py"
+        },
+        {
+          "name": "MVREC plugin_skeleton switch use_lrc=False",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec_skeleton.py"
+        },
+        {
+          "name": "MVREC plugin_skeleton switch use_load=False",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec_skeleton.py"
+        },
+        {
+          "name": "MVREC plugin_skeleton switch use_reference_deviation=False",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec_skeleton.py"
+        },
+        {
+          "name": "MVREC plugin_skeleton switch use_gate=False",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec_skeleton.py"
+        },
+        {
+          "name": "MVREC plugin_skeleton switch use_random_mask=False",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec_skeleton.py"
+        },
+        {
+          "name": "MVREC config exists: query_veil",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec_query_veil.py"
+        },
+        {
+          "name": "MVREC query_veil switch use_query_veil=True",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec_query_veil.py"
+        },
+        {
+          "name": "MVREC query_veil switch use_lrc=False",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec_query_veil.py"
+        },
+        {
+          "name": "MVREC query_veil switch use_load=False",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec_query_veil.py"
+        },
+        {
+          "name": "MVREC query_veil switch use_reference_deviation=False",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec_query_veil.py"
+        },
+        {
+          "name": "MVREC query_veil switch use_gate=False",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec_query_veil.py"
+        },
+        {
+          "name": "MVREC config exists: load_only",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec_load_only.py"
+        },
+        {
+          "name": "MVREC load_only switch use_query_veil=False",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec_load_only.py"
+        },
+        {
+          "name": "MVREC load_only switch use_lrc=True",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec_load_only.py"
+        },
+        {
+          "name": "MVREC load_only switch use_load=True",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec_load_only.py"
+        },
+        {
+          "name": "MVREC load_only switch use_reference_deviation=False",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec_load_only.py"
+        },
+        {
+          "name": "MVREC load_only switch use_gate=False",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec_load_only.py"
+        },
+        {
+          "name": "MVREC config exists: refdev_only",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec_refdev_only.py"
+        },
+        {
+          "name": "MVREC refdev_only switch use_query_veil=False",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec_refdev_only.py"
+        },
+        {
+          "name": "MVREC refdev_only switch use_lrc=True",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec_refdev_only.py"
+        },
+        {
+          "name": "MVREC refdev_only switch use_load=False",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec_refdev_only.py"
+        },
+        {
+          "name": "MVREC refdev_only switch use_reference_deviation=True",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec_refdev_only.py"
+        },
+        {
+          "name": "MVREC refdev_only switch use_gate=False",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec_refdev_only.py"
+        },
+        {
+          "name": "MVREC config exists: lrc",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec_lrc.py"
+        },
+        {
+          "name": "MVREC lrc switch use_query_veil=False",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec_lrc.py"
+        },
+        {
+          "name": "MVREC lrc switch use_lrc=True",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec_lrc.py"
+        },
+        {
+          "name": "MVREC lrc switch use_load=True",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec_lrc.py"
+        },
+        {
+          "name": "MVREC lrc switch use_reference_deviation=True",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec_lrc.py"
+        },
+        {
+          "name": "MVREC lrc switch use_gate=False",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec_lrc.py"
+        },
+        {
+          "name": "MVREC config exists: gate",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec_gate.py"
+        },
+        {
+          "name": "MVREC gate switch use_query_veil=False",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec_gate.py"
+        },
+        {
+          "name": "MVREC gate switch use_lrc=False",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec_gate.py"
+        },
+        {
+          "name": "MVREC gate switch use_load=False",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec_gate.py"
+        },
+        {
+          "name": "MVREC gate switch use_reference_deviation=False",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec_gate.py"
+        },
+        {
+          "name": "MVREC gate switch use_gate=True",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec_gate.py"
+        },
+        {
+          "name": "MVREC config exists: full_mvrec",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec.py"
+        },
+        {
+          "name": "MVREC full config enables use_mvrec",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec.py"
+        },
+        {
+          "name": "MVREC full_mvrec switch use_query_veil=True",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec.py"
+        },
+        {
+          "name": "MVREC full_mvrec switch use_lrc=True",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec.py"
+        },
+        {
+          "name": "MVREC full_mvrec switch use_load=True",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec.py"
+        },
+        {
+          "name": "MVREC full_mvrec switch use_reference_deviation=True",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec.py"
+        },
+        {
+          "name": "MVREC full_mvrec switch use_gate=True",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec.py"
+        },
+        {
+          "name": "MVREC full_mvrec switch use_random_mask=True",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec.py"
+        },
+        {
+          "name": "MVAD config exists: baseline",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_split.py"
+        },
+        {
+          "name": "MVAD config exists: plugin_skeleton",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec_skeleton.py"
+        },
+        {
+          "name": "MVAD plugin_skeleton switch use_query_veil=False",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec_skeleton.py"
+        },
+        {
+          "name": "MVAD plugin_skeleton switch use_lrc=False",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec_skeleton.py"
+        },
+        {
+          "name": "MVAD plugin_skeleton switch use_load=False",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec_skeleton.py"
+        },
+        {
+          "name": "MVAD plugin_skeleton switch use_reference_deviation=False",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec_skeleton.py"
+        },
+        {
+          "name": "MVAD plugin_skeleton switch use_gate=False",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec_skeleton.py"
+        },
+        {
+          "name": "MVAD plugin_skeleton switch use_random_mask=False",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec_skeleton.py"
+        },
+        {
+          "name": "MVAD config exists: query_veil",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec_query_veil.py"
+        },
+        {
+          "name": "MVAD query_veil switch use_query_veil=True",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec_query_veil.py"
+        },
+        {
+          "name": "MVAD query_veil switch use_lrc=False",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec_query_veil.py"
+        },
+        {
+          "name": "MVAD query_veil switch use_load=False",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec_query_veil.py"
+        },
+        {
+          "name": "MVAD query_veil switch use_reference_deviation=False",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec_query_veil.py"
+        },
+        {
+          "name": "MVAD query_veil switch use_gate=False",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec_query_veil.py"
+        },
+        {
+          "name": "MVAD config exists: load_only",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec_load_only.py"
+        },
+        {
+          "name": "MVAD load_only switch use_query_veil=False",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec_load_only.py"
+        },
+        {
+          "name": "MVAD load_only switch use_lrc=True",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec_load_only.py"
+        },
+        {
+          "name": "MVAD load_only switch use_load=True",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec_load_only.py"
+        },
+        {
+          "name": "MVAD load_only switch use_reference_deviation=False",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec_load_only.py"
+        },
+        {
+          "name": "MVAD load_only switch use_gate=False",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec_load_only.py"
+        },
+        {
+          "name": "MVAD config exists: refdev_only",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec_refdev_only.py"
+        },
+        {
+          "name": "MVAD refdev_only switch use_query_veil=False",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec_refdev_only.py"
+        },
+        {
+          "name": "MVAD refdev_only switch use_lrc=True",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec_refdev_only.py"
+        },
+        {
+          "name": "MVAD refdev_only switch use_load=False",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec_refdev_only.py"
+        },
+        {
+          "name": "MVAD refdev_only switch use_reference_deviation=True",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec_refdev_only.py"
+        },
+        {
+          "name": "MVAD refdev_only switch use_gate=False",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec_refdev_only.py"
+        },
+        {
+          "name": "MVAD config exists: lrc",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec_lrc.py"
+        },
+        {
+          "name": "MVAD lrc switch use_query_veil=False",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec_lrc.py"
+        },
+        {
+          "name": "MVAD lrc switch use_lrc=True",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec_lrc.py"
+        },
+        {
+          "name": "MVAD lrc switch use_load=True",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec_lrc.py"
+        },
+        {
+          "name": "MVAD lrc switch use_reference_deviation=True",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec_lrc.py"
+        },
+        {
+          "name": "MVAD lrc switch use_gate=False",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec_lrc.py"
+        },
+        {
+          "name": "MVAD config exists: gate",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec_gate.py"
+        },
+        {
+          "name": "MVAD gate switch use_query_veil=False",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec_gate.py"
+        },
+        {
+          "name": "MVAD gate switch use_lrc=False",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec_gate.py"
+        },
+        {
+          "name": "MVAD gate switch use_load=False",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec_gate.py"
+        },
+        {
+          "name": "MVAD gate switch use_reference_deviation=False",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec_gate.py"
+        },
+        {
+          "name": "MVAD gate switch use_gate=True",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec_gate.py"
+        },
+        {
+          "name": "MVAD config exists: full_mvrec",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec.py"
+        },
+        {
+          "name": "MVAD full config enables use_mvrec",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec.py"
+        },
+        {
+          "name": "MVAD full_mvrec switch use_query_veil=True",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec.py"
+        },
+        {
+          "name": "MVAD full_mvrec switch use_lrc=True",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec.py"
+        },
+        {
+          "name": "MVAD full_mvrec switch use_load=True",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec.py"
+        },
+        {
+          "name": "MVAD full_mvrec switch use_reference_deviation=True",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec.py"
+        },
+        {
+          "name": "MVAD full_mvrec switch use_gate=True",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec.py"
+        },
+        {
+          "name": "MVAD full_mvrec switch use_random_mask=True",
+          "status": "pass",
+          "evidence": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec.py"
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "reference",
+      "checks": [
+        {
+          "name": "reference bank shapes match expected view-window descriptors",
+          "status": "pass",
+          "evidence": {
+            "path": "F:\\baseline\\MVREC\\refs\\realiad_mvrec_ref.pt",
+            "shapes": {
+              "0": [
+                5,
+                196,
+                64
+              ],
+              "1": [
+                5,
+                81,
+                128
+              ],
+              "2": [
+                5,
+                36,
+                256
+              ]
+            }
+          }
+        },
+        {
+          "name": "reference bank shapes match expected view-window descriptors",
+          "status": "pass",
+          "evidence": {
+            "path": "F:\\baseline\\MVAD\\refs\\realiad_mvrec_ref.pt",
+            "shapes": {
+              "0": [
+                5,
+                196,
+                64
+              ],
+              "1": [
+                5,
+                81,
+                128
+              ],
+              "2": [
+                5,
+                36,
+                256
+              ]
+            }
+          }
+        },
+        {
+          "name": "full reference precompute processed all normal samples",
+          "status": "pass",
+          "evidence": "refs/precompute_full.log"
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "evidence",
+      "checks": [
+        {
+          "name": "install sync verifier pass",
+          "status": "pass",
+          "evidence": {
+            "path": "F:\\baseline\\MVREC\\ablation\\mvrec_install_sync.json",
+            "status": "pass",
+            "data": {
+              "status": "pass",
+              "mvrec_root": "F:\\baseline\\MVREC",
+              "mvad_root": "F:\\baseline\\MVAD",
+              "checks": [
+                {
+                  "mvrec": "F:\\baseline\\MVREC\\model\\mvrec_plugin.py",
+                  "mvad": "F:\\baseline\\MVAD\\model\\mvrec_plugin.py",
+                  "mvrec_exists": true,
+                  "mvad_exists": true,
+                  "mvrec_sha256": "34a665dbf2dec25eb9728e5acf219c04bc52d47b22be2a8ee8039e0bdf04b185",
+                  "mvad_sha256": "34a665dbf2dec25eb9728e5acf219c04bc52d47b22be2a8ee8039e0bdf04b185",
+                  "status": "pass"
+                },
+                {
+                  "mvrec": "F:\\baseline\\MVREC\\model\\mvad_mvrec.py",
+                  "mvad": "F:\\baseline\\MVAD\\model\\mvad_mvrec.py",
+                  "mvrec_exists": true,
+                  "mvad_exists": true,
+                  "mvrec_sha256": "f35c41c26dd83ae5d9a161aa55faedae2faa0b07396baac509a3162716a5ceb6",
+                  "mvad_sha256": "f35c41c26dd83ae5d9a161aa55faedae2faa0b07396baac509a3162716a5ceb6",
+                  "status": "pass"
+                },
+                {
+                  "mvrec": "F:\\baseline\\MVREC\\data_realiad_mv_split.py",
+                  "mvad": "F:\\baseline\\MVAD\\data\\realiad_mv_split.py",
+                  "mvrec_exists": true,
+                  "mvad_exists": true,
+                  "mvrec_sha256": "b903d92e912ab75188565a34cd012268ace58c9425cc3e3b8b2b26d25c4dd126",
+                  "mvad_sha256": "b903d92e912ab75188565a34cd012268ace58c9425cc3e3b8b2b26d25c4dd126",
+                  "status": "pass"
+                },
+                {
+                  "mvrec": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec.py",
+                  "mvad": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec.py",
+                  "mvrec_exists": true,
+                  "mvad_exists": true,
+                  "mvrec_sha256": "e560561767af26d7ea7dfa8d05022c2c1cd6edd0604a701440e7393094c24e1a",
+                  "mvad_sha256": "e560561767af26d7ea7dfa8d05022c2c1cd6edd0604a701440e7393094c24e1a",
+                  "status": "pass"
+                },
+                {
+                  "mvrec": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec_gate.py",
+                  "mvad": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec_gate.py",
+                  "mvrec_exists": true,
+                  "mvad_exists": true,
+                  "mvrec_sha256": "50e69155f9adaa68bc86e6413d18c9bcee40a8ce02818b4e462307e7872752ac",
+                  "mvad_sha256": "50e69155f9adaa68bc86e6413d18c9bcee40a8ce02818b4e462307e7872752ac",
+                  "status": "pass"
+                },
+                {
+                  "mvrec": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec_load_only.py",
+                  "mvad": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec_load_only.py",
+                  "mvrec_exists": true,
+                  "mvad_exists": true,
+                  "mvrec_sha256": "8e230423e73341add740304e8854e5f7ef11d5a9e9e535693cf3b49b786811e4",
+                  "mvad_sha256": "8e230423e73341add740304e8854e5f7ef11d5a9e9e535693cf3b49b786811e4",
+                  "status": "pass"
+                },
+                {
+                  "mvrec": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec_lrc.py",
+                  "mvad": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec_lrc.py",
+                  "mvrec_exists": true,
+                  "mvad_exists": true,
+                  "mvrec_sha256": "8f84e2378b93078467490674190b56de34b39628ff5aea5257c7cc97bd13523c",
+                  "mvad_sha256": "8f84e2378b93078467490674190b56de34b39628ff5aea5257c7cc97bd13523c",
+                  "status": "pass"
+                },
+                {
+                  "mvrec": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec_no_reference_debug.py",
+                  "mvad": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec_no_reference_debug.py",
+                  "mvrec_exists": true,
+                  "mvad_exists": true,
+                  "mvrec_sha256": "e64a8bdf1af37c10e4c357fa7912160ee1051065ef59e5c5a1bcef6537509aa7",
+                  "mvad_sha256": "e64a8bdf1af37c10e4c357fa7912160ee1051065ef59e5c5a1bcef6537509aa7",
+                  "status": "pass"
+                },
+                {
+                  "mvrec": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec_query_veil.py",
+                  "mvad": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec_query_veil.py",
+                  "mvrec_exists": true,
+                  "mvad_exists": true,
+                  "mvrec_sha256": "c33e20a36e5cd30b0503ab2f05523a0273fdaa9c00332321ee88dcee2553bbfa",
+                  "mvad_sha256": "c33e20a36e5cd30b0503ab2f05523a0273fdaa9c00332321ee88dcee2553bbfa",
+                  "status": "pass"
+                },
+                {
+                  "mvrec": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec_quick_audiojack.py",
+                  "mvad": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec_quick_audiojack.py",
+                  "mvrec_exists": true,
+                  "mvad_exists": true,
+                  "mvrec_sha256": "9a4c9972c14e7fc62a1881ba02e824cda1803a5c77d923b02865eddf8275531d",
+                  "mvad_sha256": "9a4c9972c14e7fc62a1881ba02e824cda1803a5c77d923b02865eddf8275531d",
+                  "status": "pass"
+                },
+                {
+                  "mvrec": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec_refdev_only.py",
+                  "mvad": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec_refdev_only.py",
+                  "mvrec_exists": true,
+                  "mvad_exists": true,
+                  "mvrec_sha256": "6b0e91c069df0ebc05fe804fe11c73406028c47f8336a93f5335df1a97fbb294",
+                  "mvad_sha256": "6b0e91c069df0ebc05fe804fe11c73406028c47f8336a93f5335df1a97fbb294",
+                  "status": "pass"
+                },
+                {
+                  "mvrec": "F:\\baseline\\MVREC\\configs\\mvad\\mvad_realiad_mvrec_skeleton.py",
+                  "mvad": "F:\\baseline\\MVAD\\configs\\mvad\\mvad_realiad_mvrec_skeleton.py",
+                  "mvrec_exists": true,
+                  "mvad_exists": true,
+                  "mvrec_sha256": "af5d2a93a7f9ecff6faffcb3252b9e273e81cd0a803da718896320cd9555f036",
+                  "mvad_sha256": "af5d2a93a7f9ecff6faffcb3252b9e273e81cd0a803da718896320cd9555f036",
+                  "status": "pass"
+                }
+              ],
+              "failures": []
+            }
+          }
+        },
+        {
+          "name": "reference contract verifier pass",
+          "status": "pass",
+          "evidence": {
+            "path": "F:\\baseline\\MVREC\\ablation\\mvrec_reference_contract.json",
+            "status": "pass",
+            "data": {
+              "status": "pass",
+              "mvad_root": "F:\\baseline\\MVAD",
+              "checks": [
+                {
+                  "name": "use_mvrec_false_no_reference_returns_original_mvad",
+                  "status": "pass",
+                  "type": "MVAD"
+                },
+                {
+                  "name": "use_mvrec_true_missing_reference_raises",
+                  "status": "pass",
+                  "error": "MV-REC requires mvrec_ref_path when use_mvrec=True. Run tools/precompute_mvrec_ref.py first, or set no_reference_mode=True for debug only."
+                }
+              ],
+              "failures": []
+            }
+          }
+        },
+        {
+          "name": "runtime diagnostics verifier pass",
+          "status": "pass",
+          "evidence": {
+            "path": "F:\\baseline\\MVREC\\ablation\\mvrec_diagnostics_verify.json",
+            "status": "pass",
+            "data": {
+              "status": "pass",
+              "mvad_root": "F:\\baseline\\MVAD",
+              "seed": 11,
+              "batch_size": 2,
+              "topk": 4,
+              "checks": [
+                {
+                  "scale": 0,
+                  "output_shape": [
+                    2,
+                    64,
+                    64,
+                    64
+                  ],
+                  "diag": {
+                    "target_dev": {
+                      "shape": [
+                        2,
+                        196,
+                        1
+                      ],
+                      "expected": [
+                        2,
+                        196,
+                        1
+                      ],
+                      "status": "pass"
+                    },
+                    "adaptive_mask": {
+                      "shape": [
+                        2,
+                        196,
+                        1
+                      ],
+                      "expected": [
+                        2,
+                        196,
+                        1
+                      ],
+                      "status": "pass"
+                    },
+                    "query_mask": {
+                      "shape": [
+                        2,
+                        196,
+                        1
+                      ],
+                      "expected": [
+                        2,
+                        196,
+                        1
+                      ],
+                      "status": "pass"
+                    },
+                    "support_dev": {
+                      "shape": [
+                        2,
+                        784
+                      ],
+                      "expected": [
+                        2,
+                        784
+                      ],
+                      "status": "pass"
+                    },
+                    "load": {
+                      "shape": [
+                        2,
+                        784
+                      ],
+                      "expected": [
+                        2,
+                        784
+                      ],
+                      "status": "pass"
+                    },
+                    "overuse": {
+                      "shape": [
+                        2,
+                        784
+                      ],
+                      "expected": [
+                        2,
+                        784
+                      ],
+                      "status": "pass"
+                    },
+                    "score_raw": {
+                      "shape": [
+                        2,
+                        196,
+                        784
+                      ],
+                      "expected": [
+                        2,
+                        196,
+                        784
+                      ],
+                      "status": "pass"
+                    },
+                    "score_calibrated": {
+                      "shape": [
+                        2,
+                        196,
+                        784
+                      ],
+                      "expected": [
+                        2,
+                        196,
+                        784
+                      ],
+                      "status": "pass"
+                    },
+                    "topk_index": {
+                      "shape": [
+                        2,
+                        196,
+                        4
+                      ],
+                      "expected": [
+                        2,
+                        196,
+                        4
+                      ],
+                      "status": "pass"
+                    },
+                    "gate": {
+                      "shape": [
+                        2,
+                        196,
+                        1
+                      ],
+                      "expected": [
+                        2,
+                        196,
+                        1
+                      ],
+                      "status": "pass"
+                    }
+                  }
+                },
+                {
+                  "scale": 1,
+                  "output_shape": [
+                    2,
+                    32,
+                    32,
+                    128
+                  ],
+                  "diag": {
+                    "target_dev": {
+                      "shape": [
+                        2,
+                        81,
+                        1
+                      ],
+                      "expected": [
+                        2,
+                        81,
+                        1
+                      ],
+                      "status": "pass"
+                    },
+                    "adaptive_mask": {
+                      "shape": [
+                        2,
+                        81,
+                        1
+                      ],
+                      "expected": [
+                        2,
+                        81,
+                        1
+                      ],
+                      "status": "pass"
+                    },
+                    "query_mask": {
+                      "shape": [
+                        2,
+                        81,
+                        1
+                      ],
+                      "expected": [
+                        2,
+                        81,
+                        1
+                      ],
+                      "status": "pass"
+                    },
+                    "support_dev": {
+                      "shape": [
+                        2,
+                        324
+                      ],
+                      "expected": [
+                        2,
+                        324
+                      ],
+                      "status": "pass"
+                    },
+                    "load": {
+                      "shape": [
+                        2,
+                        324
+                      ],
+                      "expected": [
+                        2,
+                        324
+                      ],
+                      "status": "pass"
+                    },
+                    "overuse": {
+                      "shape": [
+                        2,
+                        324
+                      ],
+                      "expected": [
+                        2,
+                        324
+                      ],
+                      "status": "pass"
+                    },
+                    "score_raw": {
+                      "shape": [
+                        2,
+                        81,
+                        324
+                      ],
+                      "expected": [
+                        2,
+                        81,
+                        324
+                      ],
+                      "status": "pass"
+                    },
+                    "score_calibrated": {
+                      "shape": [
+                        2,
+                        81,
+                        324
+                      ],
+                      "expected": [
+                        2,
+                        81,
+                        324
+                      ],
+                      "status": "pass"
+                    },
+                    "topk_index": {
+                      "shape": [
+                        2,
+                        81,
+                        4
+                      ],
+                      "expected": [
+                        2,
+                        81,
+                        4
+                      ],
+                      "status": "pass"
+                    },
+                    "gate": {
+                      "shape": [
+                        2,
+                        81,
+                        1
+                      ],
+                      "expected": [
+                        2,
+                        81,
+                        1
+                      ],
+                      "status": "pass"
+                    }
+                  }
+                },
+                {
+                  "scale": 2,
+                  "output_shape": [
+                    2,
+                    16,
+                    16,
+                    256
+                  ],
+                  "diag": {
+                    "target_dev": {
+                      "shape": [
+                        2,
+                        36,
+                        1
+                      ],
+                      "expected": [
+                        2,
+                        36,
+                        1
+                      ],
+                      "status": "pass"
+                    },
+                    "adaptive_mask": {
+                      "shape": [
+                        2,
+                        36,
+                        1
+                      ],
+                      "expected": [
+                        2,
+                        36,
+                        1
+                      ],
+                      "status": "pass"
+                    },
+                    "query_mask": {
+                      "shape": [
+                        2,
+                        36,
+                        1
+                      ],
+                      "expected": [
+                        2,
+                        36,
+                        1
+                      ],
+                      "status": "pass"
+                    },
+                    "support_dev": {
+                      "shape": [
+                        2,
+                        144
+                      ],
+                      "expected": [
+                        2,
+                        144
+                      ],
+                      "status": "pass"
+                    },
+                    "load": {
+                      "shape": [
+                        2,
+                        144
+                      ],
+                      "expected": [
+                        2,
+                        144
+                      ],
+                      "status": "pass"
+                    },
+                    "overuse": {
+                      "shape": [
+                        2,
+                        144
+                      ],
+                      "expected": [
+                        2,
+                        144
+                      ],
+                      "status": "pass"
+                    },
+                    "score_raw": {
+                      "shape": [
+                        2,
+                        36,
+                        144
+                      ],
+                      "expected": [
+                        2,
+                        36,
+                        144
+                      ],
+                      "status": "pass"
+                    },
+                    "score_calibrated": {
+                      "shape": [
+                        2,
+                        36,
+                        144
+                      ],
+                      "expected": [
+                        2,
+                        36,
+                        144
+                      ],
+                      "status": "pass"
+                    },
+                    "topk_index": {
+                      "shape": [
+                        2,
+                        36,
+                        4
+                      ],
+                      "expected": [
+                        2,
+                        36,
+                        4
+                      ],
+                      "status": "pass"
+                    },
+                    "gate": {
+                      "shape": [
+                        2,
+                        36,
+                        1
+                      ],
+                      "expected": [
+                        2,
+                        36,
+                        1
+                      ],
+                      "status": "pass"
+                    }
+                  }
+                }
+              ],
+              "failures": []
+            }
+          }
+        },
+        {
+          "name": "skeleton parity verifier pass",
+          "status": "pass",
+          "evidence": {
+            "path": "F:\\baseline\\MVREC\\ablation\\mvrec_skeleton_parity.json",
+            "status": "pass",
+            "data": {
+              "status": "pass",
+              "mvad_root": "F:\\baseline\\MVAD",
+              "seed": 7,
+              "batch_size": 2,
+              "checks": [
+                {
+                  "scale": 0,
+                  "d_model": 64,
+                  "n_win": 14,
+                  "shape": [
+                    2,
+                    64,
+                    64,
+                    64
+                  ],
+                  "max_abs_diff": 0.0,
+                  "threshold": 1e-06,
+                  "status": "pass"
+                },
+                {
+                  "scale": 1,
+                  "d_model": 128,
+                  "n_win": 9,
+                  "shape": [
+                    2,
+                    32,
+                    32,
+                    128
+                  ],
+                  "max_abs_diff": 0.0,
+                  "threshold": 1e-06,
+                  "status": "pass"
+                },
+                {
+                  "scale": 2,
+                  "d_model": 256,
+                  "n_win": 6,
+                  "shape": [
+                    2,
+                    16,
+                    16,
+                    256
+                  ],
+                  "max_abs_diff": 0.0,
+                  "threshold": 1e-06,
+                  "status": "pass"
+                }
+              ],
+              "failures": []
+            }
+          }
+        },
+        {
+          "name": "smoke evidence verifier pass",
+          "status": "pass",
+          "evidence": {
+            "path": "F:\\baseline\\MVREC\\ablation\\mvrec_ablation_smoke_verify.json",
+            "status": "pass",
+            "data": {
+              "input": "F:\\baseline\\MVREC\\ablation\\mvrec_ablation_smoke.csv",
+              "checks": 8,
+              "status": "pass",
+              "failures": []
+            }
+          }
+        },
+        {
+          "name": "limited 3-class metrics verifier pass",
+          "status": "pass",
+          "evidence": {
+            "path": "F:\\baseline\\MVREC\\ablation\\limited_3class\\mvrec_limited_metrics_verify.json",
+            "status": "pass",
+            "data": {
+              "input": "F:\\baseline\\MVREC\\ablation\\limited_3class\\mvrec_limited_metrics.csv",
+              "status": "pass",
+              "rows": 24,
+              "expected_rows": 24,
+              "classes": [
+                "audiojack",
+                "pcb",
+                "zipper"
+              ],
+              "failures": []
+            }
+          }
+        },
+        {
+          "name": "full 8-run ablation metrics verifier pass",
+          "status": "incomplete",
+          "evidence": {
+            "path": "F:\\baseline\\MVREC\\ablation\\mvrec_ablation_summary_verify.json",
+            "status": "missing",
+            "data": null
+          }
+        }
+      ],
+      "status": "incomplete"
+    },
+    {
+      "name": "live_full_run",
+      "checks": [
+        {
+          "name": "full-run baseline is active or complete",
+          "status": "pass",
+          "evidence": {
+            "name": "baseline",
+            "category": "baseline",
+            "config": "configs/mvad/mvad_realiad_split.py",
+            "active_pids": "25548",
+            "runner_pids": "16292",
+            "log": "F:\\baseline\\MVREC\\ablation\\full_run_logs\\baseline_train.log",
+            "log_age_sec": 13.6,
+            "run_dir": "F:\\baseline\\MVAD\\runs\\MVADTrainer_configs_mvad_mvad_realiad_split_mvrec_ablation_baseline",
+            "has_ckpt": true,
+            "has_net": true,
+            "has_metric": false,
+            "state": "running",
+            "progress_percent": 41.33,
+            "iter": 37650,
+            "iter_full": 91100,
+            "epoch": 41.3,
+            "epoch_full": 100.0
+          }
+        },
+        {
+          "name": "all 8 full ablation runs have final metrics",
+          "status": "incomplete",
+          "evidence": {
+            "completed": [],
+            "expected": [
+              "baseline",
+              "full_mvrec",
+              "gate",
+              "load_only",
+              "lrc",
+              "plugin_skeleton",
+              "query_veil",
+              "refdev_only"
+            ]
+          }
+        }
+      ],
+      "status": "incomplete"
+    },
+    {
+      "name": "queue_readiness",
+      "checks": [
+        {
+          "name": "queue readiness check pass",
+          "status": "pass",
+          "evidence": {
+            "path": "F:\\baseline\\MVREC\\ablation\\full_run_logs\\mvrec_queue_readiness.json",
+            "status": "pass",
+            "data": {
+              "status": "pass",
+              "full_runner_pids": [
+                16292
+              ],
+              "queue_runner_pids": [
+                44792
+              ],
+              "active_train_pids": [
+                25548
+              ],
+              "full_runner_command": "C:\\Python314\\python.exe tools\\run_mvrec_ablation_full.py --mvad-root F:\\baseline\\MVAD --mode train --keep-going --only baseline full_mvrec",
+              "queue_command": "C:\\Python314\\python.exe tools\\queue_mvrec_remaining.py --mvrec-root F:\\baseline\\MVREC --mvad-root F:\\baseline\\MVAD --output-dir F:\\baseline\\MVREC\\ablation\\full_run_logs --mode train --poll-sec 300",
+              "full_runner_is_baseline_full_only": true,
+              "queue_running": true,
+              "queue_waits_before_remaining_runner": true,
+              "remaining_runs_without_metrics": [
+                "gate",
+                "load_only",
+                "lrc",
+                "plugin_skeleton",
+                "query_veil",
+                "refdev_only"
+              ],
+              "expected_remaining_runs": [
+                "gate",
+                "load_only",
+                "lrc",
+                "plugin_skeleton",
+                "query_veil",
+                "refdev_only"
+              ],
+              "live_status": "F:\\baseline\\MVREC\\ablation\\full_run_logs\\mvrec_full_live_status.json"
+            }
+          }
+        },
+        {
+          "name": "remaining-run queue process is running",
+          "status": "pass",
+          "evidence": {
+            "status": "pass",
+            "full_runner_pids": [
+              16292
+            ],
+            "queue_runner_pids": [
+              44792
+            ],
+            "active_train_pids": [
+              25548
+            ],
+            "full_runner_command": "C:\\Python314\\python.exe tools\\run_mvrec_ablation_full.py --mvad-root F:\\baseline\\MVAD --mode train --keep-going --only baseline full_mvrec",
+            "queue_command": "C:\\Python314\\python.exe tools\\queue_mvrec_remaining.py --mvrec-root F:\\baseline\\MVREC --mvad-root F:\\baseline\\MVAD --output-dir F:\\baseline\\MVREC\\ablation\\full_run_logs --mode train --poll-sec 300",
+            "full_runner_is_baseline_full_only": true,
+            "queue_running": true,
+            "queue_waits_before_remaining_runner": true,
+            "remaining_runs_without_metrics": [
+              "gate",
+              "load_only",
+              "lrc",
+              "plugin_skeleton",
+              "query_veil",
+              "refdev_only"
+            ],
+            "expected_remaining_runs": [
+              "gate",
+              "load_only",
+              "lrc",
+              "plugin_skeleton",
+              "query_veil",
+              "refdev_only"
+            ],
+            "live_status": "F:\\baseline\\MVREC\\ablation\\full_run_logs\\mvrec_full_live_status.json"
+          }
+        },
+        {
+          "name": "active direct runner is limited to baseline/full_mvrec",
+          "status": "pass",
+          "evidence": {
+            "status": "pass",
+            "full_runner_pids": [
+              16292
+            ],
+            "queue_runner_pids": [
+              44792
+            ],
+            "active_train_pids": [
+              25548
+            ],
+            "full_runner_command": "C:\\Python314\\python.exe tools\\run_mvrec_ablation_full.py --mvad-root F:\\baseline\\MVAD --mode train --keep-going --only baseline full_mvrec",
+            "queue_command": "C:\\Python314\\python.exe tools\\queue_mvrec_remaining.py --mvrec-root F:\\baseline\\MVREC --mvad-root F:\\baseline\\MVAD --output-dir F:\\baseline\\MVREC\\ablation\\full_run_logs --mode train --poll-sec 300",
+            "full_runner_is_baseline_full_only": true,
+            "queue_running": true,
+            "queue_waits_before_remaining_runner": true,
+            "remaining_runs_without_metrics": [
+              "gate",
+              "load_only",
+              "lrc",
+              "plugin_skeleton",
+              "query_veil",
+              "refdev_only"
+            ],
+            "expected_remaining_runs": [
+              "gate",
+              "load_only",
+              "lrc",
+              "plugin_skeleton",
+              "query_veil",
+              "refdev_only"
+            ],
+            "live_status": "F:\\baseline\\MVREC\\ablation\\full_run_logs\\mvrec_full_live_status.json"
+          }
+        }
+      ],
+      "status": "pass"
+    }
+  ]
+}

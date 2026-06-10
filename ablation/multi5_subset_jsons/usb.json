@@ -1,0 +1,1211 @@
+{
+  "meta": {
+    "prefix": "usb/",
+    "normal_class": "OK",
+    "pre_transform": false
+  },
+  "train": [
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0003/usb_0003_OK_C1_20231019140654.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0003/usb_0003_OK_C2_20231019140654.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0003/usb_0003_OK_C3_20231019140654.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0003/usb_0003_OK_C4_20231019140654.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0003/usb_0003_OK_C5_20231019140654.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0010/usb_0010_OK_C1_20231019142307.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0010/usb_0010_OK_C2_20231019142307.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0010/usb_0010_OK_C3_20231019142307.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0010/usb_0010_OK_C4_20231019142307.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0010/usb_0010_OK_C5_20231019142307.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0013/usb_0013_OK_C1_20231019142419.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0013/usb_0013_OK_C2_20231019142419.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0013/usb_0013_OK_C3_20231019142419.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0013/usb_0013_OK_C4_20231019142419.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0013/usb_0013_OK_C5_20231019142419.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0014/usb_0014_OK_C1_20231019142443.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0014/usb_0014_OK_C2_20231019142443.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0014/usb_0014_OK_C3_20231019142443.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0014/usb_0014_OK_C4_20231019142443.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0014/usb_0014_OK_C5_20231019142443.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0016/usb_0016_OK_C1_20231019142733.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0016/usb_0016_OK_C2_20231019142733.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0016/usb_0016_OK_C3_20231019142733.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0016/usb_0016_OK_C4_20231019142733.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0016/usb_0016_OK_C5_20231019142733.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0017/usb_0017_OK_C1_20231019142840.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0017/usb_0017_OK_C2_20231019142840.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0017/usb_0017_OK_C3_20231019142840.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0017/usb_0017_OK_C4_20231019142840.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0017/usb_0017_OK_C5_20231019142840.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0020/usb_0020_OK_C1_20231019143015.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0020/usb_0020_OK_C2_20231019143015.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0020/usb_0020_OK_C3_20231019143015.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0020/usb_0020_OK_C4_20231019143015.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0020/usb_0020_OK_C5_20231019143015.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0022/usb_0022_OK_C1_20231019143319.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0022/usb_0022_OK_C2_20231019143319.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0022/usb_0022_OK_C3_20231019143319.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0022/usb_0022_OK_C4_20231019143319.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0022/usb_0022_OK_C5_20231019143319.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0023/usb_0023_OK_C1_20231019143350.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0023/usb_0023_OK_C2_20231019143350.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0023/usb_0023_OK_C3_20231019143350.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0023/usb_0023_OK_C4_20231019143350.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0023/usb_0023_OK_C5_20231019143350.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0030/usb_0030_OK_C1_20231019143814.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0030/usb_0030_OK_C2_20231019143814.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0030/usb_0030_OK_C3_20231019143814.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0030/usb_0030_OK_C4_20231019143814.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0030/usb_0030_OK_C5_20231019143814.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0031/usb_0031_OK_C1_20231019143828.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0031/usb_0031_OK_C2_20231019143828.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0031/usb_0031_OK_C3_20231019143828.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0031/usb_0031_OK_C4_20231019143828.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0031/usb_0031_OK_C5_20231019143828.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0034/usb_0034_OK_C1_20231019144015.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0034/usb_0034_OK_C2_20231019144015.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0034/usb_0034_OK_C3_20231019144015.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0034/usb_0034_OK_C4_20231019144015.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0034/usb_0034_OK_C5_20231019144015.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0036/usb_0036_OK_C1_20231019144050.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0036/usb_0036_OK_C2_20231019144050.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0036/usb_0036_OK_C3_20231019144050.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0036/usb_0036_OK_C4_20231019144050.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0036/usb_0036_OK_C5_20231019144050.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0037/usb_0037_OK_C1_20231019144114.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0037/usb_0037_OK_C2_20231019144114.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0037/usb_0037_OK_C3_20231019144114.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0037/usb_0037_OK_C4_20231019144114.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0037/usb_0037_OK_C5_20231019144114.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0038/usb_0038_OK_C1_20231019144137.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0038/usb_0038_OK_C2_20231019144137.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0038/usb_0038_OK_C3_20231019144137.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0038/usb_0038_OK_C4_20231019144137.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0038/usb_0038_OK_C5_20231019144137.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0039/usb_0039_OK_C1_20231019144152.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0039/usb_0039_OK_C2_20231019144152.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0039/usb_0039_OK_C3_20231019144152.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0039/usb_0039_OK_C4_20231019144152.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0039/usb_0039_OK_C5_20231019144152.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0041/usb_0041_OK_C1_20231019144340.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0041/usb_0041_OK_C2_20231019144340.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0041/usb_0041_OK_C3_20231019144340.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0041/usb_0041_OK_C4_20231019144340.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0041/usb_0041_OK_C5_20231019144340.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0042/usb_0042_OK_C1_20231019144401.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0042/usb_0042_OK_C2_20231019144401.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0042/usb_0042_OK_C3_20231019144401.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0042/usb_0042_OK_C4_20231019144401.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0042/usb_0042_OK_C5_20231019144401.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0043/usb_0043_OK_C1_20231019144540.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0043/usb_0043_OK_C2_20231019144540.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0043/usb_0043_OK_C3_20231019144540.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0043/usb_0043_OK_C4_20231019144540.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0043/usb_0043_OK_C5_20231019144540.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0044/usb_0044_OK_C1_20231019144557.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0044/usb_0044_OK_C2_20231019144557.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0044/usb_0044_OK_C3_20231019144557.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0044/usb_0044_OK_C4_20231019144557.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0044/usb_0044_OK_C5_20231019144557.jpg",
+      "mask_path": null
+    }
+  ],
+  "test": [
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0001/usb_0001_OK_C1_20231019140537.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0001/usb_0001_OK_C2_20231019140537.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0001/usb_0001_OK_C3_20231019140537.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0001/usb_0001_OK_C4_20231019140537.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0001/usb_0001_OK_C5_20231019140537.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0002/usb_0002_OK_C1_20231019140559.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0002/usb_0002_OK_C2_20231019140559.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0002/usb_0002_OK_C3_20231019140559.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0002/usb_0002_OK_C4_20231019140559.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0002/usb_0002_OK_C5_20231019140559.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0005/usb_0005_OK_C1_20231019141438.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0005/usb_0005_OK_C2_20231019141438.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0005/usb_0005_OK_C3_20231019141438.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0005/usb_0005_OK_C4_20231019141438.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0005/usb_0005_OK_C5_20231019141438.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0006/usb_0006_OK_C1_20231019142019.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0006/usb_0006_OK_C2_20231019142019.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0006/usb_0006_OK_C3_20231019142019.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0006/usb_0006_OK_C4_20231019142019.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0006/usb_0006_OK_C5_20231019142019.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0007/usb_0007_OK_C1_20231019141932.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0007/usb_0007_OK_C2_20231019141932.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0007/usb_0007_OK_C3_20231019141932.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0007/usb_0007_OK_C4_20231019141932.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0007/usb_0007_OK_C5_20231019141932.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0008/usb_0008_OK_C1_20231019142103.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0008/usb_0008_OK_C2_20231019142103.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0008/usb_0008_OK_C3_20231019142103.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0008/usb_0008_OK_C4_20231019142103.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0008/usb_0008_OK_C5_20231019142103.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0009/usb_0009_OK_C1_20231019142129.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0009/usb_0009_OK_C2_20231019142129.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0009/usb_0009_OK_C3_20231019142129.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0009/usb_0009_OK_C4_20231019142129.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0009/usb_0009_OK_C5_20231019142129.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0011/usb_0011_OK_C1_20231019142327.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0011/usb_0011_OK_C2_20231019142327.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0011/usb_0011_OK_C3_20231019142327.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0011/usb_0011_OK_C4_20231019142327.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0011/usb_0011_OK_C5_20231019142327.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0012/usb_0012_OK_C1_20231019142348.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0012/usb_0012_OK_C2_20231019142348.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0012/usb_0012_OK_C3_20231019142348.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0012/usb_0012_OK_C4_20231019142348.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0012/usb_0012_OK_C5_20231019142348.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0015/usb_0015_OK_C1_20231019142536.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0015/usb_0015_OK_C2_20231019142536.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0015/usb_0015_OK_C3_20231019142536.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0015/usb_0015_OK_C4_20231019142536.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0015/usb_0015_OK_C5_20231019142536.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "BX",
+      "image_path": "NG/BX/S0001/usb_0001_NG_BX_C1_20231020105442.jpg",
+      "mask_path": "NG/BX/S0001/usb_0001_NG_BX_C1_20231020105442.png"
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "NG/BX/S0001/usb_0001_NG_BX_C2_20231020105442.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "BX",
+      "image_path": "NG/BX/S0001/usb_0001_NG_BX_C3_20231020105442.jpg",
+      "mask_path": "NG/BX/S0001/usb_0001_NG_BX_C3_20231020105442.png"
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "BX",
+      "image_path": "NG/BX/S0001/usb_0001_NG_BX_C4_20231020105442.jpg",
+      "mask_path": "NG/BX/S0001/usb_0001_NG_BX_C4_20231020105442.png"
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "BX",
+      "image_path": "NG/BX/S0001/usb_0001_NG_BX_C5_20231020105442.jpg",
+      "mask_path": "NG/BX/S0001/usb_0001_NG_BX_C5_20231020105442.png"
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "NG/HS/S0001/usb_0001_NG_HS_C1_20231020143641.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "NG/HS/S0001/usb_0001_NG_HS_C2_20231020143641.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "HS",
+      "image_path": "NG/HS/S0001/usb_0001_NG_HS_C3_20231020143641.jpg",
+      "mask_path": "NG/HS/S0001/usb_0001_NG_HS_C3_20231020143641.png"
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "NG/HS/S0001/usb_0001_NG_HS_C4_20231020143641.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "NG/HS/S0001/usb_0001_NG_HS_C5_20231020143641.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "QS",
+      "image_path": "NG/QS/S0001/usb_0001_NG_QS_C1_20231020134000.jpg",
+      "mask_path": "NG/QS/S0001/usb_0001_NG_QS_C1_20231020134000.png"
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "QS",
+      "image_path": "NG/QS/S0001/usb_0001_NG_QS_C2_20231020134000.jpg",
+      "mask_path": "NG/QS/S0001/usb_0001_NG_QS_C2_20231020134000.png"
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "QS",
+      "image_path": "NG/QS/S0001/usb_0001_NG_QS_C3_20231020134000.jpg",
+      "mask_path": "NG/QS/S0001/usb_0001_NG_QS_C3_20231020134000.png"
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "QS",
+      "image_path": "NG/QS/S0001/usb_0001_NG_QS_C4_20231020134000.jpg",
+      "mask_path": "NG/QS/S0001/usb_0001_NG_QS_C4_20231020134000.png"
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "QS",
+      "image_path": "NG/QS/S0001/usb_0001_NG_QS_C5_20231020134000.jpg",
+      "mask_path": "NG/QS/S0001/usb_0001_NG_QS_C5_20231020134000.png"
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "ZW",
+      "image_path": "NG/ZW/S0001/usb_0001_NG_ZW_C1_20231020154854.jpg",
+      "mask_path": "NG/ZW/S0001/usb_0001_NG_ZW_C1_20231020154854.png"
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "ZW",
+      "image_path": "NG/ZW/S0001/usb_0001_NG_ZW_C2_20231020154854.jpg",
+      "mask_path": "NG/ZW/S0001/usb_0001_NG_ZW_C2_20231020154854.png"
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "ZW",
+      "image_path": "NG/ZW/S0001/usb_0001_NG_ZW_C3_20231020154854.jpg",
+      "mask_path": "NG/ZW/S0001/usb_0001_NG_ZW_C3_20231020154854.png"
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "ZW",
+      "image_path": "NG/ZW/S0001/usb_0001_NG_ZW_C4_20231020154854.jpg",
+      "mask_path": "NG/ZW/S0001/usb_0001_NG_ZW_C4_20231020154854.png"
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "ZW",
+      "image_path": "NG/ZW/S0001/usb_0001_NG_ZW_C5_20231020154854.jpg",
+      "mask_path": "NG/ZW/S0001/usb_0001_NG_ZW_C5_20231020154854.png"
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "BX",
+      "image_path": "NG/BX/S0002/usb_0002_NG_BX_C1_20231020105458.jpg",
+      "mask_path": "NG/BX/S0002/usb_0002_NG_BX_C1_20231020105458.png"
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "NG/BX/S0002/usb_0002_NG_BX_C2_20231020105458.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "BX",
+      "image_path": "NG/BX/S0002/usb_0002_NG_BX_C3_20231020105458.jpg",
+      "mask_path": "NG/BX/S0002/usb_0002_NG_BX_C3_20231020105458.png"
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "BX",
+      "image_path": "NG/BX/S0002/usb_0002_NG_BX_C4_20231020105458.jpg",
+      "mask_path": "NG/BX/S0002/usb_0002_NG_BX_C4_20231020105458.png"
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "BX",
+      "image_path": "NG/BX/S0002/usb_0002_NG_BX_C5_20231020105458.jpg",
+      "mask_path": "NG/BX/S0002/usb_0002_NG_BX_C5_20231020105458.png"
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "NG/HS/S0002/usb_0002_NG_HS_C1_20231020143720.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "NG/HS/S0002/usb_0002_NG_HS_C2_20231020143720.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "NG/HS/S0002/usb_0002_NG_HS_C3_20231020143720.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "HS",
+      "image_path": "NG/HS/S0002/usb_0002_NG_HS_C4_20231020143720.jpg",
+      "mask_path": "NG/HS/S0002/usb_0002_NG_HS_C4_20231020143720.png"
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "NG/HS/S0002/usb_0002_NG_HS_C5_20231020143720.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "NG/QS/S0002/usb_0002_NG_QS_C1_20231020134010.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "NG/QS/S0002/usb_0002_NG_QS_C2_20231020134010.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "QS",
+      "image_path": "NG/QS/S0002/usb_0002_NG_QS_C3_20231020134010.jpg",
+      "mask_path": "NG/QS/S0002/usb_0002_NG_QS_C3_20231020134010.png"
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "QS",
+      "image_path": "NG/QS/S0002/usb_0002_NG_QS_C4_20231020134010.jpg",
+      "mask_path": "NG/QS/S0002/usb_0002_NG_QS_C4_20231020134010.png"
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "NG/QS/S0002/usb_0002_NG_QS_C5_20231020134010.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "NG/ZW/S0002/usb_0002_NG_ZW_C1_20231020154922.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "NG/ZW/S0002/usb_0002_NG_ZW_C2_20231020154922.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "NG/ZW/S0002/usb_0002_NG_ZW_C3_20231020154922.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "ZW",
+      "image_path": "NG/ZW/S0002/usb_0002_NG_ZW_C4_20231020154922.jpg",
+      "mask_path": "NG/ZW/S0002/usb_0002_NG_ZW_C4_20231020154922.png"
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "NG/ZW/S0002/usb_0002_NG_ZW_C5_20231020154922.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "NG/BX/S0003/usb_0003_NG_BX_C1_20231020105517.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "OK",
+      "image_path": "NG/BX/S0003/usb_0003_NG_BX_C2_20231020105517.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "BX",
+      "image_path": "NG/BX/S0003/usb_0003_NG_BX_C3_20231020105517.jpg",
+      "mask_path": "NG/BX/S0003/usb_0003_NG_BX_C3_20231020105517.png"
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "BX",
+      "image_path": "NG/BX/S0003/usb_0003_NG_BX_C4_20231020105517.jpg",
+      "mask_path": "NG/BX/S0003/usb_0003_NG_BX_C4_20231020105517.png"
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "BX",
+      "image_path": "NG/BX/S0003/usb_0003_NG_BX_C5_20231020105517.jpg",
+      "mask_path": "NG/BX/S0003/usb_0003_NG_BX_C5_20231020105517.png"
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "HS",
+      "image_path": "NG/HS/S0003/usb_0003_NG_HS_C1_20231020143807.jpg",
+      "mask_path": "NG/HS/S0003/usb_0003_NG_HS_C1_20231020143807.png"
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "HS",
+      "image_path": "NG/HS/S0003/usb_0003_NG_HS_C2_20231020143807.jpg",
+      "mask_path": "NG/HS/S0003/usb_0003_NG_HS_C2_20231020143807.png"
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "HS",
+      "image_path": "NG/HS/S0003/usb_0003_NG_HS_C3_20231020143807.jpg",
+      "mask_path": "NG/HS/S0003/usb_0003_NG_HS_C3_20231020143807.png"
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "HS",
+      "image_path": "NG/HS/S0003/usb_0003_NG_HS_C4_20231020143807.jpg",
+      "mask_path": "NG/HS/S0003/usb_0003_NG_HS_C4_20231020143807.png"
+    },
+    {
+      "category": "usb",
+      "anomaly_class": "HS",
+      "image_path": "NG/HS/S0003/usb_0003_NG_HS_C5_20231020143807.jpg",
+      "mask_path": "NG/HS/S0003/usb_0003_NG_HS_C5_20231020143807.png"
+    }
+  ]
+}

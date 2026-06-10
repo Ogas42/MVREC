@@ -1,0 +1,856 @@
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+06/10 06:03:50 AM - ==> Logging on master GPU: 0
+06/10 06:03:50 AM - ==> Running Trainer: MVADTrainer
+06/10 06:03:50 AM - ==> Using GPU: [0] for Training
+06/10 06:03:50 AM - ==> Building model
+06/10 06:03:50 AM - Loaded  from checkpoint 'model/pretrain/resnet34-43635321.pth'
+06/10 06:03:55 AM - 
+------------------------------------ MVREC_MVAD ------------------------------------
+| module                                    | #parameters or shape   | #flops   |
+|:------------------------------------------|:-----------------------|:---------|
+| model                                     | 18.41M                 | 45.1G    |
+| net_t                                     | 8.17M                  | 19.775G  |
+| net_t.conv1                               | 9.408K                 | 0.771G   |
+| net_t.conv1.weight                        | (64, 3, 7, 7)          |          |
+| net_t.bn1                                 | 0.128K                 | 10.486M  |
+| net_t.bn1.weight                          | (64,)                  |          |
+| net_t.bn1.bias                            | (64,)                  |          |
+| net_t.layer1                              | 0.222M                 | 4.546G   |
+| net_t.layer1.0                            | 73.984K                | 1.515G   |
+| net_t.layer1.0.conv1                      | 36.864K                | 0.755G   |
+| net_t.layer1.0.conv1.weight               | (64, 64, 3, 3)         |          |
+| net_t.layer1.0.bn1                        | 0.128K                 | 2.621M   |
+| net_t.layer1.0.bn1.weight                 | (64,)                  |          |
+| net_t.layer1.0.bn1.bias                   | (64,)                  |          |
+| net_t.layer1.0.conv2                      | 36.864K                | 0.755G   |
+| net_t.layer1.0.conv2.weight               | (64, 64, 3, 3)         |          |
+| net_t.layer1.0.bn2                        | 0.128K                 | 2.621M   |
+| net_t.layer1.0.bn2.weight                 | (64,)                  |          |
+| net_t.layer1.0.bn2.bias                   | (64,)                  |          |
+| net_t.layer1.1                            | 73.984K                | 1.515G   |
+| net_t.layer1.1.conv1                      | 36.864K                | 0.755G   |
+| net_t.layer1.1.conv1.weight               | (64, 64, 3, 3)         |          |
+| net_t.layer1.1.bn1                        | 0.128K                 | 2.621M   |
+| net_t.layer1.1.bn1.weight                 | (64,)                  |          |
+| net_t.layer1.1.bn1.bias                   | (64,)                  |          |
+| net_t.layer1.1.conv2                      | 36.864K                | 0.755G   |
+| net_t.layer1.1.conv2.weight               | (64, 64, 3, 3)         |          |
+| net_t.layer1.1.bn2                        | 0.128K                 | 2.621M   |
+| net_t.layer1.1.bn2.weight                 | (64,)                  |          |
+| net_t.layer1.1.bn2.bias                   | (64,)                  |          |
+| net_t.layer1.2                            | 73.984K                | 1.515G   |
+| net_t.layer1.2.conv1                      | 36.864K                | 0.755G   |
+| net_t.layer1.2.conv1.weight               | (64, 64, 3, 3)         |          |
+| net_t.layer1.2.bn1                        | 0.128K                 | 2.621M   |
+| net_t.layer1.2.bn1.weight                 | (64,)                  |          |
+| net_t.layer1.2.bn1.bias                   | (64,)                  |          |
+| net_t.layer1.2.conv2                      | 36.864K                | 0.755G   |
+| net_t.layer1.2.conv2.weight               | (64, 64, 3, 3)         |          |
+| net_t.layer1.2.bn2                        | 0.128K                 | 2.621M   |
+| net_t.layer1.2.bn2.weight                 | (64,)                  |          |
+| net_t.layer1.2.bn2.bias                   | (64,)                  |          |
+| net_t.layer2                              | 1.116M                 | 5.716G   |
+| net_t.layer2.0                            | 0.23M                  | 1.178G   |
+| net_t.layer2.0.conv1                      | 73.728K                | 0.377G   |
+| net_t.layer2.0.conv1.weight               | (128, 64, 3, 3)        |          |
+| net_t.layer2.0.bn1                        | 0.256K                 | 1.311M   |
+| net_t.layer2.0.bn1.weight                 | (128,)                 |          |
+| net_t.layer2.0.bn1.bias                   | (128,)                 |          |
+| net_t.layer2.0.conv2                      | 0.147M                 | 0.755G   |
+| net_t.layer2.0.conv2.weight               | (128, 128, 3, 3)       |          |
+| net_t.layer2.0.bn2                        | 0.256K                 | 1.311M   |
+| net_t.layer2.0.bn2.weight                 | (128,)                 |          |
+| net_t.layer2.0.bn2.bias                   | (128,)                 |          |
+| net_t.layer2.0.downsample                 | 8.448K                 | 43.254M  |
+| net_t.layer2.0.downsample.0               | 8.192K                 | 41.943M  |
+| net_t.layer2.0.downsample.1               | 0.256K                 | 1.311M   |
+| net_t.layer2.1                            | 0.295M                 | 1.513G   |
+| net_t.layer2.1.conv1                      | 0.147M                 | 0.755G   |
+| net_t.layer2.1.conv1.weight               | (128, 128, 3, 3)       |          |
+| net_t.layer2.1.bn1                        | 0.256K                 | 1.311M   |
+| net_t.layer2.1.bn1.weight                 | (128,)                 |          |
+| net_t.layer2.1.bn1.bias                   | (128,)                 |          |
+| net_t.layer2.1.conv2                      | 0.147M                 | 0.755G   |
+| net_t.layer2.1.conv2.weight               | (128, 128, 3, 3)       |          |
+| net_t.layer2.1.bn2                        | 0.256K                 | 1.311M   |
+| net_t.layer2.1.bn2.weight                 | (128,)                 |          |
+| net_t.layer2.1.bn2.bias                   | (128,)                 |          |
+| net_t.layer2.2                            | 0.295M                 | 1.513G   |
+| net_t.layer2.2.conv1                      | 0.147M                 | 0.755G   |
+| net_t.layer2.2.conv1.weight               | (128, 128, 3, 3)       |          |
+| net_t.layer2.2.bn1                        | 0.256K                 | 1.311M   |
+| net_t.layer2.2.bn1.weight                 | (128,)                 |          |
+| net_t.layer2.2.bn1.bias                   | (128,)                 |          |
+| net_t.layer2.2.conv2                      | 0.147M                 | 0.755G   |
+| net_t.layer2.2.conv2.weight               | (128, 128, 3, 3)       |          |
+| net_t.layer2.2.bn2                        | 0.256K                 | 1.311M   |
+| net_t.layer2.2.bn2.weight                 | (128,)                 |          |
+| net_t.layer2.2.bn2.bias                   | (128,)                 |          |
+| net_t.layer2.3                            | 0.295M                 | 1.513G   |
+| net_t.layer2.3.conv1                      | 0.147M                 | 0.755G   |
+| net_t.layer2.3.conv1.weight               | (128, 128, 3, 3)       |          |
+| net_t.layer2.3.bn1                        | 0.256K                 | 1.311M   |
+| net_t.layer2.3.bn1.weight                 | (128,)                 |          |
+| net_t.layer2.3.bn1.bias                   | (128,)                 |          |
+| net_t.layer2.3.conv2                      | 0.147M                 | 0.755G   |
+| net_t.layer2.3.conv2.weight               | (128, 128, 3, 3)       |          |
+| net_t.layer2.3.bn2                        | 0.256K                 | 1.311M   |
+| net_t.layer2.3.bn2.weight                 | (128,)                 |          |
+| net_t.layer2.3.bn2.bias                   | (128,)                 |          |
+| net_t.layer3                              | 6.822M                 | 8.733G   |
+| net_t.layer3.0                            | 0.919M                 | 1.176G   |
+| net_t.layer3.0.conv1                      | 0.295M                 | 0.377G   |
+| net_t.layer3.0.conv1.weight               | (256, 128, 3, 3)       |          |
+| net_t.layer3.0.bn1                        | 0.512K                 | 0.655M   |
+| net_t.layer3.0.bn1.weight                 | (256,)                 |          |
+| net_t.layer3.0.bn1.bias                   | (256,)                 |          |
+| net_t.layer3.0.conv2                      | 0.59M                  | 0.755G   |
+| net_t.layer3.0.conv2.weight               | (256, 256, 3, 3)       |          |
+| net_t.layer3.0.bn2                        | 0.512K                 | 0.655M   |
+| net_t.layer3.0.bn2.weight                 | (256,)                 |          |
+| net_t.layer3.0.bn2.bias                   | (256,)                 |          |
+| net_t.layer3.0.downsample                 | 33.28K                 | 42.598M  |
+| net_t.layer3.0.downsample.0               | 32.768K                | 41.943M  |
+| net_t.layer3.0.downsample.1               | 0.512K                 | 0.655M   |
+| net_t.layer3.1                            | 1.181M                 | 1.511G   |
+| net_t.layer3.1.conv1                      | 0.59M                  | 0.755G   |
+| net_t.layer3.1.conv1.weight               | (256, 256, 3, 3)       |          |
+| net_t.layer3.1.bn1                        | 0.512K                 | 0.655M   |
+| net_t.layer3.1.bn1.weight                 | (256,)                 |          |
+| net_t.layer3.1.bn1.bias                   | (256,)                 |          |
+| net_t.layer3.1.conv2                      | 0.59M                  | 0.755G   |
+| net_t.layer3.1.conv2.weight               | (256, 256, 3, 3)       |          |
+| net_t.layer3.1.bn2                        | 0.512K                 | 0.655M   |
+| net_t.layer3.1.bn2.weight                 | (256,)                 |          |
+| net_t.layer3.1.bn2.bias                   | (256,)                 |          |
+| net_t.layer3.2                            | 1.181M                 | 1.511G   |
+| net_t.layer3.2.conv1                      | 0.59M                  | 0.755G   |
+| net_t.layer3.2.conv1.weight               | (256, 256, 3, 3)       |          |
+| net_t.layer3.2.bn1                        | 0.512K                 | 0.655M   |
+| net_t.layer3.2.bn1.weight                 | (256,)                 |          |
+| net_t.layer3.2.bn1.bias                   | (256,)                 |          |
+| net_t.layer3.2.conv2                      | 0.59M                  | 0.755G   |
+| net_t.layer3.2.conv2.weight               | (256, 256, 3, 3)       |          |
+| net_t.layer3.2.bn2                        | 0.512K                 | 0.655M   |
+| net_t.layer3.2.bn2.weight                 | (256,)                 |          |
+| net_t.layer3.2.bn2.bias                   | (256,)                 |          |
+| net_t.layer3.3                            | 1.181M                 | 1.511G   |
+| net_t.layer3.3.conv1                      | 0.59M                  | 0.755G   |
+| net_t.layer3.3.conv1.weight               | (256, 256, 3, 3)       |          |
+| net_t.layer3.3.bn1                        | 0.512K                 | 0.655M   |
+| net_t.layer3.3.bn1.weight                 | (256,)                 |          |
+| net_t.layer3.3.bn1.bias                   | (256,)                 |          |
+| net_t.layer3.3.conv2                      | 0.59M                  | 0.755G   |
+| net_t.layer3.3.conv2.weight               | (256, 256, 3, 3)       |          |
+| net_t.layer3.3.bn2                        | 0.512K                 | 0.655M   |
+| net_t.layer3.3.bn2.weight                 | (256,)                 |          |
+| net_t.layer3.3.bn2.bias                   | (256,)                 |          |
+| net_t.layer3.4                            | 1.181M                 | 1.511G   |
+| net_t.layer3.4.conv1                      | 0.59M                  | 0.755G   |
+| net_t.layer3.4.conv1.weight               | (256, 256, 3, 3)       |          |
+| net_t.layer3.4.bn1                        | 0.512K                 | 0.655M   |
+| net_t.layer3.4.bn1.weight                 | (256,)                 |          |
+| net_t.layer3.4.bn1.bias                   | (256,)                 |          |
+| net_t.layer3.4.conv2                      | 0.59M                  | 0.755G   |
+| net_t.layer3.4.conv2.weight               | (256, 256, 3, 3)       |          |
+| net_t.layer3.4.bn2                        | 0.512K                 | 0.655M   |
+| net_t.layer3.4.bn2.weight                 | (256,)                 |          |
+| net_t.layer3.4.bn2.bias                   | (256,)                 |          |
+| net_t.layer3.5                            | 1.181M                 | 1.511G   |
+| net_t.layer3.5.conv1                      | 0.59M                  | 0.755G   |
+| net_t.layer3.5.conv1.weight               | (256, 256, 3, 3)       |          |
+| net_t.layer3.5.bn1                        | 0.512K                 | 0.655M   |
+| net_t.layer3.5.bn1.weight                 | (256,)                 |          |
+| net_t.layer3.5.bn1.bias                   | (256,)                 |          |
+| net_t.layer3.5.conv2                      | 0.59M                  | 0.755G   |
+| net_t.layer3.5.conv2.weight               | (256, 256, 3, 3)       |          |
+| net_t.layer3.5.bn2                        | 0.512K                 | 0.655M   |
+| net_t.layer3.5.bn2.weight                 | (256,)                 |          |
+| net_t.layer3.5.bn2.bias                   | (256,)                 |          |
+| mff_oce                                   | 4.469M                 | 6.903G   |
+| mff_oce.bn_layer                          | 0.94M                  | 0.332G   |
+| mff_oce.bn_layer.0                        | 0.379M                 | 0.153G   |
+| mff_oce.bn_layer.0.conv1                  | 32.768K                | 41.943M  |
+| mff_oce.bn_layer.0.conv1.weight           | (128, 256, 1, 1)       |          |
+| mff_oce.bn_layer.0.bn1                    | 0.256K                 | 0.328M   |
+| mff_oce.bn_layer.0.bn1.weight             | (128,)                 |          |
+| mff_oce.bn_layer.0.bn1.bias               | (128,)                 |          |
+| mff_oce.bn_layer.0.conv2                  | 0.147M                 | 47.186M  |
+| mff_oce.bn_layer.0.conv2.weight           | (128, 128, 3, 3)       |          |
+| mff_oce.bn_layer.0.bn2                    | 0.256K                 | 81.92K   |
+| mff_oce.bn_layer.0.bn2.weight             | (128,)                 |          |
+| mff_oce.bn_layer.0.bn2.bias               | (128,)                 |          |
+| mff_oce.bn_layer.0.conv3                  | 65.536K                | 20.972M  |
+| mff_oce.bn_layer.0.conv3.weight           | (512, 128, 1, 1)       |          |
+| mff_oce.bn_layer.0.bn3                    | 1.024K                 | 0.328M   |
+| mff_oce.bn_layer.0.bn3.weight             | (512,)                 |          |
+| mff_oce.bn_layer.0.bn3.bias               | (512,)                 |          |
+| mff_oce.bn_layer.0.downsample             | 0.132M                 | 42.271M  |
+| mff_oce.bn_layer.0.downsample.0           | 0.131M                 | 41.943M  |
+| mff_oce.bn_layer.0.downsample.1           | 1.024K                 | 0.328M   |
+| mff_oce.bn_layer.1                        | 0.28M                  | 89.62M   |
+| mff_oce.bn_layer.1.conv1                  | 65.536K                | 20.972M  |
+| mff_oce.bn_layer.1.conv1.weight           | (128, 512, 1, 1)       |          |
+| mff_oce.bn_layer.1.bn1                    | 0.256K                 | 81.92K   |
+| mff_oce.bn_layer.1.bn1.weight             | (128,)                 |          |
+| mff_oce.bn_layer.1.bn1.bias               | (128,)                 |          |
+| mff_oce.bn_layer.1.conv2                  | 0.147M                 | 47.186M  |
+| mff_oce.bn_layer.1.conv2.weight           | (128, 128, 3, 3)       |          |
+| mff_oce.bn_layer.1.bn2                    | 0.256K                 | 81.92K   |
+| mff_oce.bn_layer.1.bn2.weight             | (128,)                 |          |
+| mff_oce.bn_layer.1.bn2.bias               | (128,)                 |          |
+| mff_oce.bn_layer.1.conv3                  | 65.536K                | 20.972M  |
+| mff_oce.bn_layer.1.conv3.weight           | (512, 128, 1, 1)       |          |
+| mff_oce.bn_layer.1.bn3                    | 1.024K                 | 0.328M   |
+| mff_oce.bn_layer.1.bn3.weight             | (512,)                 |          |
+| mff_oce.bn_layer.1.bn3.bias               | (512,)                 |          |
+| mff_oce.bn_layer.2                        | 0.28M                  | 89.62M   |
+| mff_oce.bn_layer.2.conv1                  | 65.536K                | 20.972M  |
+| mff_oce.bn_layer.2.conv1.weight           | (128, 512, 1, 1)       |          |
+| mff_oce.bn_layer.2.bn1                    | 0.256K                 | 81.92K   |
+| mff_oce.bn_layer.2.bn1.weight             | (128,)                 |          |
+| mff_oce.bn_layer.2.bn1.bias               | (128,)                 |          |
+| mff_oce.bn_layer.2.conv2                  | 0.147M                 | 47.186M  |
+| mff_oce.bn_layer.2.conv2.weight           | (128, 128, 3, 3)       |          |
+| mff_oce.bn_layer.2.bn2                    | 0.256K                 | 81.92K   |
+| mff_oce.bn_layer.2.bn2.weight             | (128,)                 |          |
+| mff_oce.bn_layer.2.bn2.bias               | (128,)                 |          |
+| mff_oce.bn_layer.2.conv3                  | 65.536K                | 20.972M  |
+| mff_oce.bn_layer.2.conv3.weight           | (512, 128, 1, 1)       |          |
+| mff_oce.bn_layer.2.bn3                    | 1.024K                 | 0.328M   |
+| mff_oce.bn_layer.2.bn3.weight             | (512,)                 |          |
+| mff_oce.bn_layer.2.bn3.bias               | (512,)                 |          |
+| mff_oce.conv1                             | 73.728K                | 0.377G   |
+| mff_oce.conv1.weight                      | (128, 64, 3, 3)        |          |
+| mff_oce.bn1                               | 0.256K                 | 1.311M   |
+| mff_oce.bn1.weight                        | (128,)                 |          |
+| mff_oce.bn1.bias                          | (128,)                 |          |
+| mff_oce.conv2                             | 0.295M                 | 0.377G   |
+| mff_oce.conv2.weight                      | (256, 128, 3, 3)       |          |
+| mff_oce.bn2                               | 0.512K                 | 0.655M   |
+| mff_oce.bn2.weight                        | (256,)                 |          |
+| mff_oce.bn2.bias                          | (256,)                 |          |
+| mff_oce.conv21                            | 16.512K                | 83.886M  |
+| mff_oce.conv21.weight                     | (128, 128, 1, 1)       |          |
+| mff_oce.conv21.bias                       | (128,)                 |          |
+| mff_oce.bn21                              | 0.256K                 | 1.311M   |
+| mff_oce.bn21.weight                       | (128,)                 |          |
+| mff_oce.bn21.bias                         | (128,)                 |          |
+| mff_oce.conv31                            | 65.792K                | 83.886M  |
+| mff_oce.conv31.weight                     | (256, 256, 1, 1)       |          |
+| mff_oce.conv31.bias                       | (256,)                 |          |
+| mff_oce.bn31                              | 0.512K                 | 0.655M   |
+| mff_oce.bn31.weight                       | (256,)                 |          |
+| mff_oce.bn31.bias                         | (256,)                 |          |
+| mff_oce.convf                             | 65.792K                | 83.886M  |
+| mff_oce.convf.weight                      | (256, 256, 1, 1)       |          |
+| mff_oce.convf.bias                        | (256,)                 |          |
+| mff_oce.bnf                               | 0.512K                 | 0.655M   |
+| mff_oce.bnf.weight                        | (256,)                 |          |
+| mff_oce.bnf.bias                          | (256,)                 |          |
+| mff_oce.mvas0                             | 8.657K                 | 0.367G   |
+| mff_oce.mvas0.query_veil                  | 4.288K                 | 4.641M   |
+| mff_oce.mvas0.query_veil.norm             | 0.128K                 | 0.627M   |
+| mff_oce.mvas0.query_veil.norm.weight      | (64,)                  |          |
+| mff_oce.mvas0.query_veil.norm.bias        | (64,)                  |          |
+| mff_oce.mvas0.query_veil.q_proj           | 4.16K                  | 4.014M   |
+| mff_oce.mvas0.query_veil.q_proj.weight    | (64, 64)               |          |
+| mff_oce.mvas0.query_veil.q_proj.bias      | (64,)                  |          |
+| mff_oce.mvas0.evidence_gate.mlp           | 81                     | 62.72K   |
+| mff_oce.mvas0.evidence_gate.mlp.0         | 64                     | 47.04K   |
+| mff_oce.mvas0.evidence_gate.mlp.0.weight  | (16, 3)                |          |
+| mff_oce.mvas0.evidence_gate.mlp.0.bias    | (16,)                  |          |
+| mff_oce.mvas0.evidence_gate.mlp.2         | 17                     | 15.68K   |
+| mff_oce.mvas0.evidence_gate.mlp.2.weight  | (1, 16)                |          |
+| mff_oce.mvas0.evidence_gate.mlp.2.bias    | (1,)                   |          |
+| mff_oce.mvas0.key_norm                    | 0.128K                 |          |
+| mff_oce.mvas0.key_norm.weight             | (64,)                  |          |
+| mff_oce.mvas0.key_norm.bias               | (64,)                  |          |
+| mff_oce.mvas0.key_proj                    | 4.16K                  |          |
+| mff_oce.mvas0.key_proj.weight             | (64, 64)               |          |
+| mff_oce.mvas0.key_proj.bias               | (64,)                  |          |
+| mff_oce.mvas0.selector                    |                        | 49.172M  |
+| mff_oce.norm01                            | 0.128K                 | 6.554M   |
+| mff_oce.norm01.weight                     | (64,)                  |          |
+| mff_oce.norm01.bias                       | (64,)                  |          |
+| mff_oce.mlp0                              | 33.088K                | 0.671G   |
+| mff_oce.mlp0.0                            | 16.64K                 | 0.336G   |
+| mff_oce.mlp0.0.weight                     | (256, 64)              |          |
+| mff_oce.mlp0.0.bias                       | (256,)                 |          |
+| mff_oce.mlp0.3                            | 16.448K                | 0.336G   |
+| mff_oce.mlp0.3.weight                     | (64, 256)              |          |
+| mff_oce.mlp0.3.bias                       | (64,)                  |          |
+| mff_oce.norm02                            | 0.128K                 | 6.554M   |
+| mff_oce.norm02.weight                     | (64,)                  |          |
+| mff_oce.norm02.bias                       | (64,)                  |          |
+| mff_oce.mvas1                             | 33.617K                | 0.13G    |
+| mff_oce.mvas1.query_veil                  | 16.768K                | 7.154M   |
+| mff_oce.mvas1.query_veil.norm             | 0.256K                 | 0.518M   |
+| mff_oce.mvas1.query_veil.norm.weight      | (128,)                 |          |
+| mff_oce.mvas1.query_veil.norm.bias        | (128,)                 |          |
+| mff_oce.mvas1.query_veil.q_proj           | 16.512K                | 6.636M   |
+| mff_oce.mvas1.query_veil.q_proj.weight    | (128, 128)             |          |
+| mff_oce.mvas1.query_veil.q_proj.bias      | (128,)                 |          |
+| mff_oce.mvas1.evidence_gate.mlp           | 81                     | 25.92K   |
+| mff_oce.mvas1.evidence_gate.mlp.0         | 64                     | 19.44K   |
+| mff_oce.mvas1.evidence_gate.mlp.0.weight  | (16, 3)                |          |
+| mff_oce.mvas1.evidence_gate.mlp.0.bias    | (16,)                  |          |
+| mff_oce.mvas1.evidence_gate.mlp.2         | 17                     | 6.48K    |
+| mff_oce.mvas1.evidence_gate.mlp.2.weight  | (1, 16)                |          |
+| mff_oce.mvas1.evidence_gate.mlp.2.bias    | (1,)                   |          |
+| mff_oce.mvas1.key_norm                    | 0.256K                 |          |
+| mff_oce.mvas1.key_norm.weight             | (128,)                 |          |
+| mff_oce.mvas1.key_norm.bias               | (128,)                 |          |
+| mff_oce.mvas1.key_proj                    | 16.512K                |          |
+| mff_oce.mvas1.key_proj.weight             | (128, 128)             |          |
+| mff_oce.mvas1.key_proj.bias               | (128,)                 |          |
+| mff_oce.mvas1.selector                    |                        | 16.796M  |
+| mff_oce.norm11                            | 0.256K                 | 3.277M   |
+| mff_oce.norm11.weight                     | (128,)                 |          |
+| mff_oce.norm11.bias                       | (128,)                 |          |
+| mff_oce.mlp1                              | 0.132M                 | 0.671G   |
+| mff_oce.mlp1.0                            | 66.048K                | 0.336G   |
+| mff_oce.mlp1.0.weight                     | (512, 128)             |          |
+| mff_oce.mlp1.0.bias                       | (512,)                 |          |
+| mff_oce.mlp1.3                            | 65.664K                | 0.336G   |
+| mff_oce.mlp1.3.weight                     | (128, 512)             |          |
+| mff_oce.mlp1.3.bias                       | (128,)                 |          |
+| mff_oce.norm12                            | 0.256K                 | 3.277M   |
+| mff_oce.norm12.weight                     | (128,)                 |          |
+| mff_oce.norm12.bias                       | (128,)                 |          |
+| mff_oce.mvas11                            | 33.617K                | 0.13G    |
+| mff_oce.mvas11.query_veil                 | 16.768K                | 7.154M   |
+| mff_oce.mvas11.query_veil.norm            | 0.256K                 | 0.518M   |
+| mff_oce.mvas11.query_veil.norm.weight     | (128,)                 |          |
+| mff_oce.mvas11.query_veil.norm.bias       | (128,)                 |          |
+| mff_oce.mvas11.query_veil.q_proj          | 16.512K                | 6.636M   |
+| mff_oce.mvas11.query_veil.q_proj.weight   | (128, 128)             |          |
+| mff_oce.mvas11.query_veil.q_proj.bias     | (128,)                 |          |
+| mff_oce.mvas11.evidence_gate.mlp          | 81                     | 25.92K   |
+| mff_oce.mvas11.evidence_gate.mlp.0        | 64                     | 19.44K   |
+| mff_oce.mvas11.evidence_gate.mlp.0.weight | (16, 3)                |          |
+| mff_oce.mvas11.evidence_gate.mlp.0.bias   | (16,)                  |          |
+| mff_oce.mvas11.evidence_gate.mlp.2        | 17                     | 6.48K    |
+| mff_oce.mvas11.evidence_gate.mlp.2.weight | (1, 16)                |          |
+| mff_oce.mvas11.evidence_gate.mlp.2.bias   | (1,)                   |          |
+| mff_oce.mvas11.key_norm                   | 0.256K                 |          |
+| mff_oce.mvas11.key_norm.weight            | (128,)                 |          |
+| mff_oce.mvas11.key_norm.bias              | (128,)                 |          |
+| mff_oce.mvas11.key_proj                   | 16.512K                |          |
+| mff_oce.mvas11.key_proj.weight            | (128, 128)             |          |
+| mff_oce.mvas11.key_proj.bias              | (128,)                 |          |
+| mff_oce.mvas11.selector                   |                        | 16.796M  |
+| mff_oce.norm111                           | 0.256K                 | 3.277M   |
+| mff_oce.norm111.weight                    | (128,)                 |          |
+| mff_oce.norm111.bias                      | (128,)                 |          |
+| mff_oce.mlp11                             | 0.132M                 | 0.671G   |
+| mff_oce.mlp11.0                           | 66.048K                | 0.336G   |
+| mff_oce.mlp11.0.weight                    | (512, 128)             |          |
+| mff_oce.mlp11.0.bias                      | (512,)                 |          |
+| mff_oce.mlp11.3                           | 65.664K                | 0.336G   |
+| mff_oce.mlp11.3.weight                    | (128, 512)             |          |
+| mff_oce.mlp11.3.bias                      | (128,)                 |          |
+| mff_oce.norm121                           | 0.256K                 | 3.277M   |
+| mff_oce.norm121.weight                    | (128,)                 |          |
+| mff_oce.norm121.bias                      | (128,)                 |          |
+| mff_oce.mvas2                             | 0.133M                 | 48.764M  |
+| mff_oce.mvas2.query_veil                  | 66.304K                | 12.257M  |
+| mff_oce.mvas2.query_veil.norm             | 0.512K                 | 0.461M   |
+| mff_oce.mvas2.query_veil.norm.weight      | (256,)                 |          |
+| mff_oce.mvas2.query_veil.norm.bias        | (256,)                 |          |
+| mff_oce.mvas2.query_veil.q_proj           | 65.792K                | 11.796M  |
+| mff_oce.mvas2.query_veil.q_proj.weight    | (256, 256)             |          |
+| mff_oce.mvas2.query_veil.q_proj.bias      | (256,)                 |          |
+| mff_oce.mvas2.evidence_gate.mlp           | 81                     | 11.52K   |
+| mff_oce.mvas2.evidence_gate.mlp.0         | 64                     | 8.64K    |
+| mff_oce.mvas2.evidence_gate.mlp.0.weight  | (16, 3)                |          |
+| mff_oce.mvas2.evidence_gate.mlp.0.bias    | (16,)                  |          |
+| mff_oce.mvas2.evidence_gate.mlp.2         | 17                     | 2.88K    |
+| mff_oce.mvas2.evidence_gate.mlp.2.weight  | (1, 16)                |          |
+| mff_oce.mvas2.evidence_gate.mlp.2.bias    | (1,)                   |          |
+| mff_oce.mvas2.key_norm                    | 0.512K                 |          |
+| mff_oce.mvas2.key_norm.weight             | (256,)                 |          |
+| mff_oce.mvas2.key_norm.bias               | (256,)                 |          |
+| mff_oce.mvas2.key_proj                    | 65.792K                |          |
+| mff_oce.mvas2.key_proj.weight             | (256, 256)             |          |
+| mff_oce.mvas2.key_proj.bias               | (256,)                 |          |
+| mff_oce.mvas2.selector                    |                        | 6.636M   |
+| mff_oce.norm21                            | 0.512K                 | 1.638M   |
+| mff_oce.norm21.weight                     | (256,)                 |          |
+| mff_oce.norm21.bias                       | (256,)                 |          |
+| mff_oce.mlp2                              | 0.526M                 | 0.671G   |
+| mff_oce.mlp2.0                            | 0.263M                 | 0.336G   |
+| mff_oce.mlp2.0.weight                     | (1024, 256)            |          |
+| mff_oce.mlp2.0.bias                       | (1024,)                |          |
+| mff_oce.mlp2.3                            | 0.262M                 | 0.336G   |
+| mff_oce.mlp2.3.weight                     | (256, 1024)            |          |
+| mff_oce.mlp2.3.bias                       | (256,)                 |          |
+| mff_oce.norm22                            | 0.512K                 | 1.638M   |
+| mff_oce.norm22.weight                     | (256,)                 |          |
+| mff_oce.norm22.bias                       | (256,)                 |          |
+| mff_oce.mvas21                            | 0.133M                 | 48.764M  |
+| mff_oce.mvas21.query_veil                 | 66.304K                | 12.257M  |
+| mff_oce.mvas21.query_veil.norm            | 0.512K                 | 0.461M   |
+| mff_oce.mvas21.query_veil.norm.weight     | (256,)                 |          |
+| mff_oce.mvas21.query_veil.norm.bias       | (256,)                 |          |
+| mff_oce.mvas21.query_veil.q_proj          | 65.792K                | 11.796M  |
+| mff_oce.mvas21.query_veil.q_proj.weight   | (256, 256)             |          |
+| mff_oce.mvas21.query_veil.q_proj.bias     | (256,)                 |          |
+| mff_oce.mvas21.evidence_gate.mlp          | 81                     | 11.52K   |
+| mff_oce.mvas21.evidence_gate.mlp.0        | 64                     | 8.64K    |
+| mff_oce.mvas21.evidence_gate.mlp.0.weight | (16, 3)                |          |
+| mff_oce.mvas21.evidence_gate.mlp.0.bias   | (16,)                  |          |
+| mff_oce.mvas21.evidence_gate.mlp.2        | 17                     | 2.88K    |
+| mff_oce.mvas21.evidence_gate.mlp.2.weight | (1, 16)                |          |
+| mff_oce.mvas21.evidence_gate.mlp.2.bias   | (1,)                   |          |
+| mff_oce.mvas21.key_norm                   | 0.512K                 |          |
+| mff_oce.mvas21.key_norm.weight            | (256,)                 |          |
+| mff_oce.mvas21.key_norm.bias              | (256,)                 |          |
+| mff_oce.mvas21.key_proj                   | 65.792K                |          |
+| mff_oce.mvas21.key_proj.weight            | (256, 256)             |          |
+| mff_oce.mvas21.key_proj.bias              | (256,)                 |          |
+| mff_oce.mvas21.selector                   |                        | 6.636M   |
+| mff_oce.norm211                           | 0.512K                 | 1.638M   |
+| mff_oce.norm211.weight                    | (256,)                 |          |
+| mff_oce.norm211.bias                      | (256,)                 |          |
+| mff_oce.mlp21                             | 0.526M                 | 0.671G   |
+| mff_oce.mlp21.0                           | 0.263M                 | 0.336G   |
+| mff_oce.mlp21.0.weight                    | (1024, 256)            |          |
+| mff_oce.mlp21.0.bias                      | (1024,)                |          |
+| mff_oce.mlp21.3                           | 0.262M                 | 0.336G   |
+| mff_oce.mlp21.3.weight                    | (256, 1024)            |          |
+| mff_oce.mlp21.3.bias                      | (256,)                 |          |
+| mff_oce.norm221                           | 0.512K                 | 1.638M   |
+| mff_oce.norm221.weight                    | (256,)                 |          |
+| mff_oce.norm221.bias                      | (256,)                 |          |
+| mff_oce.mvas22                            | 0.133M                 | 48.764M  |
+| mff_oce.mvas22.query_veil                 | 66.304K                | 12.257M  |
+| mff_oce.mvas22.query_veil.norm            | 0.512K                 | 0.461M   |
+| mff_oce.mvas22.query_veil.norm.weight     | (256,)                 |          |
+| mff_oce.mvas22.query_veil.norm.bias       | (256,)                 |          |
+| mff_oce.mvas22.query_veil.q_proj          | 65.792K                | 11.796M  |
+| mff_oce.mvas22.query_veil.q_proj.weight   | (256, 256)             |          |
+| mff_oce.mvas22.query_veil.q_proj.bias     | (256,)                 |          |
+| mff_oce.mvas22.evidence_gate.mlp          | 81                     | 11.52K   |
+| mff_oce.mvas22.evidence_gate.mlp.0        | 64                     | 8.64K    |
+| mff_oce.mvas22.evidence_gate.mlp.0.weight | (16, 3)                |          |
+| mff_oce.mvas22.evidence_gate.mlp.0.bias   | (16,)                  |          |
+| mff_oce.mvas22.evidence_gate.mlp.2        | 17                     | 2.88K    |
+| mff_oce.mvas22.evidence_gate.mlp.2.weight | (1, 16)                |          |
+| mff_oce.mvas22.evidence_gate.mlp.2.bias   | (1,)                   |          |
+| mff_oce.mvas22.key_norm                   | 0.512K                 |          |
+| mff_oce.mvas22.key_norm.weight            | (256,)                 |          |
+| mff_oce.mvas22.key_norm.bias              | (256,)                 |          |
+| mff_oce.mvas22.key_proj                   | 65.792K                |          |
+| mff_oce.mvas22.key_proj.weight            | (256, 256)             |          |
+| mff_oce.mvas22.key_proj.bias              | (256,)                 |          |
+| mff_oce.mvas22.selector                   |                        | 6.636M   |
+| mff_oce.norm212                           | 0.512K                 | 1.638M   |
+| mff_oce.norm212.weight                    | (256,)                 |          |
+| mff_oce.norm212.bias                      | (256,)                 |          |
+| mff_oce.mlp22                             | 0.526M                 | 0.671G   |
+| mff_oce.mlp22.0                           | 0.263M                 | 0.336G   |
+| mff_oce.mlp22.0.weight                    | (1024, 256)            |          |
+| mff_oce.mlp22.0.bias                      | (1024,)                |          |
+| mff_oce.mlp22.3                           | 0.262M                 | 0.336G   |
+| mff_oce.mlp22.3.weight                    | (256, 1024)            |          |
+| mff_oce.mlp22.3.bias                      | (256,)                 |          |
+| mff_oce.norm222                           | 0.512K                 | 1.638M   |
+| mff_oce.norm222.weight                    | (256,)                 |          |
+| mff_oce.norm222.bias                      | (256,)                 |          |
+| mff_oce.mvas23                            | 0.133M                 | 48.764M  |
+| mff_oce.mvas23.query_veil                 | 66.304K                | 12.257M  |
+| mff_oce.mvas23.query_veil.norm            | 0.512K                 | 0.461M   |
+| mff_oce.mvas23.query_veil.norm.weight     | (256,)                 |          |
+| mff_oce.mvas23.query_veil.norm.bias       | (256,)                 |          |
+| mff_oce.mvas23.query_veil.q_proj          | 65.792K                | 11.796M  |
+| mff_oce.mvas23.query_veil.q_proj.weight   | (256, 256)             |          |
+| mff_oce.mvas23.query_veil.q_proj.bias     | (256,)                 |          |
+| mff_oce.mvas23.evidence_gate.mlp          | 81                     | 11.52K   |
+| mff_oce.mvas23.evidence_gate.mlp.0        | 64                     | 8.64K    |
+| mff_oce.mvas23.evidence_gate.mlp.0.weight | (16, 3)                |          |
+| mff_oce.mvas23.evidence_gate.mlp.0.bias   | (16,)                  |          |
+| mff_oce.mvas23.evidence_gate.mlp.2        | 17                     | 2.88K    |
+| mff_oce.mvas23.evidence_gate.mlp.2.weight | (1, 16)                |          |
+| mff_oce.mvas23.evidence_gate.mlp.2.bias   | (1,)                   |          |
+| mff_oce.mvas23.key_norm                   | 0.512K                 |          |
+| mff_oce.mvas23.key_norm.weight            | (256,)                 |          |
+| mff_oce.mvas23.key_norm.bias              | (256,)                 |          |
+| mff_oce.mvas23.key_proj                   | 65.792K                |          |
+| mff_oce.mvas23.key_proj.weight            | (256, 256)             |          |
+| mff_oce.mvas23.key_proj.bias              | (256,)                 |          |
+| mff_oce.mvas23.selector                   |                        | 6.636M   |
+| mff_oce.norm213                           | 0.512K                 | 1.638M   |
+| mff_oce.norm213.weight                    | (256,)                 |          |
+| mff_oce.norm213.bias                      | (256,)                 |          |
+| mff_oce.mlp23                             | 0.526M                 | 0.671G   |
+| mff_oce.mlp23.0                           | 0.263M                 | 0.336G   |
+| mff_oce.mlp23.0.weight                    | (1024, 256)            |          |
+| mff_oce.mlp23.0.bias                      | (1024,)                |          |
+| mff_oce.mlp23.3                           | 0.262M                 | 0.336G   |
+| mff_oce.mlp23.3.weight                    | (256, 1024)            |          |
+| mff_oce.mlp23.3.bias                      | (256,)                 |          |
+| mff_oce.norm223                           | 0.512K                 | 1.638M   |
+| mff_oce.norm223.weight                    | (256,)                 |          |
+| mff_oce.norm223.bias                      | (256,)                 |          |
+| net_s                                     | 5.771M                 | 18.422G  |
+| net_s.layer1                              | 4.001M                 | 4.115G   |
+| net_s.layer1.0                            | 1.64M                  | 1.092G   |
+| net_s.layer1.0.conv1                      | 0.524M                 | 0.168G   |
+| net_s.layer1.0.conv1.weight               | (512, 256, 2, 2)       |          |
+| net_s.layer1.0.bn1                        | 0.512K                 | 0.655M   |
+| net_s.layer1.0.bn1.weight                 | (256,)                 |          |
+| net_s.layer1.0.bn1.bias                   | (256,)                 |          |
+| net_s.layer1.0.conv2                      | 0.59M                  | 0.755G   |
+| net_s.layer1.0.conv2.weight               | (256, 256, 3, 3)       |          |
+| net_s.layer1.0.bn2                        | 0.512K                 | 0.655M   |
+| net_s.layer1.0.bn2.weight                 | (256,)                 |          |
+| net_s.layer1.0.bn2.bias                   | (256,)                 |          |
+| net_s.layer1.0.upsample                   | 0.525M                 | 0.168G   |
+| net_s.layer1.0.upsample.0                 | 0.524M                 | 0.168G   |
+| net_s.layer1.0.upsample.1                 | 0.512K                 | 0.655M   |
+| net_s.layer1.1                            | 1.181M                 | 1.511G   |
+| net_s.layer1.1.conv1                      | 0.59M                  | 0.755G   |
+| net_s.layer1.1.conv1.weight               | (256, 256, 3, 3)       |          |
+| net_s.layer1.1.bn1                        | 0.512K                 | 0.655M   |
+| net_s.layer1.1.bn1.weight                 | (256,)                 |          |
+| net_s.layer1.1.bn1.bias                   | (256,)                 |          |
+| net_s.layer1.1.conv2                      | 0.59M                  | 0.755G   |
+| net_s.layer1.1.conv2.weight               | (256, 256, 3, 3)       |          |
+| net_s.layer1.1.bn2                        | 0.512K                 | 0.655M   |
+| net_s.layer1.1.bn2.weight                 | (256,)                 |          |
+| net_s.layer1.1.bn2.bias                   | (256,)                 |          |
+| net_s.layer1.2                            | 1.181M                 | 1.511G   |
+| net_s.layer1.2.conv1                      | 0.59M                  | 0.755G   |
+| net_s.layer1.2.conv1.weight               | (256, 256, 3, 3)       |          |
+| net_s.layer1.2.bn1                        | 0.512K                 | 0.655M   |
+| net_s.layer1.2.bn1.weight                 | (256,)                 |          |
+| net_s.layer1.2.bn1.bias                   | (256,)                 |          |
+| net_s.layer1.2.conv2                      | 0.59M                  | 0.755G   |
+| net_s.layer1.2.conv2.weight               | (256, 256, 3, 3)       |          |
+| net_s.layer1.2.bn2                        | 0.512K                 | 0.655M   |
+| net_s.layer1.2.bn2.weight                 | (256,)                 |          |
+| net_s.layer1.2.bn2.bias                   | (256,)                 |          |
+| net_s.layer2                              | 1.297M                 | 5.632G   |
+| net_s.layer2.0                            | 0.41M                  | 1.094G   |
+| net_s.layer2.0.conv1                      | 0.131M                 | 0.168G   |
+| net_s.layer2.0.conv1.weight               | (256, 128, 2, 2)       |          |
+| net_s.layer2.0.bn1                        | 0.256K                 | 1.311M   |
+| net_s.layer2.0.bn1.weight                 | (128,)                 |          |
+| net_s.layer2.0.bn1.bias                   | (128,)                 |          |
+| net_s.layer2.0.conv2                      | 0.147M                 | 0.755G   |
+| net_s.layer2.0.conv2.weight               | (128, 128, 3, 3)       |          |
+| net_s.layer2.0.bn2                        | 0.256K                 | 1.311M   |
+| net_s.layer2.0.bn2.weight                 | (128,)                 |          |
+| net_s.layer2.0.bn2.bias                   | (128,)                 |          |
+| net_s.layer2.0.upsample                   | 0.131M                 | 0.169G   |
+| net_s.layer2.0.upsample.0                 | 0.131M                 | 0.168G   |
+| net_s.layer2.0.upsample.1                 | 0.256K                 | 1.311M   |
+| net_s.layer2.1                            | 0.295M                 | 1.513G   |
+| net_s.layer2.1.conv1                      | 0.147M                 | 0.755G   |
+| net_s.layer2.1.conv1.weight               | (128, 128, 3, 3)       |          |
+| net_s.layer2.1.bn1                        | 0.256K                 | 1.311M   |
+| net_s.layer2.1.bn1.weight                 | (128,)                 |          |
+| net_s.layer2.1.bn1.bias                   | (128,)                 |          |
+| net_s.layer2.1.conv2                      | 0.147M                 | 0.755G   |
+| net_s.layer2.1.conv2.weight               | (128, 128, 3, 3)       |          |
+| net_s.layer2.1.bn2                        | 0.256K                 | 1.311M   |
+| net_s.layer2.1.bn2.weight                 | (128,)                 |          |
+| net_s.layer2.1.bn2.bias                   | (128,)                 |          |
+| net_s.layer2.2                            | 0.295M                 | 1.513G   |
+| net_s.layer2.2.conv1                      | 0.147M                 | 0.755G   |
+| net_s.layer2.2.conv1.weight               | (128, 128, 3, 3)       |          |
+| net_s.layer2.2.bn1                        | 0.256K                 | 1.311M   |
+| net_s.layer2.2.bn1.weight                 | (128,)                 |          |
+| net_s.layer2.2.bn1.bias                   | (128,)                 |          |
+| net_s.layer2.2.conv2                      | 0.147M                 | 0.755G   |
+| net_s.layer2.2.conv2.weight               | (128, 128, 3, 3)       |          |
+| net_s.layer2.2.bn2                        | 0.256K                 | 1.311M   |
+| net_s.layer2.2.bn2.weight                 | (128,)                 |          |
+| net_s.layer2.2.bn2.bias                   | (128,)                 |          |
+| net_s.layer2.3                            | 0.295M                 | 1.513G   |
+| net_s.layer2.3.conv1                      | 0.147M                 | 0.755G   |
+| net_s.layer2.3.conv1.weight               | (128, 128, 3, 3)       |          |
+| net_s.layer2.3.bn1                        | 0.256K                 | 1.311M   |
+| net_s.layer2.3.bn1.weight                 | (128,)                 |          |
+| net_s.layer2.3.bn1.bias                   | (128,)                 |          |
+| net_s.layer2.3.conv2                      | 0.147M                 | 0.755G   |
+| net_s.layer2.3.conv2.weight               | (128, 128, 3, 3)       |          |
+| net_s.layer2.3.bn2                        | 0.256K                 | 1.311M   |
+| net_s.layer2.3.bn2.weight                 | (128,)                 |          |
+| net_s.layer2.3.bn2.bias                   | (128,)                 |          |
+| net_s.layer3                              | 0.473M                 | 8.674G   |
+| net_s.layer3.0                            | 0.103M                 | 1.098G   |
+| net_s.layer3.0.conv1                      | 32.768K                | 0.168G   |
+| net_s.layer3.0.conv1.weight               | (128, 64, 2, 2)        |          |
+| net_s.layer3.0.bn1                        | 0.128K                 | 2.621M   |
+| net_s.layer3.0.bn1.weight                 | (64,)                  |          |
+| net_s.layer3.0.bn1.bias                   | (64,)                  |          |
+| net_s.layer3.0.conv2                      | 36.864K                | 0.755G   |
+| net_s.layer3.0.conv2.weight               | (64, 64, 3, 3)         |          |
+| net_s.layer3.0.bn2                        | 0.128K                 | 2.621M   |
+| net_s.layer3.0.bn2.weight                 | (64,)                  |          |
+| net_s.layer3.0.bn2.bias                   | (64,)                  |          |
+| net_s.layer3.0.upsample                   | 32.896K                | 0.17G    |
+| net_s.layer3.0.upsample.0                 | 32.768K                | 0.168G   |
+| net_s.layer3.0.upsample.1                 | 0.128K                 | 2.621M   |
+| net_s.layer3.1                            | 73.984K                | 1.515G   |
+| net_s.layer3.1.conv1                      | 36.864K                | 0.755G   |
+| net_s.layer3.1.conv1.weight               | (64, 64, 3, 3)         |          |
+| net_s.layer3.1.bn1                        | 0.128K                 | 2.621M   |
+| net_s.layer3.1.bn1.weight                 | (64,)                  |          |
+| net_s.layer3.1.bn1.bias                   | (64,)                  |          |
+| net_s.layer3.1.conv2                      | 36.864K                | 0.755G   |
+| net_s.layer3.1.conv2.weight               | (64, 64, 3, 3)         |          |
+| net_s.layer3.1.bn2                        | 0.128K                 | 2.621M   |
+| net_s.layer3.1.bn2.weight                 | (64,)                  |          |
+| net_s.layer3.1.bn2.bias                   | (64,)                  |          |
+| net_s.layer3.2                            | 73.984K                | 1.515G   |
+| net_s.layer3.2.conv1                      | 36.864K                | 0.755G   |
+| net_s.layer3.2.conv1.weight               | (64, 64, 3, 3)         |          |
+| net_s.layer3.2.bn1                        | 0.128K                 | 2.621M   |
+| net_s.layer3.2.bn1.weight                 | (64,)                  |          |
+| net_s.layer3.2.bn1.bias                   | (64,)                  |          |
+| net_s.layer3.2.conv2                      | 36.864K                | 0.755G   |
+| net_s.layer3.2.conv2.weight               | (64, 64, 3, 3)         |          |
+| net_s.layer3.2.bn2                        | 0.128K                 | 2.621M   |
+| net_s.layer3.2.bn2.weight                 | (64,)                  |          |
+| net_s.layer3.2.bn2.bias                   | (64,)                  |          |
+| net_s.layer3.3                            | 73.984K                | 1.515G   |
+| net_s.layer3.3.conv1                      | 36.864K                | 0.755G   |
+| net_s.layer3.3.conv1.weight               | (64, 64, 3, 3)         |          |
+| net_s.layer3.3.bn1                        | 0.128K                 | 2.621M   |
+| net_s.layer3.3.bn1.weight                 | (64,)                  |          |
+| net_s.layer3.3.bn1.bias                   | (64,)                  |          |
+| net_s.layer3.3.conv2                      | 36.864K                | 0.755G   |
+| net_s.layer3.3.conv2.weight               | (64, 64, 3, 3)         |          |
+| net_s.layer3.3.bn2                        | 0.128K                 | 2.621M   |
+| net_s.layer3.3.bn2.weight                 | (64,)                  |          |
+| net_s.layer3.3.bn2.bias                   | (64,)                  |          |
+| net_s.layer3.4                            | 73.984K                | 1.515G   |
+| net_s.layer3.4.conv1                      | 36.864K                | 0.755G   |
+| net_s.layer3.4.conv1.weight               | (64, 64, 3, 3)         |          |
+| net_s.layer3.4.bn1                        | 0.128K                 | 2.621M   |
+| net_s.layer3.4.bn1.weight                 | (64,)                  |          |
+| net_s.layer3.4.bn1.bias                   | (64,)                  |          |
+| net_s.layer3.4.conv2                      | 36.864K                | 0.755G   |
+| net_s.layer3.4.conv2.weight               | (64, 64, 3, 3)         |          |
+| net_s.layer3.4.bn2                        | 0.128K                 | 2.621M   |
+| net_s.layer3.4.bn2.weight                 | (64,)                  |          |
+| net_s.layer3.4.bn2.bias                   | (64,)                  |          |
+| net_s.layer3.5                            | 73.984K                | 1.515G   |
+| net_s.layer3.5.conv1                      | 36.864K                | 0.755G   |
+| net_s.layer3.5.conv1.weight               | (64, 64, 3, 3)         |          |
+| net_s.layer3.5.bn1                        | 0.128K                 | 2.621M   |
+| net_s.layer3.5.bn1.weight                 | (64,)                  |          |
+| net_s.layer3.5.bn1.bias                   | (64,)                  |          |
+| net_s.layer3.5.conv2                      | 36.864K                | 0.755G   |
+| net_s.layer3.5.conv2.weight               | (64, 64, 3, 3)         |          |
+| net_s.layer3.5.bn2                        | 0.128K                 | 2.621M   |
+| net_s.layer3.5.bn2.weight                 | (64,)                  |          |
+| net_s.layer3.5.bn2.bias                   | (64,)                  |          |
+------------------------------------------------------------------------------------
+06/10 06:03:55 AM - ==> Creating optimizer
+06/10 06:03:55 AM - ==> Loading dataset: RealIAD_MV_Split
+06/10 06:03:55 AM - ==> ********** cfg ********** 
+fvcore_is                            : True                                
+fvcore_b                             : 5                                   
+fvcore_c                             : 3                                   
+epoch_full                           : 100                                 
+metrics                              : ['mAUROC_sa_max', 'mAP_sa_max', 'mF1_max_sa_max', 'mAUROC_sp_max', 'mAP_sp_max', 'mF1_max_sp_max', 'mAUROC_px', 'mAP_px', 'mF1_max_px', 'mAUPRO_px']
+use_adeval                           : True                                
+evaluator.kwargs                     : {'metrics': ['mAUROC_sa_max', 'mAP_sa_max', 'mF1_max_sa_max', 'mAUROC_sp_max', 'mAP_sp_max', 'mF1_max_sp_max', 'mAUROC_px', 'mAP_px', 'mF1_max_px', 'mAUPRO_px'], 'pooling_ks': None, 'max_step_aupro': 100, 'use_adeval': True}
+vis                                  : False                               
+vis_dir                              : realiad_mvad_mvrec                  
+optim.lr                             : 0.0125                              
+optim.kwargs                         : {'name': 'adamw', 'betas': (0.9, 0.999), 'eps': 1e-08, 'weight_decay': 0.0001, 'amsgrad': False}
+trainer.name                         : MVADTrainer                         
+trainer.checkpoint                   : runs                                
+trainer.logdir_sub                   : mvrec_mint5_full_mvrec              
+trainer.resume_dir                   :                                     
+trainer.cuda_deterministic           : False                               
+trainer.epoch_full                   : 5                                   
+trainer.scheduler_kwargs             : {'name': 'step', 'lr_noise': None, 'noise_pct': 0.67, 'noise_std': 1.0, 'noise_seed': 42, 'lr_min': 0.000125, 'warmup_lr': 1.25e-05, 'warmup_iters': -1, 'cooldown_iters': 0, 'warmup_epochs': 0, 'cooldown_epochs': 0, 'use_iters': True, 'patience_iters': 0, 'patience_epochs': 0, 'decay_iters': 0, 'decay_epochs': 80, 'cycle_decay': 0.1, 'decay_rate': 0.1}
+trainer.mixup_kwargs                 : {'mixup_alpha': 0.8, 'cutmix_alpha': 1.0, 'cutmix_minmax': None, 'prob': 0.0, 'switch_prob': 0.5, 'mode': 'batch', 'correct_lam': True, 'label_smoothing': 0.1}
+trainer.test_start_epoch             : 5                                   
+trainer.test_per_epoch               : 5                                   
+trainer.find_unused_parameters       : False                               
+trainer.sync_BN                      : apex                                
+trainer.dist_BN                      :                                     
+trainer.scaler                       : none                                
+trainer.data.batch_size              : 8                                   
+trainer.data.batch_size_per_gpu      : 8                                   
+trainer.data.batch_size_test         : 1                                   
+trainer.data.batch_size_per_gpu_test : 1                                   
+trainer.data.num_workers_per_gpu     : 4                                   
+trainer.data.drop_last               : True                                
+trainer.data.pin_memory              : True                                
+trainer.data.persistent_workers      : False                               
+trainer.data.num_workers             : 4                                   
+trainer.iter                         : 0                                   
+trainer.epoch                        : 0                                   
+trainer.iter_full                    : 100                                 
+trainer.metric_recorder              : {'mAUROC_sa_max_mint': [], 'mAP_sa_max_mint': [], 'mF1_max_sa_max_mint': [], 'mAUROC_sp_max_mint': [], 'mAP_sp_max_mint': [], 'mF1_max_sp_max_mint': [], 'mAUROC_px_mint': [], 'mAP_px_mint': [], 'mF1_max_px_mint': [], 'mAUPRO_px_mint': []}
+loss.loss_terms                      : [{'type': 'L2Loss', 'name': 'pixel', 'lam': 5.0}]
+loss.clip_grad                       : 5.0                                 
+loss.create_graph                    : False                               
+loss.retain_graph                    : False                               
+adv                                  : False                               
+logging.log_terms_train              : [{'name': 'batch_t', 'fmt': ':>5.3f', 'add_name': 'avg'}, {'name': 'data_t', 'fmt': ':>5.3f'}, {'name': 'optim_t', 'fmt': ':>5.3f'}, {'name': 'lr', 'fmt': ':>7.6f'}, {'name': 'cos', 'suffixes': [''], 'fmt': ':>5.3f', 'add_name': 'avg'}]
+logging.log_terms_test               : [{'name': 'batch_t', 'fmt': ':>5.3f', 'add_name': 'avg'}, {'name': 'cos', 'suffixes': [''], 'fmt': ':>5.3f', 'add_name': 'avg'}]
+logging.train_reset_log_per          : 50                                  
+logging.train_log_per                : 50                                  
+logging.test_log_per                 : 50                                  
+data.sampler                         : naive                               
+data.loader_type                     : pil                                 
+data.loader_type_target              : pil_L                               
+data.type                            : RealIAD_MV_Split                    
+data.root                            : data/realiad                        
+data.meta                            : meta.json                           
+data.cls_names                       : ['mint']                            
+data.train_transforms                : [{'type': 'Resize', 'size': (256, 256), 'interpolation': <InterpolationMode.BILINEAR: 'bilinear'>}, {'type': 'CenterCrop', 'size': (256, 256)}, {'type': 'ToTensor'}, {'type': 'Normalize', 'mean': (0.485, 0.456, 0.406), 'std': (0.229, 0.224, 0.225), 'inplace': True}]
+data.test_transforms                 : [{'type': 'Resize', 'size': (256, 256), 'interpolation': <InterpolationMode.BILINEAR: 'bilinear'>}, {'type': 'CenterCrop', 'size': (256, 256)}, {'type': 'ToTensor'}, {'type': 'Normalize', 'mean': (0.485, 0.456, 0.406), 'std': (0.229, 0.224, 0.225), 'inplace': True}]
+data.target_transforms               : [{'type': 'Resize', 'size': (256, 256), 'interpolation': <InterpolationMode.BILINEAR: 'bilinear'>}, {'type': 'CenterCrop', 'size': (256, 256)}, {'type': 'ToTensor'}]
+data.use_sample                      : True                                
+data.views                           : []                                  
+data.image_root                      : F:\realiad\realiad_256              
+data.json_root                       : F:\realiad\realiad_jsons            
+data.train_size                      : 20                                  
+data.test_size                       : 894                                 
+data.train_length                    : 167                                 
+data.test_length                     : 894                                 
+model_t.name                         : timm_resnet34                       
+model_t.kwargs                       : {'pretrained': False, 'checkpoint_path': 'model/pretrain/resnet34-43635321.pth', 'strict': False, 'features_only': True, 'out_indices': [1, 2, 3]}
+model_s.name                         : de_resnet34                         
+model_s.kwargs                       : {'pretrained': False, 'checkpoint_path': '', 'strict': False}
+model.name                           : mvad_mvrec                          
+model.kwargs                         : {'pretrained': False, 'checkpoint_path': '', 'strict': False, 'model_t': Namespace(name='timm_resnet34', kwargs={'pretrained': False, 'checkpoint_path': 'model/pretrain/resnet34-43635321.pth', 'strict': False, 'features_only': True, 'out_indices': [1, 2, 3]}), 'model_s': Namespace(name='de_resnet34', kwargs={'pretrained': False, 'checkpoint_path': '', 'strict': False}), 'use_mvrec': True, 'mvrec_ref_path': './refs/realiad_mvrec_ref.pt', 'mvrec_class_aware': False, 'mvrec': Namespace(gamma=10.0, veil_tau=0.3, random_mask_ratio=0.1, lambda_lrc=0.5, rho=1.5, temperature=1.0, use_query_veil=True, use_lrc=True, use_load=True, use_reference_deviation=True, use_gate=True, use_random_mask=True, detach_calibration=True, detach_window_selection=True, collect_diagnostics=False, no_reference_mode=False)}
+seed                                 : 42                                  
+size                                 : 256                                 
+warmup_epochs                        : 0                                   
+test_start_epoch                     : 100                                 
+test_per_epoch                       : 100                                 
+batch_train                          : 8                                   
+batch_test_per                       : 8                                   
+lr                                   : 0.0125                              
+weight_decay                         : 0.0001                              
+cfg_path                             : configs.mvad.mvad_realiad_mvrec     
+mode                                 : train                               
+sleep                                : -1                                  
+memory                               : -1                                  
+dist_url                             : env://                              
+logger_rank                          : 0                                   
+opts                                 : ['trainer.epoch_full=5', 'trainer.test_start_epoch=5', 'trainer.test_per_epoch=5', 'trainer.data.batch_size_per_gpu_test=1', "data.cls_names=['mint']", "trainer.logdir_sub='mvrec_mint5_full_mvrec'"]
+command                              : python3 -m torch.distributed.launch --nproc_per_node=$nproc_per_node --nnodes=$nnodes --node_rank=$node_rank --master_addr=$master_addr --master_port=$master_port --use_env run.py -c configs.mvad.mvad_realiad_mvrec -m train --sleep -1 --memory -1 --dist_url env:// --logger_rank 0 trainer.epoch_full=5 trainer.test_start_epoch=5 trainer.test_per_epoch=5 trainer.data.batch_size_per_gpu_test=1 data.cls_names=['mint'] trainer.logdir_sub='mvrec_mint5_full_mvrec'
+task_start_time                      : 110215.1400021                      
+dist                                 : False                               
+world_size                           : 1                                   
+rank                                 : 0                                   
+local_rank                           : 0                                   
+ngpus_per_node                       : 1                                   
+nnodes                               : 1                                   
+master                               : True                                
+logdir                               : runs/MVADTrainer_configs_mvad_mvad_realiad_mvrec_mvrec_mint5_full_mvrec
+logger.filters                       : []                                  
+logger.name                          : root                                
+logger.level                         : 20                                  
+logger.parent                        : None                                
+logger.propagate                     : True                                
+logger.disabled                      : False                               
+logdir_train                         : runs/MVADTrainer_configs_mvad_mvad_realiad_mvrec_mvrec_mint5_full_mvrec/show_train
+logdir_test                          : runs/MVADTrainer_configs_mvad_mvad_realiad_mvrec_mvrec_mint5_full_mvrec/show_test
+06/10 06:03:55 AM - ==> Starting training with 1 nodes x 1 GPUs
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+06/10 06:04:13 AM - ==> Total time: 0:00:23	 Eta: 0:01:33 	Logged in 'runs/MVADTrainer_configs_mvad_mvad_realiad_mvrec_mvrec_mint5_full_mvrec'
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+06/10 06:04:30 AM - ==> Total time: 0:00:40	 Eta: 0:01:01 	Logged in 'runs/MVADTrainer_configs_mvad_mvad_realiad_mvrec_mvrec_mint5_full_mvrec'
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+06/10 06:04:43 AM - Train: 50.00% [50/100]  [2.5/5.0] [batch_t 0.468 (1.074)] [data_t 0.004] [optim_t 0.464] [lr 0.012500]
+06/10 06:04:48 AM - ==> Total time: 0:00:57	 Eta: 0:00:38 	Logged in 'runs/MVADTrainer_configs_mvad_mvad_realiad_mvrec_mvrec_mint5_full_mvrec'
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+06/10 06:05:05 AM - ==> Total time: 0:01:15	 Eta: 0:00:18 	Logged in 'runs/MVADTrainer_configs_mvad_mvad_realiad_mvrec_mvrec_mint5_full_mvrec'
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+06/10 06:05:22 AM - Train: 100.00% [100/100]  [5.0/5.0] [batch_t 0.476 (0.767)] [data_t 0.003] [optim_t 0.472] [lr 0.012500]
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+1/8942/8943/8944/8945/8946/8947/8948/8949/89410/89411/89412/89413/89414/89415/89416/89417/89418/89419/89420/89421/89422/89423/89424/89425/89426/89427/89428/89429/89430/89431/89432/89433/89434/89435/89436/89437/89438/89439/89440/89441/89442/89443/89444/89445/89446/89447/89448/89449/89450/89406/10 06:05:54 AM - Test: 5.59% [50/894] [batch_t 0.144 (0.144)]
+51/89452/89453/89454/89455/89456/89457/89458/89459/89460/89461/89462/89463/89464/89465/89466/89467/89468/89469/89470/89471/89472/89473/89474/89475/89476/89477/89478/89479/89480/89481/89482/89483/89484/89485/89486/89487/89488/89489/89490/89491/89492/89493/89494/89495/89496/89497/89498/89499/894100/89406/10 06:06:01 AM - Test: 11.19% [100/894] [batch_t 0.144 (0.145)]
+101/894102/894103/894104/894105/894106/894107/894108/894109/894110/894111/894112/894113/894114/894115/894116/894117/894118/894119/894120/894121/894122/894123/894124/894125/894126/894127/894128/894129/894130/894131/894132/894133/894134/894135/894136/894137/894138/894139/894140/894141/894142/894143/894144/894145/894146/894147/894148/894149/894150/89406/10 06:06:08 AM - Test: 16.78% [150/894] [batch_t 0.141 (0.146)]
+151/894152/894153/894154/894155/894156/894157/894158/894159/894160/894161/894162/894163/894164/894165/894166/894167/894168/894169/894170/894171/894172/894173/894174/894175/894176/894177/894178/894179/894180/894181/894182/894183/894184/894185/894186/894187/894188/894189/894190/894191/894192/894193/894194/894195/894196/894197/894198/894199/894200/89406/10 06:06:15 AM - Test: 22.37% [200/894] [batch_t 0.149 (0.146)]
+201/894202/894203/894204/894205/894206/894207/894208/894209/894210/894211/894212/894213/894214/894215/894216/894217/894218/894219/894220/894221/894222/894223/894224/894225/894226/894227/894228/894229/894230/894231/894232/894233/894234/894235/894236/894237/894238/894239/894240/894241/894242/894243/894244/894245/894246/894247/894248/894249/894250/89406/10 06:06:23 AM - Test: 27.96% [250/894] [batch_t 0.167 (0.147)]
+251/894252/894253/894254/894255/894256/894257/894258/894259/894260/894261/894262/894263/894264/894265/894266/894267/894268/894269/894270/894271/894272/894273/894274/894275/894276/894277/894278/894279/894280/894281/894282/894283/894284/894285/894286/894287/894288/894289/894290/894291/894292/894293/894294/894295/894296/894297/894298/894299/894300/89406/10 06:06:30 AM - Test: 33.56% [300/894] [batch_t 0.144 (0.147)]
+301/894302/894303/894304/894305/894306/894307/894308/894309/894310/894311/894312/894313/894314/894315/894316/894317/894318/894319/894320/894321/894322/894323/894324/894325/894326/894327/894328/894329/894330/894331/894332/894333/894334/894335/894336/894337/894338/894339/894340/894341/894342/894343/894344/894345/894346/894347/894348/894349/894350/89406/10 06:06:38 AM - Test: 39.15% [350/894] [batch_t 0.142 (0.147)]
+351/894352/894353/894354/894355/894356/894357/894358/894359/894360/894361/894362/894363/894364/894365/894366/894367/894368/894369/894370/894371/894372/894373/894374/894375/894376/894377/894378/894379/894380/894381/894382/894383/894384/894385/894386/894387/894388/894389/894390/894391/894392/894393/894394/894395/894396/894397/894398/894399/894400/89406/10 06:06:45 AM - Test: 44.74% [400/894] [batch_t 0.142 (0.147)]
+401/894402/894403/894404/894405/894406/894407/894408/894409/894410/894411/894412/894413/894414/894415/894416/894417/894418/894419/894420/894421/894422/894423/894424/894425/894426/894427/894428/894429/894430/894431/894432/894433/894434/894435/894436/894437/894438/894439/894440/894441/894442/894443/894444/894445/894446/894447/894448/894449/894450/89406/10 06:06:53 AM - Test: 50.34% [450/894] [batch_t 0.140 (0.147)]
+451/894452/894453/894454/894455/894456/894457/894458/894459/894460/894461/894462/894463/894464/894465/894466/894467/894468/894469/894470/894471/894472/894473/894474/894475/894476/894477/894478/894479/894480/894481/894482/894483/894484/894485/894486/894487/894488/894489/894490/894491/894492/894493/894494/894495/894496/894497/894498/894499/894500/89406/10 06:07:00 AM - Test: 55.93% [500/894] [batch_t 0.146 (0.148)]
+501/894502/894503/894504/894505/894506/894507/894508/894509/894510/894511/894512/894513/894514/894515/894516/894517/894518/894519/894520/894521/894522/894523/894524/894525/894526/894527/894528/894529/894530/894531/894532/894533/894534/894535/894536/894537/894538/894539/894540/894541/894542/894543/894544/894545/894546/894547/894548/894549/894550/89406/10 06:07:07 AM - Test: 61.52% [550/894] [batch_t 0.157 (0.147)]
+551/894552/894553/894554/894555/894556/894557/894558/894559/894560/894561/894562/894563/894564/894565/894566/894567/894568/894569/894570/894571/894572/894573/894574/894575/894576/894577/894578/894579/894580/894581/894582/894583/894584/894585/894586/894587/894588/894589/894590/894591/894592/894593/894594/894595/894596/894597/894598/894599/894600/89406/10 06:07:15 AM - Test: 67.11% [600/894] [batch_t 0.145 (0.147)]
+601/894602/894603/894604/894605/894606/894607/894608/894609/894610/894611/894612/894613/894614/894615/894616/894617/894618/894619/894620/894621/894622/894623/894624/894625/894626/894627/894628/894629/894630/894631/894632/894633/894634/894635/894636/894637/894638/894639/894640/894641/894642/894643/894644/894645/894646/894647/894648/894649/894650/89406/10 06:07:22 AM - Test: 72.71% [650/894] [batch_t 0.142 (0.148)]
+651/894652/894653/894654/894655/894656/894657/894658/894659/894660/894661/894662/894663/894664/894665/894666/894667/894668/894669/894670/894671/894672/894673/894674/894675/894676/894677/894678/894679/894680/894681/894682/894683/894684/894685/894686/894687/894688/894689/894690/894691/894692/894693/894694/894695/894696/894697/894698/894699/894700/89406/10 06:07:30 AM - Test: 78.30% [700/894] [batch_t 0.139 (0.148)]
+701/894702/894703/894704/894705/894706/894707/894708/894709/894710/894711/894712/894713/894714/894715/894716/894717/894718/894719/894720/894721/894722/894723/894724/894725/894726/894727/894728/894729/894730/894731/894732/894733/894734/894735/894736/894737/894738/894739/894740/894741/894742/894743/894744/894745/894746/894747/894748/894749/894750/89406/10 06:07:37 AM - Test: 83.89% [750/894] [batch_t 0.154 (0.148)]
+751/894752/894753/894754/894755/894756/894757/894758/894759/894760/894761/894762/894763/894764/894765/894766/894767/894768/894769/894770/894771/894772/894773/894774/894775/894776/894777/894778/894779/894780/894781/894782/894783/894784/894785/894786/894787/894788/894789/894790/894791/894792/894793/894794/894795/894796/894797/894798/894799/894800/89406/10 06:07:45 AM - Test: 89.49% [800/894] [batch_t 0.144 (0.148)]
+801/894802/894803/894804/894805/894806/894807/894808/894809/894810/894811/894812/894813/894814/894815/894816/894817/894818/894819/894820/894821/894822/894823/894824/894825/894826/894827/894828/894829/894830/894831/894832/894833/894834/894835/894836/894837/894838/894839/894840/894841/894842/894843/894844/894845/894846/894847/894848/894849/894850/89406/10 06:07:52 AM - Test: 95.08% [850/894] [batch_t 0.144 (0.148)]
+851/894852/894853/894854/894855/894856/894857/894858/894859/894860/894861/894862/894863/894864/894865/894866/894867/894868/894869/894870/894871/894872/894873/894874/894875/894876/894877/894878/894879/894880/894881/894882/894883/894884/894885/894886/894887/894888/894889/894890/894891/894892/894893/894894/89406/10 06:07:59 AM - Test: 100.00% [894/894] [batch_t 0.191 (0.148)]
+Traceback (most recent call last):
+  File "F:\baseline\MVAD\run.py", line 29, in <module>
+    main()
+    ~~~~^^
+  File "F:\baseline\MVAD\run.py", line 25, in main
+    trainer.run()
+    ~~~~~~~~~~~^^
+  File "F:\baseline\MVAD\trainer\_base_trainer.py", line 252, in run
+    self.train()
+    ~~~~~~~~~~^^
+  File "F:\baseline\MVAD\trainer\_base_trainer.py", line 205, in train
+    self.test()
+    ~~~~~~~~~^^
+  File "C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\torch\utils\_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+  File "F:\baseline\MVAD\trainer\mvad_trainer.py", line 160, in test
+    metric_results = self.evaluator.run(results, cls_name, self.logger)
+  File "F:\baseline\MVAD\util\metric.py", line 82, in run
+    pr_px_norm = (pr_px - pr_px.min()) / (pr_px.max() - pr_px.min())
+                 ~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 2.18 GiB for an array with shape (4470, 256, 256) and data type float64

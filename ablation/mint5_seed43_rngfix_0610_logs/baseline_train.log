@@ -1,0 +1,129 @@
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+06/10 06:57:11 PM - ==> Logging on master GPU: 0
+06/10 06:57:11 PM - ==> Running Trainer: MVADTrainer
+06/10 06:57:11 PM - ==> Using GPU: [0] for Training
+06/10 06:57:11 PM - ==> Building model
+06/10 06:57:11 PM - Loaded  from checkpoint 'model/pretrain/resnet34-43635321.pth'
+06/10 06:57:11 PM - ==> Creating optimizer
+06/10 06:57:11 PM - ==> Loading dataset: RealIAD_MV_Split
+06/10 06:57:11 PM - ==> ********** cfg ********** 
+fvcore_is                            : False                               
+fvcore_b                             : 5                                   
+fvcore_c                             : 3                                   
+epoch_full                           : 100                                 
+metrics                              : ['mAUROC_sa_max', 'mAP_sa_max', 'mF1_max_sa_max', 'mAUROC_sp_max', 'mAP_sp_max', 'mF1_max_sp_max', 'mAUROC_px', 'mAP_px', 'mF1_max_px', 'mAUPRO_px']
+use_adeval                           : True                                
+evaluator.kwargs                     : {'metrics': ['mAUROC_sa_max', 'mAP_sa_max', 'mF1_max_sa_max', 'mAUROC_sp_max', 'mAP_sp_max', 'mF1_max_sp_max', 'mAUROC_px', 'mAP_px', 'mF1_max_px', 'mAUPRO_px'], 'pooling_ks': None, 'max_step_aupro': 100, 'use_adeval': True}
+vis                                  : False                               
+vis_dir                              : realiad_mvad                        
+optim.lr                             : 0.0125                              
+optim.kwargs                         : {'name': 'adamw', 'betas': (0.9, 0.999), 'eps': 1e-08, 'weight_decay': 0.0001, 'amsgrad': False}
+trainer.name                         : MVADTrainer                         
+trainer.checkpoint                   : runs                                
+trainer.logdir_sub                   : mvrec_mint5_seed43_rngfix_0610_baseline
+trainer.resume_dir                   :                                     
+trainer.cuda_deterministic           : False                               
+trainer.epoch_full                   : 5                                   
+trainer.scheduler_kwargs             : {'name': 'step', 'lr_noise': None, 'noise_pct': 0.67, 'noise_std': 1.0, 'noise_seed': 42, 'lr_min': 0.000125, 'warmup_lr': 1.25e-05, 'warmup_iters': -1, 'cooldown_iters': 0, 'warmup_epochs': 0, 'cooldown_epochs': 0, 'use_iters': True, 'patience_iters': 0, 'patience_epochs': 0, 'decay_iters': 0, 'decay_epochs': 80, 'cycle_decay': 0.1, 'decay_rate': 0.1}
+trainer.mixup_kwargs                 : {'mixup_alpha': 0.8, 'cutmix_alpha': 1.0, 'cutmix_minmax': None, 'prob': 0.0, 'switch_prob': 0.5, 'mode': 'batch', 'correct_lam': True, 'label_smoothing': 0.1}
+trainer.test_start_epoch             : 5                                   
+trainer.test_per_epoch               : 5                                   
+trainer.find_unused_parameters       : False                               
+trainer.sync_BN                      : apex                                
+trainer.dist_BN                      :                                     
+trainer.scaler                       : none                                
+trainer.data.batch_size              : 8                                   
+trainer.data.batch_size_per_gpu      : 8                                   
+trainer.data.batch_size_test         : 1                                   
+trainer.data.batch_size_per_gpu_test : 1                                   
+trainer.data.num_workers_per_gpu     : 0                                   
+trainer.data.drop_last               : True                                
+trainer.data.pin_memory              : True                                
+trainer.data.persistent_workers      : False                               
+trainer.data.num_workers             : 0                                   
+trainer.iter                         : 0                                   
+trainer.epoch                        : 0                                   
+trainer.iter_full                    : 10                                  
+trainer.metric_recorder              : {'mAUROC_sa_max_mint': [], 'mAP_sa_max_mint': [], 'mF1_max_sa_max_mint': [], 'mAUROC_sp_max_mint': [], 'mAP_sp_max_mint': [], 'mF1_max_sp_max_mint': [], 'mAUROC_px_mint': [], 'mAP_px_mint': [], 'mF1_max_px_mint': [], 'mAUPRO_px_mint': []}
+loss.loss_terms                      : [{'type': 'L2Loss', 'name': 'pixel', 'lam': 5.0}]
+loss.clip_grad                       : 5.0                                 
+loss.create_graph                    : False                               
+loss.retain_graph                    : False                               
+adv                                  : False                               
+logging.log_terms_train              : [{'name': 'batch_t', 'fmt': ':>5.3f', 'add_name': 'avg'}, {'name': 'data_t', 'fmt': ':>5.3f'}, {'name': 'optim_t', 'fmt': ':>5.3f'}, {'name': 'lr', 'fmt': ':>7.6f'}, {'name': 'cos', 'suffixes': [''], 'fmt': ':>5.3f', 'add_name': 'avg'}]
+logging.log_terms_test               : [{'name': 'batch_t', 'fmt': ':>5.3f', 'add_name': 'avg'}, {'name': 'cos', 'suffixes': [''], 'fmt': ':>5.3f', 'add_name': 'avg'}]
+logging.train_reset_log_per          : 50                                  
+logging.train_log_per                : 50                                  
+logging.test_log_per                 : 50                                  
+data.sampler                         : naive                               
+data.loader_type                     : pil                                 
+data.loader_type_target              : pil_L                               
+data.type                            : RealIAD_MV_Split                    
+data.root                            : data/realiad                        
+data.meta                            : meta.json                           
+data.cls_names                       : ['mint']                            
+data.train_transforms                : [{'type': 'Resize', 'size': (256, 256), 'interpolation': <InterpolationMode.BILINEAR: 'bilinear'>}, {'type': 'CenterCrop', 'size': (256, 256)}, {'type': 'ToTensor'}, {'type': 'Normalize', 'mean': (0.485, 0.456, 0.406), 'std': (0.229, 0.224, 0.225), 'inplace': True}]
+data.test_transforms                 : [{'type': 'Resize', 'size': (256, 256), 'interpolation': <InterpolationMode.BILINEAR: 'bilinear'>}, {'type': 'CenterCrop', 'size': (256, 256)}, {'type': 'ToTensor'}, {'type': 'Normalize', 'mean': (0.485, 0.456, 0.406), 'std': (0.229, 0.224, 0.225), 'inplace': True}]
+data.target_transforms               : [{'type': 'Resize', 'size': (256, 256), 'interpolation': <InterpolationMode.BILINEAR: 'bilinear'>}, {'type': 'CenterCrop', 'size': (256, 256)}, {'type': 'ToTensor'}]
+data.use_sample                      : True                                
+data.views                           : []                                  
+data.image_root                      : F:\realiad\realiad_256              
+data.json_root                       : F:/baseline/MVREC/ablation/mint_subset_jsons
+data.train_size                      : 2                                   
+data.test_size                       : 40                                  
+data.train_length                    : 20                                  
+data.test_length                     : 40                                  
+model_t.name                         : timm_resnet34                       
+model_t.kwargs                       : {'pretrained': False, 'checkpoint_path': 'model/pretrain/resnet34-43635321.pth', 'strict': False, 'features_only': True, 'out_indices': [1, 2, 3]}
+model_s.name                         : de_resnet34                         
+model_s.kwargs                       : {'pretrained': False, 'checkpoint_path': '', 'strict': False}
+model.name                           : mvad                                
+model.kwargs                         : {'pretrained': False, 'checkpoint_path': '', 'strict': False, 'model_t': Namespace(name='timm_resnet34', kwargs={'pretrained': False, 'checkpoint_path': 'model/pretrain/resnet34-43635321.pth', 'strict': False, 'features_only': True, 'out_indices': [1, 2, 3]}), 'model_s': Namespace(name='de_resnet34', kwargs={'pretrained': False, 'checkpoint_path': '', 'strict': False})}
+seed                                 : 43                                  
+size                                 : 256                                 
+warmup_epochs                        : 0                                   
+test_start_epoch                     : 100                                 
+test_per_epoch                       : 100                                 
+batch_train                          : 8                                   
+batch_test_per                       : 8                                   
+lr                                   : 0.0125                              
+weight_decay                         : 0.0001                              
+cfg_path                             : configs.mvad.mvad_realiad_split     
+mode                                 : train                               
+sleep                                : -1                                  
+memory                               : -1                                  
+dist_url                             : env://                              
+logger_rank                          : 0                                   
+opts                                 : ['seed=43', 'trainer.epoch_full=5', 'trainer.test_start_epoch=5', 'trainer.test_per_epoch=5', 'trainer.data.batch_size_per_gpu_test=1', 'trainer.data.num_workers_per_gpu=0', 'fvcore_is=False', "data.cls_names=['mint']", 'data.json_root=F:/baseline/MVREC/ablation/mint_subset_jsons', "trainer.logdir_sub='mvrec_mint5_seed43_rngfix_0610_baseline'"]
+command                              : python3 -m torch.distributed.launch --nproc_per_node=$nproc_per_node --nnodes=$nnodes --node_rank=$node_rank --master_addr=$master_addr --master_port=$master_port --use_env run.py -c configs.mvad.mvad_realiad_split -m train --sleep -1 --memory -1 --dist_url env:// --logger_rank 0 seed=43 trainer.epoch_full=5 trainer.test_start_epoch=5 trainer.test_per_epoch=5 trainer.data.batch_size_per_gpu_test=1 trainer.data.num_workers_per_gpu=0 fvcore_is=False data.cls_names=['mint'] data.json_root=F:/baseline/MVREC/ablation/mint_subset_jsons trainer.logdir_sub='mvrec_mint5_seed43_rngfix_0610_baseline'
+task_start_time                      : 156617.5003882                      
+dist                                 : False                               
+world_size                           : 1                                   
+rank                                 : 0                                   
+local_rank                           : 0                                   
+ngpus_per_node                       : 1                                   
+nnodes                               : 1                                   
+master                               : True                                
+logdir                               : runs/MVADTrainer_configs_mvad_mvad_realiad_split_mvrec_mint5_seed43_rngfix_0610_baseline
+logger.filters                       : []                                  
+logger.name                          : root                                
+logger.level                         : 20                                  
+logger.parent                        : None                                
+logger.propagate                     : True                                
+logger.disabled                      : False                               
+logdir_train                         : runs/MVADTrainer_configs_mvad_mvad_realiad_split_mvrec_mint5_seed43_rngfix_0610_baseline/show_train
+logdir_test                          : runs/MVADTrainer_configs_mvad_mvad_realiad_split_mvrec_mint5_seed43_rngfix_0610_baseline/show_test
+06/10 06:57:11 PM - ==> Starting training with 1 nodes x 1 GPUs
+06/10 06:57:14 PM - ==> Total time: 0:00:03	 Eta: 0:00:12 	Logged in 'runs/MVADTrainer_configs_mvad_mvad_realiad_split_mvrec_mint5_seed43_rngfix_0610_baseline'
+06/10 06:57:15 PM - ==> Total time: 0:00:04	 Eta: 0:00:06 	Logged in 'runs/MVADTrainer_configs_mvad_mvad_realiad_split_mvrec_mint5_seed43_rngfix_0610_baseline'
+06/10 06:57:16 PM - ==> Total time: 0:00:05	 Eta: 0:00:03 	Logged in 'runs/MVADTrainer_configs_mvad_mvad_realiad_split_mvrec_mint5_seed43_rngfix_0610_baseline'
+06/10 06:57:17 PM - ==> Total time: 0:00:06	 Eta: 0:00:01 	Logged in 'runs/MVADTrainer_configs_mvad_mvad_realiad_split_mvrec_mint5_seed43_rngfix_0610_baseline'
+1/402/403/404/405/406/407/408/409/4010/4011/4012/4013/4014/4015/4016/4017/4018/4019/4020/4021/4022/4023/4024/4025/4026/4027/4028/4029/4030/4031/4032/4033/4034/4035/4036/4037/4038/4039/4040/4006/10 06:57:22 PM - Test: 100.00% [40/40] [batch_t 0.073 (0.084)]
+06/10 06:57:23 PM - ==> Metric Time for mint           :   0.002 (mAUROC_sa_max)	  0.001 (mAP_sa_max)	  0.000 (mF1_max_sa_max)	  0.001 (mAUROC_sp_max)	  0.000 (mAP_sp_max)	  0.000 (mF1_max_sp_max)	  0.000 (mAUROC_px)	  0.000 (mAP_px)	  0.832 (mF1_max_px)	  0.000 (mAUPRO_px)	
+06/10 06:57:23 PM - 
+|  Name  |  mAUROC_sa_max  |  mAUROC_sa_max (Max)  |  mAP_sa_max  |  mAP_sa_max (Max)  |  mF1_max_sa_max  |  mF1_max_sa_max (Max)  |  mAUROC_sp_max  |  mAUROC_sp_max (Max)  |  mAP_sp_max  |  mAP_sp_max (Max)  |  mF1_max_sp_max  |  mF1_max_sp_max (Max)  |  mAUROC_px  |  mAUROC_px (Max)   |  mAP_px  |   mAP_px (Max)    |  mF1_max_px  |  mF1_max_px (Max)  |  mAUPRO_px  |  mAUPRO_px (Max)  |
+|:------:|:---------------:|:---------------------:|:------------:|:------------------:|:----------------:|:----------------------:|:---------------:|:---------------------:|:------------:|:------------------:|:----------------:|:----------------------:|:-----------:|:------------------:|:--------:|:-----------------:|:------------:|:------------------:|:-----------:|:-----------------:|
+|  mint  |     29.000      |  29.000 (5   epoch)   |    38.693    | 38.693 (5   epoch) |      68.966      |   68.966 (5   epoch)   |     48.352      |  48.352 (5   epoch)   |    37.658    | 37.658 (5   epoch) |      56.631      |   56.631 (5   epoch)   |   22.340    | 22.340 (5   epoch) |  0.040   | 0.040 (5   epoch) |    0.136     | 0.136 (5   epoch)  |    0.012    | 0.012 (5   epoch) |
+06/10 06:57:23 PM - ==> Total time: 0:00:12	 Eta: 0:00:00 	Logged in 'runs/MVADTrainer_configs_mvad_mvad_realiad_split_mvrec_mint5_seed43_rngfix_0610_baseline'
+06/10 06:57:24 PM - finish training

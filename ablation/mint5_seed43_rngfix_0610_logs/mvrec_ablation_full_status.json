@@ -1,0 +1,28 @@
+[
+  {
+    "name": "baseline",
+    "category": "baseline",
+    "config": "configs/mvad/mvad_realiad_split.py",
+    "mode": "train",
+    "state": "done",
+    "returncode": 0,
+    "elapsed_sec": 20.709015369415283,
+    "started_at": "2026-06-10 18:57:04",
+    "finished_at": "2026-06-10 18:57:25",
+    "log": "F:\\baseline\\MVREC\\ablation\\mint5_seed43_rngfix_0610_logs\\baseline_train.log",
+    "command": "python run.py -c configs/mvad/mvad_realiad_split.py -m train seed=43 trainer.epoch_full=5 trainer.test_start_epoch=5 trainer.test_per_epoch=5 trainer.data.batch_size_per_gpu_test=1 trainer.data.num_workers_per_gpu=0 fvcore_is=False data.cls_names=['mint'] data.json_root=F:/baseline/MVREC/ablation/mint_subset_jsons trainer.logdir_sub='mvrec_mint5_seed43_rngfix_0610_baseline'"
+  },
+  {
+    "name": "full_mvrec",
+    "category": "full",
+    "config": "configs/mvad/mvad_realiad_mvrec.py",
+    "mode": "train",
+    "state": "done",
+    "returncode": 0,
+    "elapsed_sec": 23.961992740631104,
+    "started_at": "2026-06-10 18:57:25",
+    "finished_at": "2026-06-10 18:57:49",
+    "log": "F:\\baseline\\MVREC\\ablation\\mint5_seed43_rngfix_0610_logs\\full_mvrec_train.log",
+    "command": "python run.py -c configs/mvad/mvad_realiad_mvrec.py -m train seed=43 trainer.epoch_full=5 trainer.test_start_epoch=5 trainer.test_per_epoch=5 trainer.data.batch_size_per_gpu_test=1 trainer.data.num_workers_per_gpu=0 fvcore_is=False data.cls_names=['mint'] data.json_root=F:/baseline/MVREC/ablation/mint_subset_jsons trainer.logdir_sub='mvrec_mint5_seed43_rngfix_0610_full_mvrec'"
+  }
+]

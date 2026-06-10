@@ -1,0 +1,26 @@
+[
+  {
+    "name": "baseline",
+    "category": "baseline",
+    "config": "configs/mvad/mvad_realiad_split_quick_audiojack.py",
+    "class": "audiojack",
+    "test_batches": 2,
+    "num_images": 10,
+    "loss_mean": 198.80894470214844,
+    "elapsed_sec": 0.4624514579772949,
+    "mAUROC_sp_max": 0.6666666666666667,
+    "mAP_sp_max": 0.25
+  },
+  {
+    "name": "full_mvrec",
+    "category": "full",
+    "config": "configs/mvad/mvad_realiad_mvrec_quick_audiojack.py",
+    "class": "audiojack",
+    "test_batches": 2,
+    "num_images": 10,
+    "loss_mean": 229.9213104248047,
+    "elapsed_sec": 0.2993299961090088,
+    "mAUROC_sp_max": 0.6666666666666667,
+    "mAP_sp_max": 0.25
+  }
+]

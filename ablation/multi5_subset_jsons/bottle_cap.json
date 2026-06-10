@@ -1,0 +1,1211 @@
+{
+  "meta": {
+    "prefix": "bottle_cap/",
+    "normal_class": "OK",
+    "pre_transform": false
+  },
+  "train": [
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0001/bottle_cap_0001_OK_C1_20230925164816.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0001/bottle_cap_0001_OK_C2_20230925164816.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0001/bottle_cap_0001_OK_C3_20230925164816.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0001/bottle_cap_0001_OK_C4_20230925164816.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0001/bottle_cap_0001_OK_C5_20230925164816.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0003/bottle_cap_0003_OK_C1_20230925165024.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0003/bottle_cap_0003_OK_C2_20230925165024.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0003/bottle_cap_0003_OK_C3_20230925165024.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0003/bottle_cap_0003_OK_C4_20230925165024.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0003/bottle_cap_0003_OK_C5_20230925165024.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0007/bottle_cap_0007_OK_C1_20230925165130.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0007/bottle_cap_0007_OK_C2_20230925165130.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0007/bottle_cap_0007_OK_C3_20230925165130.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0007/bottle_cap_0007_OK_C4_20230925165130.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0007/bottle_cap_0007_OK_C5_20230925165130.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0009/bottle_cap_0009_OK_C1_20230925165157.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0009/bottle_cap_0009_OK_C2_20230925165157.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0009/bottle_cap_0009_OK_C3_20230925165157.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0009/bottle_cap_0009_OK_C4_20230925165157.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0009/bottle_cap_0009_OK_C5_20230925165157.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0010/bottle_cap_0010_OK_C1_20230925165212.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0010/bottle_cap_0010_OK_C2_20230925165212.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0010/bottle_cap_0010_OK_C3_20230925165212.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0010/bottle_cap_0010_OK_C4_20230925165212.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0010/bottle_cap_0010_OK_C5_20230925165212.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0011/bottle_cap_0011_OK_C1_20230925165226.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0011/bottle_cap_0011_OK_C2_20230925165226.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0011/bottle_cap_0011_OK_C3_20230925165226.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0011/bottle_cap_0011_OK_C4_20230925165226.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0011/bottle_cap_0011_OK_C5_20230925165226.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0014/bottle_cap_0014_OK_C1_20230925165308.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0014/bottle_cap_0014_OK_C2_20230925165308.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0014/bottle_cap_0014_OK_C3_20230925165308.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0014/bottle_cap_0014_OK_C4_20230925165308.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0014/bottle_cap_0014_OK_C5_20230925165308.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0015/bottle_cap_0015_OK_C1_20230925165320.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0015/bottle_cap_0015_OK_C2_20230925165320.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0015/bottle_cap_0015_OK_C3_20230925165320.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0015/bottle_cap_0015_OK_C4_20230925165320.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0015/bottle_cap_0015_OK_C5_20230925165320.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0017/bottle_cap_0017_OK_C1_20230925165348.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0017/bottle_cap_0017_OK_C2_20230925165348.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0017/bottle_cap_0017_OK_C3_20230925165348.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0017/bottle_cap_0017_OK_C4_20230925165348.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0017/bottle_cap_0017_OK_C5_20230925165348.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0019/bottle_cap_0019_OK_C1_20230925165420.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0019/bottle_cap_0019_OK_C2_20230925165420.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0019/bottle_cap_0019_OK_C3_20230925165420.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0019/bottle_cap_0019_OK_C4_20230925165420.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0019/bottle_cap_0019_OK_C5_20230925165420.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0020/bottle_cap_0020_OK_C1_20230925165433.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0020/bottle_cap_0020_OK_C2_20230925165433.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0020/bottle_cap_0020_OK_C3_20230925165433.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0020/bottle_cap_0020_OK_C4_20230925165433.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0020/bottle_cap_0020_OK_C5_20230925165433.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0022/bottle_cap_0022_OK_C1_20230925165503.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0022/bottle_cap_0022_OK_C2_20230925165503.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0022/bottle_cap_0022_OK_C3_20230925165503.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0022/bottle_cap_0022_OK_C4_20230925165503.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0022/bottle_cap_0022_OK_C5_20230925165503.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0023/bottle_cap_0023_OK_C1_20230925165516.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0023/bottle_cap_0023_OK_C2_20230925165516.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0023/bottle_cap_0023_OK_C3_20230925165516.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0023/bottle_cap_0023_OK_C4_20230925165516.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0023/bottle_cap_0023_OK_C5_20230925165516.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0025/bottle_cap_0025_OK_C1_20230925165553.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0025/bottle_cap_0025_OK_C2_20230925165553.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0025/bottle_cap_0025_OK_C3_20230925165553.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0025/bottle_cap_0025_OK_C4_20230925165553.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0025/bottle_cap_0025_OK_C5_20230925165553.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0034/bottle_cap_0034_OK_C1_20230925165754.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0034/bottle_cap_0034_OK_C2_20230925165754.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0034/bottle_cap_0034_OK_C3_20230925165754.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0034/bottle_cap_0034_OK_C4_20230925165754.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0034/bottle_cap_0034_OK_C5_20230925165754.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0037/bottle_cap_0037_OK_C1_20230925165832.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0037/bottle_cap_0037_OK_C2_20230925165832.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0037/bottle_cap_0037_OK_C3_20230925165832.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0037/bottle_cap_0037_OK_C4_20230925165832.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0037/bottle_cap_0037_OK_C5_20230925165832.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0039/bottle_cap_0039_OK_C1_20230925165905.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0039/bottle_cap_0039_OK_C2_20230925165905.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0039/bottle_cap_0039_OK_C3_20230925165905.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0039/bottle_cap_0039_OK_C4_20230925165905.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0039/bottle_cap_0039_OK_C5_20230925165905.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0044/bottle_cap_0044_OK_C1_20230925170019.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0044/bottle_cap_0044_OK_C2_20230925170019.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0044/bottle_cap_0044_OK_C3_20230925170019.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0044/bottle_cap_0044_OK_C4_20230925170019.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0044/bottle_cap_0044_OK_C5_20230925170019.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0045/bottle_cap_0045_OK_C1_20230925170033.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0045/bottle_cap_0045_OK_C2_20230925170033.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0045/bottle_cap_0045_OK_C3_20230925170033.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0045/bottle_cap_0045_OK_C4_20230925170033.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0045/bottle_cap_0045_OK_C5_20230925170033.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0046/bottle_cap_0046_OK_C1_20230925170046.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0046/bottle_cap_0046_OK_C2_20230925170046.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0046/bottle_cap_0046_OK_C3_20230925170046.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0046/bottle_cap_0046_OK_C4_20230925170046.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0046/bottle_cap_0046_OK_C5_20230925170046.jpg",
+      "mask_path": null
+    }
+  ],
+  "test": [
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0004/bottle_cap_0004_OK_C1_20230925165040.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0004/bottle_cap_0004_OK_C2_20230925165040.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0004/bottle_cap_0004_OK_C3_20230925165040.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0004/bottle_cap_0004_OK_C4_20230925165040.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0004/bottle_cap_0004_OK_C5_20230925165040.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0005/bottle_cap_0005_OK_C1_20230925165055.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0005/bottle_cap_0005_OK_C2_20230925165055.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0005/bottle_cap_0005_OK_C3_20230925165055.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0005/bottle_cap_0005_OK_C4_20230925165055.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0005/bottle_cap_0005_OK_C5_20230925165055.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0006/bottle_cap_0006_OK_C1_20230925165110.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0006/bottle_cap_0006_OK_C2_20230925165110.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0006/bottle_cap_0006_OK_C3_20230925165110.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0006/bottle_cap_0006_OK_C4_20230925165110.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0006/bottle_cap_0006_OK_C5_20230925165110.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0008/bottle_cap_0008_OK_C1_20230925165145.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0008/bottle_cap_0008_OK_C2_20230925165145.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0008/bottle_cap_0008_OK_C3_20230925165145.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0008/bottle_cap_0008_OK_C4_20230925165145.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0008/bottle_cap_0008_OK_C5_20230925165145.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0012/bottle_cap_0012_OK_C1_20230925165238.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0012/bottle_cap_0012_OK_C2_20230925165238.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0012/bottle_cap_0012_OK_C3_20230925165238.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0012/bottle_cap_0012_OK_C4_20230925165238.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0012/bottle_cap_0012_OK_C5_20230925165238.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0013/bottle_cap_0013_OK_C1_20230925165251.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0013/bottle_cap_0013_OK_C2_20230925165251.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0013/bottle_cap_0013_OK_C3_20230925165251.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0013/bottle_cap_0013_OK_C4_20230925165251.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0013/bottle_cap_0013_OK_C5_20230925165251.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0016/bottle_cap_0016_OK_C1_20230925165333.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0016/bottle_cap_0016_OK_C2_20230925165333.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0016/bottle_cap_0016_OK_C3_20230925165333.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0016/bottle_cap_0016_OK_C4_20230925165333.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0016/bottle_cap_0016_OK_C5_20230925165333.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0018/bottle_cap_0018_OK_C1_20230925165403.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0018/bottle_cap_0018_OK_C2_20230925165403.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0018/bottle_cap_0018_OK_C3_20230925165403.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0018/bottle_cap_0018_OK_C4_20230925165403.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0018/bottle_cap_0018_OK_C5_20230925165403.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0021/bottle_cap_0021_OK_C1_20230925165451.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0021/bottle_cap_0021_OK_C2_20230925165451.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0021/bottle_cap_0021_OK_C3_20230925165451.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0021/bottle_cap_0021_OK_C4_20230925165451.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0021/bottle_cap_0021_OK_C5_20230925165451.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0024/bottle_cap_0024_OK_C1_20230925165533.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0024/bottle_cap_0024_OK_C2_20230925165533.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0024/bottle_cap_0024_OK_C3_20230925165533.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0024/bottle_cap_0024_OK_C4_20230925165533.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "OK/S0024/bottle_cap_0024_OK_C5_20230925165533.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "AK",
+      "image_path": "NG/AK/S0001/bottle_cap_0001_NG_AK_C1_20230926102621.jpg",
+      "mask_path": "NG/AK/S0001/bottle_cap_0001_NG_AK_C1_20230926102621.png"
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "AK",
+      "image_path": "NG/AK/S0001/bottle_cap_0001_NG_AK_C2_20230926102621.jpg",
+      "mask_path": "NG/AK/S0001/bottle_cap_0001_NG_AK_C2_20230926102621.png"
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "AK",
+      "image_path": "NG/AK/S0001/bottle_cap_0001_NG_AK_C3_20230926102621.jpg",
+      "mask_path": "NG/AK/S0001/bottle_cap_0001_NG_AK_C3_20230926102621.png"
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "AK",
+      "image_path": "NG/AK/S0001/bottle_cap_0001_NG_AK_C4_20230926102621.jpg",
+      "mask_path": "NG/AK/S0001/bottle_cap_0001_NG_AK_C4_20230926102621.png"
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "AK",
+      "image_path": "NG/AK/S0001/bottle_cap_0001_NG_AK_C5_20230926102621.jpg",
+      "mask_path": "NG/AK/S0001/bottle_cap_0001_NG_AK_C5_20230926102621.png"
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "HS",
+      "image_path": "NG/HS/S0001/bottle_cap_0001_NG_HS_C1_20230926095029.jpg",
+      "mask_path": "NG/HS/S0001/bottle_cap_0001_NG_HS_C1_20230926095029.png"
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "HS",
+      "image_path": "NG/HS/S0001/bottle_cap_0001_NG_HS_C2_20230926095029.jpg",
+      "mask_path": "NG/HS/S0001/bottle_cap_0001_NG_HS_C2_20230926095029.png"
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "HS",
+      "image_path": "NG/HS/S0001/bottle_cap_0001_NG_HS_C3_20230926095029.jpg",
+      "mask_path": "NG/HS/S0001/bottle_cap_0001_NG_HS_C3_20230926095029.png"
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "HS",
+      "image_path": "NG/HS/S0001/bottle_cap_0001_NG_HS_C4_20230926095029.jpg",
+      "mask_path": "NG/HS/S0001/bottle_cap_0001_NG_HS_C4_20230926095029.png"
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "HS",
+      "image_path": "NG/HS/S0001/bottle_cap_0001_NG_HS_C5_20230926095029.jpg",
+      "mask_path": "NG/HS/S0001/bottle_cap_0001_NG_HS_C5_20230926095029.png"
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "NG/QS/S0001/bottle_cap_0001_NG_QS_C1_20230926090348.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "QS",
+      "image_path": "NG/QS/S0001/bottle_cap_0001_NG_QS_C2_20230926090348.jpg",
+      "mask_path": "NG/QS/S0001/bottle_cap_0001_NG_QS_C2_20230926090348.png"
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "NG/QS/S0001/bottle_cap_0001_NG_QS_C3_20230926090348.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "NG/QS/S0001/bottle_cap_0001_NG_QS_C4_20230926090348.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "QS",
+      "image_path": "NG/QS/S0001/bottle_cap_0001_NG_QS_C5_20230926090348.jpg",
+      "mask_path": "NG/QS/S0001/bottle_cap_0001_NG_QS_C5_20230926090348.png"
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "NG/ZW/S0001/bottle_cap_0001_NG_ZW_C1_20230926112305.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "ZW",
+      "image_path": "NG/ZW/S0001/bottle_cap_0001_NG_ZW_C2_20230926112305.jpg",
+      "mask_path": "NG/ZW/S0001/bottle_cap_0001_NG_ZW_C2_20230926112305.png"
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "ZW",
+      "image_path": "NG/ZW/S0001/bottle_cap_0001_NG_ZW_C3_20230926112305.jpg",
+      "mask_path": "NG/ZW/S0001/bottle_cap_0001_NG_ZW_C3_20230926112305.png"
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "NG/ZW/S0001/bottle_cap_0001_NG_ZW_C4_20230926112305.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "ZW",
+      "image_path": "NG/ZW/S0001/bottle_cap_0001_NG_ZW_C5_20230926112305.jpg",
+      "mask_path": "NG/ZW/S0001/bottle_cap_0001_NG_ZW_C5_20230926112305.png"
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "AK",
+      "image_path": "NG/AK/S0002/bottle_cap_0002_NG_AK_C1_20230926102655.jpg",
+      "mask_path": "NG/AK/S0002/bottle_cap_0002_NG_AK_C1_20230926102655.png"
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "AK",
+      "image_path": "NG/AK/S0002/bottle_cap_0002_NG_AK_C2_20230926102655.jpg",
+      "mask_path": "NG/AK/S0002/bottle_cap_0002_NG_AK_C2_20230926102655.png"
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "AK",
+      "image_path": "NG/AK/S0002/bottle_cap_0002_NG_AK_C3_20230926102655.jpg",
+      "mask_path": "NG/AK/S0002/bottle_cap_0002_NG_AK_C3_20230926102655.png"
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "AK",
+      "image_path": "NG/AK/S0002/bottle_cap_0002_NG_AK_C4_20230926102655.jpg",
+      "mask_path": "NG/AK/S0002/bottle_cap_0002_NG_AK_C4_20230926102655.png"
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "AK",
+      "image_path": "NG/AK/S0002/bottle_cap_0002_NG_AK_C5_20230926102655.jpg",
+      "mask_path": "NG/AK/S0002/bottle_cap_0002_NG_AK_C5_20230926102655.png"
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "HS",
+      "image_path": "NG/HS/S0002/bottle_cap_0002_NG_HS_C1_20230926095144.jpg",
+      "mask_path": "NG/HS/S0002/bottle_cap_0002_NG_HS_C1_20230926095144.png"
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "HS",
+      "image_path": "NG/HS/S0002/bottle_cap_0002_NG_HS_C2_20230926095144.jpg",
+      "mask_path": "NG/HS/S0002/bottle_cap_0002_NG_HS_C2_20230926095144.png"
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "HS",
+      "image_path": "NG/HS/S0002/bottle_cap_0002_NG_HS_C3_20230926095144.jpg",
+      "mask_path": "NG/HS/S0002/bottle_cap_0002_NG_HS_C3_20230926095144.png"
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "HS",
+      "image_path": "NG/HS/S0002/bottle_cap_0002_NG_HS_C4_20230926095144.jpg",
+      "mask_path": "NG/HS/S0002/bottle_cap_0002_NG_HS_C4_20230926095144.png"
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "HS",
+      "image_path": "NG/HS/S0002/bottle_cap_0002_NG_HS_C5_20230926095144.jpg",
+      "mask_path": "NG/HS/S0002/bottle_cap_0002_NG_HS_C5_20230926095144.png"
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "NG/QS/S0002/bottle_cap_0002_NG_QS_C1_20230926090450.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "NG/QS/S0002/bottle_cap_0002_NG_QS_C2_20230926090450.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "NG/QS/S0002/bottle_cap_0002_NG_QS_C3_20230926090450.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "QS",
+      "image_path": "NG/QS/S0002/bottle_cap_0002_NG_QS_C4_20230926090450.jpg",
+      "mask_path": "NG/QS/S0002/bottle_cap_0002_NG_QS_C4_20230926090450.png"
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "QS",
+      "image_path": "NG/QS/S0002/bottle_cap_0002_NG_QS_C5_20230926090450.jpg",
+      "mask_path": "NG/QS/S0002/bottle_cap_0002_NG_QS_C5_20230926090450.png"
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "ZW",
+      "image_path": "NG/ZW/S0002/bottle_cap_0002_NG_ZW_C1_20230926112430.jpg",
+      "mask_path": "NG/ZW/S0002/bottle_cap_0002_NG_ZW_C1_20230926112430.png"
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "NG/ZW/S0002/bottle_cap_0002_NG_ZW_C2_20230926112430.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "OK",
+      "image_path": "NG/ZW/S0002/bottle_cap_0002_NG_ZW_C3_20230926112430.jpg",
+      "mask_path": null
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "ZW",
+      "image_path": "NG/ZW/S0002/bottle_cap_0002_NG_ZW_C4_20230926112430.jpg",
+      "mask_path": "NG/ZW/S0002/bottle_cap_0002_NG_ZW_C4_20230926112430.png"
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "ZW",
+      "image_path": "NG/ZW/S0002/bottle_cap_0002_NG_ZW_C5_20230926112430.jpg",
+      "mask_path": "NG/ZW/S0002/bottle_cap_0002_NG_ZW_C5_20230926112430.png"
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "AK",
+      "image_path": "NG/AK/S0003/bottle_cap_0003_NG_AK_C1_20230926102725.jpg",
+      "mask_path": "NG/AK/S0003/bottle_cap_0003_NG_AK_C1_20230926102725.png"
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "AK",
+      "image_path": "NG/AK/S0003/bottle_cap_0003_NG_AK_C2_20230926102725.jpg",
+      "mask_path": "NG/AK/S0003/bottle_cap_0003_NG_AK_C2_20230926102725.png"
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "AK",
+      "image_path": "NG/AK/S0003/bottle_cap_0003_NG_AK_C3_20230926102725.jpg",
+      "mask_path": "NG/AK/S0003/bottle_cap_0003_NG_AK_C3_20230926102725.png"
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "AK",
+      "image_path": "NG/AK/S0003/bottle_cap_0003_NG_AK_C4_20230926102725.jpg",
+      "mask_path": "NG/AK/S0003/bottle_cap_0003_NG_AK_C4_20230926102725.png"
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "AK",
+      "image_path": "NG/AK/S0003/bottle_cap_0003_NG_AK_C5_20230926102725.jpg",
+      "mask_path": "NG/AK/S0003/bottle_cap_0003_NG_AK_C5_20230926102725.png"
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "HS",
+      "image_path": "NG/HS/S0003/bottle_cap_0003_NG_HS_C1_20230926095200.jpg",
+      "mask_path": "NG/HS/S0003/bottle_cap_0003_NG_HS_C1_20230926095200.png"
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "HS",
+      "image_path": "NG/HS/S0003/bottle_cap_0003_NG_HS_C2_20230926095200.jpg",
+      "mask_path": "NG/HS/S0003/bottle_cap_0003_NG_HS_C2_20230926095200.png"
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "HS",
+      "image_path": "NG/HS/S0003/bottle_cap_0003_NG_HS_C3_20230926095200.jpg",
+      "mask_path": "NG/HS/S0003/bottle_cap_0003_NG_HS_C3_20230926095200.png"
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "HS",
+      "image_path": "NG/HS/S0003/bottle_cap_0003_NG_HS_C4_20230926095200.jpg",
+      "mask_path": "NG/HS/S0003/bottle_cap_0003_NG_HS_C4_20230926095200.png"
+    },
+    {
+      "category": "bottle_cap",
+      "anomaly_class": "HS",
+      "image_path": "NG/HS/S0003/bottle_cap_0003_NG_HS_C5_20230926095200.jpg",
+      "mask_path": "NG/HS/S0003/bottle_cap_0003_NG_HS_C5_20230926095200.png"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "status": "pass",
+  "mvad_root": "F:\\baseline\\MVAD",
+  "seed": 7,
+  "batch_size": 2,
+  "checks": [
+    {
+      "scale": 0,
+      "d_model": 64,
+      "n_win": 14,
+      "shape": [
+        2,
+        64,
+        64,
+        64
+      ],
+      "max_abs_diff": 0.0,
+      "threshold": 1e-06,
+      "status": "pass"
+    },
+    {
+      "scale": 1,
+      "d_model": 128,
+      "n_win": 9,
+      "shape": [
+        2,
+        32,
+        32,
+        128
+      ],
+      "max_abs_diff": 0.0,
+      "threshold": 1e-06,
+      "status": "pass"
+    },
+    {
+      "scale": 2,
+      "d_model": 256,
+      "n_win": 6,
+      "shape": [
+        2,
+        16,
+        16,
+        256
+      ],
+      "max_abs_diff": 0.0,
+      "threshold": 1e-06,
+      "status": "pass"
+    }
+  ],
+  "failures": []
+}

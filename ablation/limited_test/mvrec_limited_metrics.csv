@@ -1,0 +1,7 @@
+category,class,config,elapsed_sec,loss_mean,mAP_sp_max,mAUROC_sp_max,name,num_images,test_batches
+baseline,audiojack,configs/mvad/mvad_realiad_split.py,0.7849125862121582,97.94458516438802,0.2,0.5555555555555556,baseline,10,6
+baseline,pcb,configs/mvad/mvad_realiad_split.py,0.7900803089141846,97.94458516438802,0.42126984126984124,0.24,baseline,10,6
+baseline,zipper,configs/mvad/mvad_realiad_split.py,0.7961609363555908,97.94458516438802,0.4411111111111111,0.32,baseline,10,6
+full,audiojack,configs/mvad/mvad_realiad_mvrec.py,0.7976977825164795,121.59998067220052,0.16666666666666666,0.4444444444444444,full_mvrec,10,6
+full,pcb,configs/mvad/mvad_realiad_mvrec.py,0.8027205467224121,121.59998067220052,0.39388888888888884,0.16000000000000003,full_mvrec,10,6
+full,zipper,configs/mvad/mvad_realiad_mvrec.py,0.8076367378234863,121.59998067220052,0.49682539682539684,0.4,full_mvrec,10,6

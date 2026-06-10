@@ -1,0 +1,15 @@
+[
+  {
+    "name": "baseline",
+    "category": "baseline",
+    "config": "configs/mvad/mvad_realiad_split.py",
+    "mode": "train",
+    "state": "done",
+    "returncode": 0,
+    "elapsed_sec": 19.317211389541626,
+    "started_at": "2026-06-10 14:02:48",
+    "finished_at": "2026-06-10 14:03:07",
+    "log": "F:\\baseline\\MVREC\\ablation\\mint5_baseline_rngfix_0610_logs\\baseline_train.log",
+    "command": "python run.py -c configs/mvad/mvad_realiad_split.py -m train trainer.epoch_full=5 trainer.test_start_epoch=5 trainer.test_per_epoch=5 trainer.data.batch_size_per_gpu_test=1 trainer.data.num_workers_per_gpu=0 fvcore_is=False data.cls_names=['mint'] data.json_root=F:/baseline/MVREC/ablation/mint_subset_jsons trainer.logdir_sub='mvrec_mint5_baseline_rngfix_0610_baseline'"
+  }
+]

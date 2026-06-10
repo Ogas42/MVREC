@@ -1,0 +1,66 @@
+[
+  {
+    "name": "baseline",
+    "category": "baseline",
+    "config": "configs/mvad/mvad_realiad_split.py",
+    "claim": "Original MVAD raw correlation selection.",
+    "train_command": "CUDA_VISIBLE_DEVICES=0 python run.py -c configs/mvad/mvad_realiad_split.py -m train",
+    "test_command": "CUDA_VISIBLE_DEVICES=0 python run.py -c configs/mvad/mvad_realiad_split.py -m test"
+  },
+  {
+    "name": "plugin_skeleton",
+    "category": "control",
+    "config": "configs/mvad/mvad_realiad_mvrec_skeleton.py",
+    "claim": "MV-REC insertion overhead with all calibration disabled.",
+    "train_command": "CUDA_VISIBLE_DEVICES=0 python run.py -c configs/mvad/mvad_realiad_mvrec_skeleton.py -m train",
+    "test_command": "CUDA_VISIBLE_DEVICES=0 python run.py -c configs/mvad/mvad_realiad_mvrec_skeleton.py -m test"
+  },
+  {
+    "name": "query_veil",
+    "category": "target_query_calibration",
+    "config": "configs/mvad/mvad_realiad_mvrec_query_veil.py",
+    "claim": "Adaptive target query veiling only.",
+    "train_command": "CUDA_VISIBLE_DEVICES=0 python run.py -c configs/mvad/mvad_realiad_mvrec_query_veil.py -m train",
+    "test_command": "CUDA_VISIBLE_DEVICES=0 python run.py -c configs/mvad/mvad_realiad_mvrec_query_veil.py -m test"
+  },
+  {
+    "name": "load_only",
+    "category": "support_load_calibration",
+    "config": "configs/mvad/mvad_realiad_mvrec_load_only.py",
+    "claim": "Support load penalty without reference deviation.",
+    "train_command": "CUDA_VISIBLE_DEVICES=0 python run.py -c configs/mvad/mvad_realiad_mvrec_load_only.py -m train",
+    "test_command": "CUDA_VISIBLE_DEVICES=0 python run.py -c configs/mvad/mvad_realiad_mvrec_load_only.py -m test"
+  },
+  {
+    "name": "refdev_only",
+    "category": "support_reference_calibration",
+    "config": "configs/mvad/mvad_realiad_mvrec_refdev_only.py",
+    "claim": "Support reference deviation penalty without load.",
+    "train_command": "CUDA_VISIBLE_DEVICES=0 python run.py -c configs/mvad/mvad_realiad_mvrec_refdev_only.py -m train",
+    "test_command": "CUDA_VISIBLE_DEVICES=0 python run.py -c configs/mvad/mvad_realiad_mvrec_refdev_only.py -m test"
+  },
+  {
+    "name": "lrc",
+    "category": "joint_load_reference_calibration",
+    "config": "configs/mvad/mvad_realiad_mvrec_lrc.py",
+    "claim": "Joint load-reference evidence calibration.",
+    "train_command": "CUDA_VISIBLE_DEVICES=0 python run.py -c configs/mvad/mvad_realiad_mvrec_lrc.py -m train",
+    "test_command": "CUDA_VISIBLE_DEVICES=0 python run.py -c configs/mvad/mvad_realiad_mvrec_lrc.py -m test"
+  },
+  {
+    "name": "gate",
+    "category": "context_injection_calibration",
+    "config": "configs/mvad/mvad_realiad_mvrec_gate.py",
+    "claim": "EvidenceGate context injection calibration only.",
+    "train_command": "CUDA_VISIBLE_DEVICES=0 python run.py -c configs/mvad/mvad_realiad_mvrec_gate.py -m train",
+    "test_command": "CUDA_VISIBLE_DEVICES=0 python run.py -c configs/mvad/mvad_realiad_mvrec_gate.py -m test"
+  },
+  {
+    "name": "full_mvrec",
+    "category": "full",
+    "config": "configs/mvad/mvad_realiad_mvrec.py",
+    "claim": "Full MV-REC: QueryVeil + LRC + EvidenceGate.",
+    "train_command": "CUDA_VISIBLE_DEVICES=0 python run.py -c configs/mvad/mvad_realiad_mvrec.py -m train",
+    "test_command": "CUDA_VISIBLE_DEVICES=0 python run.py -c configs/mvad/mvad_realiad_mvrec.py -m test"
+  }
+]

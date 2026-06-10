@@ -1,0 +1,158 @@
+C:\Users\lenovo\AppData\Roaming\Python\Python314\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+06/10 07:02:14 PM - ==> Logging on master GPU: 0
+06/10 07:02:14 PM - ==> Running Trainer: MVADTrainer
+06/10 07:02:14 PM - ==> Using GPU: [0] for Training
+06/10 07:02:14 PM - ==> Building model
+06/10 07:02:14 PM - Loaded  from checkpoint 'model/pretrain/resnet34-43635321.pth'
+06/10 07:02:15 PM - ==> Creating optimizer
+06/10 07:02:15 PM - ==> Loading dataset: RealIAD_MV_Split
+06/10 07:02:15 PM - ==> ********** cfg ********** 
+fvcore_is                            : False                               
+fvcore_b                             : 5                                   
+fvcore_c                             : 3                                   
+epoch_full                           : 100                                 
+metrics                              : ['mAUROC_sa_max', 'mAP_sa_max', 'mF1_max_sa_max', 'mAUROC_sp_max', 'mAP_sp_max', 'mF1_max_sp_max', 'mAUROC_px', 'mAP_px', 'mF1_max_px', 'mAUPRO_px']
+use_adeval                           : True                                
+evaluator.kwargs                     : {'metrics': ['mAUROC_sa_max', 'mAP_sa_max', 'mF1_max_sa_max', 'mAUROC_sp_max', 'mAP_sp_max', 'mF1_max_sp_max', 'mAUROC_px', 'mAP_px', 'mF1_max_px', 'mAUPRO_px'], 'pooling_ks': None, 'max_step_aupro': 100, 'use_adeval': True}
+vis                                  : False                               
+vis_dir                              : realiad_mvad                        
+optim.lr                             : 0.0125                              
+optim.kwargs                         : {'name': 'adamw', 'betas': (0.9, 0.999), 'eps': 1e-08, 'weight_decay': 0.0001, 'amsgrad': False}
+trainer.name                         : MVADTrainer                         
+trainer.checkpoint                   : runs                                
+trainer.logdir_sub                   : mvrec_multi5_20ep_0610_baseline     
+trainer.resume_dir                   :                                     
+trainer.cuda_deterministic           : False                               
+trainer.epoch_full                   : 20                                  
+trainer.scheduler_kwargs             : {'name': 'step', 'lr_noise': None, 'noise_pct': 0.67, 'noise_std': 1.0, 'noise_seed': 42, 'lr_min': 0.000125, 'warmup_lr': 1.25e-05, 'warmup_iters': -1, 'cooldown_iters': 0, 'warmup_epochs': 0, 'cooldown_epochs': 0, 'use_iters': True, 'patience_iters': 0, 'patience_epochs': 0, 'decay_iters': 0, 'decay_epochs': 80, 'cycle_decay': 0.1, 'decay_rate': 0.1}
+trainer.mixup_kwargs                 : {'mixup_alpha': 0.8, 'cutmix_alpha': 1.0, 'cutmix_minmax': None, 'prob': 0.0, 'switch_prob': 0.5, 'mode': 'batch', 'correct_lam': True, 'label_smoothing': 0.1}
+trainer.test_start_epoch             : 20                                  
+trainer.test_per_epoch               : 20                                  
+trainer.find_unused_parameters       : False                               
+trainer.sync_BN                      : apex                                
+trainer.dist_BN                      :                                     
+trainer.scaler                       : none                                
+trainer.data.batch_size              : 8                                   
+trainer.data.batch_size_per_gpu      : 8                                   
+trainer.data.batch_size_test         : 1                                   
+trainer.data.batch_size_per_gpu_test : 1                                   
+trainer.data.num_workers_per_gpu     : 0                                   
+trainer.data.drop_last               : True                                
+trainer.data.pin_memory              : True                                
+trainer.data.persistent_workers      : False                               
+trainer.data.num_workers             : 0                                   
+trainer.iter                         : 0                                   
+trainer.epoch                        : 0                                   
+trainer.iter_full                    : 240                                 
+trainer.metric_recorder              : {'mAUROC_sa_max_audiojack': [], 'mAP_sa_max_audiojack': [], 'mF1_max_sa_max_audiojack': [], 'mAUROC_sp_max_audiojack': [], 'mAP_sp_max_audiojack': [], 'mF1_max_sp_max_audiojack': [], 'mAUROC_px_audiojack': [], 'mAP_px_audiojack': [], 'mF1_max_px_audiojack': [], 'mAUPRO_px_audiojack': [], 'mAUROC_sa_max_bottle_cap': [], 'mAP_sa_max_bottle_cap': [], 'mF1_max_sa_max_bottle_cap': [], 'mAUROC_sp_max_bottle_cap': [], 'mAP_sp_max_bottle_cap': [], 'mF1_max_sp_max_bottle_cap': [], 'mAUROC_px_bottle_cap': [], 'mAP_px_bottle_cap': [], 'mF1_max_px_bottle_cap': [], 'mAUPRO_px_bottle_cap': [], 'mAUROC_sa_max_mint': [], 'mAP_sa_max_mint': [], 'mF1_max_sa_max_mint': [], 'mAUROC_sp_max_mint': [], 'mAP_sp_max_mint': [], 'mF1_max_sp_max_mint': [], 'mAUROC_px_mint': [], 'mAP_px_mint': [], 'mF1_max_px_mint': [], 'mAUPRO_px_mint': [], 'mAUROC_sa_max_pcb': [], 'mAP_sa_max_pcb': [], 'mF1_max_sa_max_pcb': [], 'mAUROC_sp_max_pcb': [], 'mAP_sp_max_pcb': [], 'mF1_max_sp_max_pcb': [], 'mAUROC_px_pcb': [], 'mAP_px_pcb': [], 'mF1_max_px_pcb': [], 'mAUPRO_px_pcb': [], 'mAUROC_sa_max_usb': [], 'mAUROC_sa_max_Avg': [], 'mAP_sa_max_usb': [], 'mAP_sa_max_Avg': [], 'mF1_max_sa_max_usb': [], 'mF1_max_sa_max_Avg': [], 'mAUROC_sp_max_usb': [], 'mAUROC_sp_max_Avg': [], 'mAP_sp_max_usb': [], 'mAP_sp_max_Avg': [], 'mF1_max_sp_max_usb': [], 'mF1_max_sp_max_Avg': [], 'mAUROC_px_usb': [], 'mAUROC_px_Avg': [], 'mAP_px_usb': [], 'mAP_px_Avg': [], 'mF1_max_px_usb': [], 'mF1_max_px_Avg': [], 'mAUPRO_px_usb': [], 'mAUPRO_px_Avg': []}
+loss.loss_terms                      : [{'type': 'L2Loss', 'name': 'pixel', 'lam': 5.0}]
+loss.clip_grad                       : 5.0                                 
+loss.create_graph                    : False                               
+loss.retain_graph                    : False                               
+adv                                  : False                               
+logging.log_terms_train              : [{'name': 'batch_t', 'fmt': ':>5.3f', 'add_name': 'avg'}, {'name': 'data_t', 'fmt': ':>5.3f'}, {'name': 'optim_t', 'fmt': ':>5.3f'}, {'name': 'lr', 'fmt': ':>7.6f'}, {'name': 'cos', 'suffixes': [''], 'fmt': ':>5.3f', 'add_name': 'avg'}]
+logging.log_terms_test               : [{'name': 'batch_t', 'fmt': ':>5.3f', 'add_name': 'avg'}, {'name': 'cos', 'suffixes': [''], 'fmt': ':>5.3f', 'add_name': 'avg'}]
+logging.train_reset_log_per          : 50                                  
+logging.train_log_per                : 50                                  
+logging.test_log_per                 : 50                                  
+data.sampler                         : naive                               
+data.loader_type                     : pil                                 
+data.loader_type_target              : pil_L                               
+data.type                            : RealIAD_MV_Split                    
+data.root                            : data/realiad                        
+data.meta                            : meta.json                           
+data.cls_names                       : ['audiojack', 'bottle_cap', 'mint', 'pcb', 'usb']
+data.train_transforms                : [{'type': 'Resize', 'size': (256, 256), 'interpolation': <InterpolationMode.BILINEAR: 'bilinear'>}, {'type': 'CenterCrop', 'size': (256, 256)}, {'type': 'ToTensor'}, {'type': 'Normalize', 'mean': (0.485, 0.456, 0.406), 'std': (0.229, 0.224, 0.225), 'inplace': True}]
+data.test_transforms                 : [{'type': 'Resize', 'size': (256, 256), 'interpolation': <InterpolationMode.BILINEAR: 'bilinear'>}, {'type': 'CenterCrop', 'size': (256, 256)}, {'type': 'ToTensor'}, {'type': 'Normalize', 'mean': (0.485, 0.456, 0.406), 'std': (0.229, 0.224, 0.225), 'inplace': True}]
+data.target_transforms               : [{'type': 'Resize', 'size': (256, 256), 'interpolation': <InterpolationMode.BILINEAR: 'bilinear'>}, {'type': 'CenterCrop', 'size': (256, 256)}, {'type': 'ToTensor'}]
+data.use_sample                      : True                                
+data.views                           : []                                  
+data.image_root                      : F:\realiad\realiad_256              
+data.json_root                       : F:/baseline/MVREC/ablation/multi5_subset_jsons
+data.train_size                      : 12                                  
+data.test_size                       : 100                                 
+data.train_length                    : 100                                 
+data.test_length                     : 100                                 
+model_t.name                         : timm_resnet34                       
+model_t.kwargs                       : {'pretrained': False, 'checkpoint_path': 'model/pretrain/resnet34-43635321.pth', 'strict': False, 'features_only': True, 'out_indices': [1, 2, 3]}
+model_s.name                         : de_resnet34                         
+model_s.kwargs                       : {'pretrained': False, 'checkpoint_path': '', 'strict': False}
+model.name                           : mvad                                
+model.kwargs                         : {'pretrained': False, 'checkpoint_path': '', 'strict': False, 'model_t': Namespace(name='timm_resnet34', kwargs={'pretrained': False, 'checkpoint_path': 'model/pretrain/resnet34-43635321.pth', 'strict': False, 'features_only': True, 'out_indices': [1, 2, 3]}), 'model_s': Namespace(name='de_resnet34', kwargs={'pretrained': False, 'checkpoint_path': '', 'strict': False})}
+seed                                 : 42                                  
+size                                 : 256                                 
+warmup_epochs                        : 0                                   
+test_start_epoch                     : 100                                 
+test_per_epoch                       : 100                                 
+batch_train                          : 8                                   
+batch_test_per                       : 8                                   
+lr                                   : 0.0125                              
+weight_decay                         : 0.0001                              
+cfg_path                             : configs.mvad.mvad_realiad_split     
+mode                                 : train                               
+sleep                                : -1                                  
+memory                               : -1                                  
+dist_url                             : env://                              
+logger_rank                          : 0                                   
+opts                                 : ['trainer.epoch_full=20', 'trainer.test_start_epoch=20', 'trainer.test_per_epoch=20', 'trainer.data.batch_size_per_gpu_test=1', 'trainer.data.num_workers_per_gpu=0', 'fvcore_is=False', "data.cls_names=['audiojack','bottle_cap','mint','pcb','usb']", 'data.json_root=F:/baseline/MVREC/ablation/multi5_subset_jsons', "trainer.logdir_sub='mvrec_multi5_20ep_0610_baseline'"]
+command                              : python3 -m torch.distributed.launch --nproc_per_node=$nproc_per_node --nnodes=$nnodes --node_rank=$node_rank --master_addr=$master_addr --master_port=$master_port --use_env run.py -c configs.mvad.mvad_realiad_split -m train --sleep -1 --memory -1 --dist_url env:// --logger_rank 0 trainer.epoch_full=20 trainer.test_start_epoch=20 trainer.test_per_epoch=20 trainer.data.batch_size_per_gpu_test=1 trainer.data.num_workers_per_gpu=0 fvcore_is=False data.cls_names=['audiojack','bottle_cap','mint','pcb','usb'] data.json_root=F:/baseline/MVREC/ablation/multi5_subset_jsons trainer.logdir_sub='mvrec_multi5_20ep_0610_baseline'
+task_start_time                      : 156921.1789981                      
+dist                                 : False                               
+world_size                           : 1                                   
+rank                                 : 0                                   
+local_rank                           : 0                                   
+ngpus_per_node                       : 1                                   
+nnodes                               : 1                                   
+master                               : True                                
+logdir                               : runs/MVADTrainer_configs_mvad_mvad_realiad_split_mvrec_multi5_20ep_0610_baseline
+logger.filters                       : []                                  
+logger.name                          : root                                
+logger.level                         : 20                                  
+logger.parent                        : None                                
+logger.propagate                     : True                                
+logger.disabled                      : False                               
+logdir_train                         : runs/MVADTrainer_configs_mvad_mvad_realiad_split_mvrec_multi5_20ep_0610_baseline/show_train
+logdir_test                          : runs/MVADTrainer_configs_mvad_mvad_realiad_split_mvrec_multi5_20ep_0610_baseline/show_test
+06/10 07:02:15 PM - ==> Starting training with 1 nodes x 1 GPUs
+06/10 07:02:24 PM - ==> Total time: 0:00:09	 Eta: 0:03:02 	Logged in 'runs/MVADTrainer_configs_mvad_mvad_realiad_split_mvrec_multi5_20ep_0610_baseline'
+06/10 07:02:30 PM - ==> Total time: 0:00:15	 Eta: 0:02:17 	Logged in 'runs/MVADTrainer_configs_mvad_mvad_realiad_split_mvrec_multi5_20ep_0610_baseline'
+06/10 07:02:35 PM - ==> Total time: 0:00:20	 Eta: 0:01:58 	Logged in 'runs/MVADTrainer_configs_mvad_mvad_realiad_split_mvrec_multi5_20ep_0610_baseline'
+06/10 07:02:41 PM - ==> Total time: 0:00:26	 Eta: 0:01:45 	Logged in 'runs/MVADTrainer_configs_mvad_mvad_realiad_split_mvrec_multi5_20ep_0610_baseline'
+06/10 07:02:42 PM - Train: 20.83% [50/240]  [4.2/20.0] [batch_t 0.446 (0.441)] [data_t 0.062] [optim_t 0.384] [lr 0.012500]
+06/10 07:02:46 PM - ==> Total time: 0:00:32	 Eta: 0:01:36 	Logged in 'runs/MVADTrainer_configs_mvad_mvad_realiad_split_mvrec_multi5_20ep_0610_baseline'
+06/10 07:02:52 PM - ==> Total time: 0:00:37	 Eta: 0:01:27 	Logged in 'runs/MVADTrainer_configs_mvad_mvad_realiad_split_mvrec_multi5_20ep_0610_baseline'
+06/10 07:02:58 PM - ==> Total time: 0:00:43	 Eta: 0:01:20 	Logged in 'runs/MVADTrainer_configs_mvad_mvad_realiad_split_mvrec_multi5_20ep_0610_baseline'
+06/10 07:03:03 PM - ==> Total time: 0:00:49	 Eta: 0:01:13 	Logged in 'runs/MVADTrainer_configs_mvad_mvad_realiad_split_mvrec_multi5_20ep_0610_baseline'
+06/10 07:03:06 PM - Train: 41.67% [100/240]  [8.3/20.0] [batch_t 0.462 (0.467)] [data_t 0.063] [optim_t 0.398] [lr 0.012500]
+06/10 07:03:09 PM - ==> Total time: 0:00:55	 Eta: 0:01:07 	Logged in 'runs/MVADTrainer_configs_mvad_mvad_realiad_split_mvrec_multi5_20ep_0610_baseline'
+06/10 07:03:15 PM - ==> Total time: 0:01:00	 Eta: 0:01:00 	Logged in 'runs/MVADTrainer_configs_mvad_mvad_realiad_split_mvrec_multi5_20ep_0610_baseline'
+06/10 07:03:21 PM - ==> Total time: 0:01:06	 Eta: 0:00:54 	Logged in 'runs/MVADTrainer_configs_mvad_mvad_realiad_split_mvrec_multi5_20ep_0610_baseline'
+06/10 07:03:27 PM - ==> Total time: 0:01:12	 Eta: 0:00:48 	Logged in 'runs/MVADTrainer_configs_mvad_mvad_realiad_split_mvrec_multi5_20ep_0610_baseline'
+06/10 07:03:30 PM - Train: 62.50% [150/240]  [12.5/20.0] [batch_t 0.460 (0.463)] [data_t 0.065] [optim_t 0.395] [lr 0.012500]
+06/10 07:03:33 PM - ==> Total time: 0:01:18	 Eta: 0:00:42 	Logged in 'runs/MVADTrainer_configs_mvad_mvad_realiad_split_mvrec_multi5_20ep_0610_baseline'
+06/10 07:03:39 PM - ==> Total time: 0:01:24	 Eta: 0:00:36 	Logged in 'runs/MVADTrainer_configs_mvad_mvad_realiad_split_mvrec_multi5_20ep_0610_baseline'
+06/10 07:03:45 PM - ==> Total time: 0:01:30	 Eta: 0:00:30 	Logged in 'runs/MVADTrainer_configs_mvad_mvad_realiad_split_mvrec_multi5_20ep_0610_baseline'
+06/10 07:03:51 PM - ==> Total time: 0:01:36	 Eta: 0:00:24 	Logged in 'runs/MVADTrainer_configs_mvad_mvad_realiad_split_mvrec_multi5_20ep_0610_baseline'
+06/10 07:03:55 PM - Train: 83.33% [200/240]  [16.7/20.0] [batch_t 0.519 (0.499)] [data_t 0.089] [optim_t 0.430] [lr 0.012500]
+06/10 07:03:57 PM - ==> Total time: 0:01:42	 Eta: 0:00:18 	Logged in 'runs/MVADTrainer_configs_mvad_mvad_realiad_split_mvrec_multi5_20ep_0610_baseline'
+06/10 07:04:07 PM - ==> Total time: 0:01:52	 Eta: 0:00:12 	Logged in 'runs/MVADTrainer_configs_mvad_mvad_realiad_split_mvrec_multi5_20ep_0610_baseline'
+06/10 07:04:14 PM - ==> Total time: 0:01:59	 Eta: 0:00:06 	Logged in 'runs/MVADTrainer_configs_mvad_mvad_realiad_split_mvrec_multi5_20ep_0610_baseline'
+1/1002/1003/1004/1005/1006/1007/1008/1009/10010/10011/10012/10013/10014/10015/10016/10017/10018/10019/10020/10021/10022/10023/10024/10025/10026/10027/10028/10029/10030/10031/10032/10033/10034/10035/10036/10037/10038/10039/10040/10041/10042/10043/10044/10045/10046/10047/10048/10049/10050/10006/10 07:04:28 PM - Test: 50.00% [50/100] [batch_t 0.143 (0.169)]
+51/10052/10053/10054/10055/10056/10057/10058/10059/10060/10061/10062/10063/10064/10065/10066/10067/10068/10069/10070/10071/10072/10073/10074/10075/10076/10077/10078/10079/10080/10081/10082/10083/10084/10085/10086/10087/10088/10089/10090/10091/10092/10093/10094/10095/10096/10097/10098/10099/100100/10006/10 07:04:37 PM - Test: 100.00% [100/100] [batch_t 0.195 (0.169)]
+06/10 07:04:38 PM - ==> Metric Time for audiojack      :   0.002 (mAUROC_sa_max)	  0.001 (mAP_sa_max)	  0.000 (mF1_max_sa_max)	  0.001 (mAUROC_sp_max)	  0.001 (mAP_sp_max)	  0.000 (mF1_max_sp_max)	  0.000 (mAUROC_px)	  0.000 (mAP_px)	  0.576 (mF1_max_px)	  0.000 (mAUPRO_px)	
+06/10 07:04:39 PM - ==> Metric Time for bottle_cap     :   0.001 (mAUROC_sa_max)	  0.000 (mAP_sa_max)	  0.000 (mF1_max_sa_max)	  0.001 (mAUROC_sp_max)	  0.000 (mAP_sp_max)	  0.000 (mF1_max_sp_max)	  0.000 (mAUROC_px)	  0.000 (mAP_px)	  0.465 (mF1_max_px)	  0.000 (mAUPRO_px)	
+06/10 07:04:40 PM - ==> Metric Time for mint           :   0.001 (mAUROC_sa_max)	  0.000 (mAP_sa_max)	  0.000 (mF1_max_sa_max)	  0.001 (mAUROC_sp_max)	  0.000 (mAP_sp_max)	  0.000 (mF1_max_sp_max)	  0.000 (mAUROC_px)	  0.000 (mAP_px)	  0.514 (mF1_max_px)	  0.000 (mAUPRO_px)	
+06/10 07:04:41 PM - ==> Metric Time for pcb            :   0.001 (mAUROC_sa_max)	  0.000 (mAP_sa_max)	  0.000 (mF1_max_sa_max)	  0.001 (mAUROC_sp_max)	  0.000 (mAP_sp_max)	  0.000 (mF1_max_sp_max)	  0.000 (mAUROC_px)	  0.000 (mAP_px)	  0.513 (mF1_max_px)	  0.000 (mAUPRO_px)	
+06/10 07:04:42 PM - ==> Metric Time for usb            :   0.001 (mAUROC_sa_max)	  0.001 (mAP_sa_max)	  0.000 (mF1_max_sa_max)	  0.001 (mAUROC_sp_max)	  0.001 (mAP_sp_max)	  0.000 (mF1_max_sp_max)	  0.000 (mAUROC_px)	  0.000 (mAP_px)	  0.488 (mF1_max_px)	  0.000 (mAUPRO_px)	
+06/10 07:04:42 PM - 
+|    Name    |  mAUROC_sa_max  |  mAUROC_sa_max (Max)  |  mAP_sa_max  |  mAP_sa_max (Max)  |  mF1_max_sa_max  |  mF1_max_sa_max (Max)  |  mAUROC_sp_max  |  mAUROC_sp_max (Max)  |  mAP_sp_max  |  mAP_sp_max (Max)  |  mF1_max_sp_max  |  mF1_max_sp_max (Max)  |  mAUROC_px  |  mAUROC_px (Max)   |  mAP_px  |    mAP_px (Max)    |  mF1_max_px  |  mF1_max_px (Max)  |  mAUPRO_px  |  mAUPRO_px (Max)   |
+|:----------:|:---------------:|:---------------------:|:------------:|:------------------:|:----------------:|:----------------------:|:---------------:|:---------------------:|:------------:|:------------------:|:----------------:|:----------------------:|:-----------:|:------------------:|:--------:|:------------------:|:------------:|:------------------:|:-----------:|:------------------:|
+| audiojack  |     64.000      |  64.000 (20  epoch)   |    70.493    | 70.493 (20  epoch) |      71.429      |   71.429 (20  epoch)   |     66.870      |  66.870 (20  epoch)   |    40.261    | 40.261 (20  epoch) |      44.068      |   44.068 (20  epoch)   |   90.269    | 90.269 (20  epoch) |  2.630   | 2.630 (20  epoch)  |    6.662     | 6.662 (20  epoch)  |   51.373    | 51.373 (20  epoch) |
+| bottle_cap |     62.000      |  62.000 (20  epoch)   |    70.995    | 70.995 (20  epoch) |      66.667      |   66.667 (20  epoch)   |     60.792      |  60.792 (20  epoch)   |    53.784    | 53.784 (20  epoch) |      61.789      |   61.789 (20  epoch)   |   99.325    | 99.325 (20  epoch) |  25.669  | 25.669 (20  epoch) |    28.348    | 28.348 (20  epoch) |   95.984    | 95.984 (20  epoch) |
+|    mint    |     58.000      |  58.000 (20  epoch)   |    70.275    | 70.275 (20  epoch) |      66.667      |   66.667 (20  epoch)   |     61.333      |  61.333 (20  epoch)   |    56.099    | 56.099 (20  epoch) |      59.677      |   59.677 (20  epoch)   |   94.396    | 94.396 (20  epoch) |  21.200  | 21.200 (20  epoch) |    28.851    | 28.851 (20  epoch) |   62.076    | 62.076 (20  epoch) |
+|    pcb     |     42.000      |  42.000 (20  epoch)   |    46.421    | 46.421 (20  epoch) |      71.429      |   71.429 (20  epoch)   |     56.566      |  56.566 (20  epoch)   |    49.457    | 49.457 (20  epoch) |      62.295      |   62.295 (20  epoch)   |   88.937    | 88.937 (20  epoch) |  0.494   | 0.494 (20  epoch)  |    1.482     | 1.482 (20  epoch)  |   56.138    | 56.138 (20  epoch) |
+|    usb     |     59.000      |  59.000 (20  epoch)   |    60.331    | 60.331 (20  epoch) |      71.429      |   71.429 (20  epoch)   |     63.254      |  63.254 (20  epoch)   |    41.996    | 41.996 (20  epoch) |      55.914      |   55.914 (20  epoch)   |   93.932    | 93.932 (20  epoch) |  2.269   | 2.269 (20  epoch)  |    7.504     | 7.504 (20  epoch)  |   74.972    | 74.972 (20  epoch) |
+|    Avg     |     57.000      |  57.000 (20  epoch)   |    63.703    | 63.703 (20  epoch) |      69.524      |   69.524 (20  epoch)   |     61.763      |  61.763 (20  epoch)   |    48.319    | 48.319 (20  epoch) |      56.749      |   56.749 (20  epoch)   |   93.372    | 93.372 (20  epoch) |  10.452  | 10.452 (20  epoch) |    14.569    | 14.569 (20  epoch) |   68.109    | 68.109 (20  epoch) |
+06/10 07:04:42 PM - ==> Total time: 0:02:27	 Eta: 0:00:00 	Logged in 'runs/MVADTrainer_configs_mvad_mvad_realiad_split_mvrec_multi5_20ep_0610_baseline'
+06/10 07:04:43 PM - finish training

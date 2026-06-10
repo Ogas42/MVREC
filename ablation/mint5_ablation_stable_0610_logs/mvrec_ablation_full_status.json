@@ -1,0 +1,93 @@
+[
+  {
+    "name": "plugin_skeleton",
+    "category": "control",
+    "config": "configs/mvad/mvad_realiad_mvrec_skeleton.py",
+    "mode": "train",
+    "state": "done",
+    "returncode": 0,
+    "elapsed_sec": 23.556423664093018,
+    "started_at": "2026-06-10 07:12:49",
+    "finished_at": "2026-06-10 07:13:12",
+    "log": "F:\\baseline\\MVREC\\ablation\\mint5_ablation_stable_0610_logs\\plugin_skeleton_train.log",
+    "command": "python run.py -c configs/mvad/mvad_realiad_mvrec_skeleton.py -m train trainer.epoch_full=5 trainer.test_start_epoch=5 trainer.test_per_epoch=5 trainer.data.batch_size_per_gpu_test=1 trainer.data.num_workers_per_gpu=0 fvcore_is=False data.cls_names=['mint'] data.json_root=F:/baseline/MVREC/ablation/mint_subset_jsons trainer.logdir_sub='mvrec_mint5_ablation_stable_0610_plugin_skeleton'"
+  },
+  {
+    "name": "query_veil",
+    "category": "target_query_calibration",
+    "config": "configs/mvad/mvad_realiad_mvrec_query_veil.py",
+    "mode": "train",
+    "state": "done",
+    "returncode": 0,
+    "elapsed_sec": 22.933813333511353,
+    "started_at": "2026-06-10 07:13:12",
+    "finished_at": "2026-06-10 07:13:35",
+    "log": "F:\\baseline\\MVREC\\ablation\\mint5_ablation_stable_0610_logs\\query_veil_train.log",
+    "command": "python run.py -c configs/mvad/mvad_realiad_mvrec_query_veil.py -m train trainer.epoch_full=5 trainer.test_start_epoch=5 trainer.test_per_epoch=5 trainer.data.batch_size_per_gpu_test=1 trainer.data.num_workers_per_gpu=0 fvcore_is=False data.cls_names=['mint'] data.json_root=F:/baseline/MVREC/ablation/mint_subset_jsons trainer.logdir_sub='mvrec_mint5_ablation_stable_0610_query_veil'"
+  },
+  {
+    "name": "load_only",
+    "category": "support_load_calibration",
+    "config": "configs/mvad/mvad_realiad_mvrec_load_only.py",
+    "mode": "train",
+    "state": "done",
+    "returncode": 0,
+    "elapsed_sec": 22.297398567199707,
+    "started_at": "2026-06-10 07:13:35",
+    "finished_at": "2026-06-10 07:13:58",
+    "log": "F:\\baseline\\MVREC\\ablation\\mint5_ablation_stable_0610_logs\\load_only_train.log",
+    "command": "python run.py -c configs/mvad/mvad_realiad_mvrec_load_only.py -m train trainer.epoch_full=5 trainer.test_start_epoch=5 trainer.test_per_epoch=5 trainer.data.batch_size_per_gpu_test=1 trainer.data.num_workers_per_gpu=0 fvcore_is=False data.cls_names=['mint'] data.json_root=F:/baseline/MVREC/ablation/mint_subset_jsons trainer.logdir_sub='mvrec_mint5_ablation_stable_0610_load_only'"
+  },
+  {
+    "name": "refdev_only",
+    "category": "support_reference_calibration",
+    "config": "configs/mvad/mvad_realiad_mvrec_refdev_only.py",
+    "mode": "train",
+    "state": "done",
+    "returncode": 0,
+    "elapsed_sec": 22.12140679359436,
+    "started_at": "2026-06-10 07:13:58",
+    "finished_at": "2026-06-10 07:14:20",
+    "log": "F:\\baseline\\MVREC\\ablation\\mint5_ablation_stable_0610_logs\\refdev_only_train.log",
+    "command": "python run.py -c configs/mvad/mvad_realiad_mvrec_refdev_only.py -m train trainer.epoch_full=5 trainer.test_start_epoch=5 trainer.test_per_epoch=5 trainer.data.batch_size_per_gpu_test=1 trainer.data.num_workers_per_gpu=0 fvcore_is=False data.cls_names=['mint'] data.json_root=F:/baseline/MVREC/ablation/mint_subset_jsons trainer.logdir_sub='mvrec_mint5_ablation_stable_0610_refdev_only'"
+  },
+  {
+    "name": "lrc",
+    "category": "joint_load_reference_calibration",
+    "config": "configs/mvad/mvad_realiad_mvrec_lrc.py",
+    "mode": "train",
+    "state": "done",
+    "returncode": 0,
+    "elapsed_sec": 22.241631031036377,
+    "started_at": "2026-06-10 07:14:20",
+    "finished_at": "2026-06-10 07:14:42",
+    "log": "F:\\baseline\\MVREC\\ablation\\mint5_ablation_stable_0610_logs\\lrc_train.log",
+    "command": "python run.py -c configs/mvad/mvad_realiad_mvrec_lrc.py -m train trainer.epoch_full=5 trainer.test_start_epoch=5 trainer.test_per_epoch=5 trainer.data.batch_size_per_gpu_test=1 trainer.data.num_workers_per_gpu=0 fvcore_is=False data.cls_names=['mint'] data.json_root=F:/baseline/MVREC/ablation/mint_subset_jsons trainer.logdir_sub='mvrec_mint5_ablation_stable_0610_lrc'"
+  },
+  {
+    "name": "gate",
+    "category": "context_injection_calibration",
+    "config": "configs/mvad/mvad_realiad_mvrec_gate.py",
+    "mode": "train",
+    "state": "done",
+    "returncode": 0,
+    "elapsed_sec": 22.682984113693237,
+    "started_at": "2026-06-10 07:14:42",
+    "finished_at": "2026-06-10 07:15:05",
+    "log": "F:\\baseline\\MVREC\\ablation\\mint5_ablation_stable_0610_logs\\gate_train.log",
+    "command": "python run.py -c configs/mvad/mvad_realiad_mvrec_gate.py -m train trainer.epoch_full=5 trainer.test_start_epoch=5 trainer.test_per_epoch=5 trainer.data.batch_size_per_gpu_test=1 trainer.data.num_workers_per_gpu=0 fvcore_is=False data.cls_names=['mint'] data.json_root=F:/baseline/MVREC/ablation/mint_subset_jsons trainer.logdir_sub='mvrec_mint5_ablation_stable_0610_gate'"
+  },
+  {
+    "name": "stable_mvrec",
+    "category": "stable_full",
+    "config": "configs/mvad/mvad_realiad_mvrec_stable.py",
+    "mode": "train",
+    "state": "done",
+    "returncode": 0,
+    "elapsed_sec": 23.08113980293274,
+    "started_at": "2026-06-10 07:15:05",
+    "finished_at": "2026-06-10 07:15:28",
+    "log": "F:\\baseline\\MVREC\\ablation\\mint5_ablation_stable_0610_logs\\stable_mvrec_train.log",
+    "command": "python run.py -c configs/mvad/mvad_realiad_mvrec_stable.py -m train trainer.epoch_full=5 trainer.test_start_epoch=5 trainer.test_per_epoch=5 trainer.data.batch_size_per_gpu_test=1 trainer.data.num_workers_per_gpu=0 fvcore_is=False data.cls_names=['mint'] data.json_root=F:/baseline/MVREC/ablation/mint_subset_jsons trainer.logdir_sub='mvrec_mint5_ablation_stable_0610_stable_mvrec'"
+  }
+]

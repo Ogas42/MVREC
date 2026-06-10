@@ -1,0 +1,17 @@
+{
+  "input": "ablation\\full_run_logs\\mvrec_ablation_summary_probe.csv",
+  "status": "fail",
+  "rows": 0,
+  "runs": [],
+  "classes": [],
+  "failures": [
+    "missing run: baseline",
+    "missing run: full_mvrec",
+    "missing run: gate",
+    "missing run: load_only",
+    "missing run: lrc",
+    "missing run: plugin_skeleton",
+    "missing run: query_veil",
+    "missing run: refdev_only"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "status": "pass",
+  "full_runner_pids": [
+    16292
+  ],
+  "queue_runner_pids": [
+    44792
+  ],
+  "active_train_pids": [
+    25548
+  ],
+  "full_runner_command": "C:\\Python314\\python.exe tools\\run_mvrec_ablation_full.py --mvad-root F:\\baseline\\MVAD --mode train --keep-going --only baseline full_mvrec",
+  "queue_command": "C:\\Python314\\python.exe tools\\queue_mvrec_remaining.py --mvrec-root F:\\baseline\\MVREC --mvad-root F:\\baseline\\MVAD --output-dir F:\\baseline\\MVREC\\ablation\\full_run_logs --mode train --poll-sec 300",
+  "full_runner_is_baseline_full_only": true,
+  "queue_running": true,
+  "queue_waits_before_remaining_runner": true,
+  "remaining_runs_without_metrics": [
+    "gate",
+    "load_only",
+    "lrc",
+    "plugin_skeleton",
+    "query_veil",
+    "refdev_only"
+  ],
+  "expected_remaining_runs": [
+    "gate",
+    "load_only",
+    "lrc",
+    "plugin_skeleton",
+    "query_veil",
+    "refdev_only"
+  ],
+  "live_status": "F:\\baseline\\MVREC\\ablation\\full_run_logs\\mvrec_full_live_status.json"
+}

@@ -1,0 +1,17 @@
+{
+  "status": "pass",
+  "mvad_root": "F:\\baseline\\MVAD",
+  "checks": [
+    {
+      "name": "use_mvrec_false_no_reference_returns_original_mvad",
+      "status": "pass",
+      "type": "MVAD"
+    },
+    {
+      "name": "use_mvrec_true_missing_reference_raises",
+      "status": "pass",
+      "error": "MV-REC requires mvrec_ref_path when use_mvrec=True. Run tools/precompute_mvrec_ref.py first, or set no_reference_mode=True for debug only."
+    }
+  ],
+  "failures": []
+}
